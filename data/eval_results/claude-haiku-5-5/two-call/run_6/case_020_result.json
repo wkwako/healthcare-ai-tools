@@ -1,0 +1,117 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the PAP device LCD that governs E0601 coverage. Its criteria apply to this order, but the patient does not meet them: the 2026-11-24 polysomnography showed AHI 3 with no significant OSA, and the ordering note attributes nocturnal hypoxemia to COPD rather than OSA, so the order does not meet the OSA positive-test requirement and would likely be denied.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R184",
+        "R53"
+      ],
+      "explanation": "Dr. Damaris45 Funk324, the treating practitioner, saw the patient in person on 2026-11-06 for evaluation of possible obstructive sleep apnea (R184). The attended polysomnography was performed later, on 2026-11-23 (R53), so the evaluation preceded the sleep test.",
+      "evidence_ids": [
+        "6224b84c-bcd9-48b4-9e56-c886c90f555f",
+        "02cb0e72-7bd0-4c29-9151-6b4340cc1c3c",
+        "ac0a4c8d-7843-48fb-bbc6-1fd29127d87c"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either (1) AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events, or (2) AHI or RDI greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, insomnia, hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "not met",
+      "evidence": [
+        "R90",
+        "R168",
+        "R171",
+        "R176"
+      ],
+      "explanation": "The attended Type I polysomnography recorded an AHI of 3 events per hour with 20 total events over 6.5 hours of sleep (R90, R168, R171, R176). Alternative 1 requires an AHI of at least 15, and alternative 2 requires an AHI of at least 5, so neither is satisfied. The report states no significant obstructive sleep apnea. The record shows nocturnal desaturation with SpO2 nadir 87% (R144), which is not an apnea-hypopnea qualifying result under this criterion.",
+      "evidence_ids": [
+        "af4b5eff-960c-4e08-88ad-312d88d2c51a",
+        "7c9a640a-b6df-4da9-bc39-75f603d10a59",
+        "29b39b25-d84a-4dc4-b510-7f4281118917",
+        "ba3717b8-9169-4361-bce3-ebeb24a0b81c"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R83"
+      ],
+      "explanation": "The record documents instruction on use and care of the CPAP device given by the DME supplier (R83).",
+      "evidence_ids": [
+        "bdb98465-c239-45fa-8dfe-29d9ea405e60"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R53",
+        "R176"
+      ],
+      "explanation": "The record names the sleep test as an attended in-laboratory polysomnography (Type I facility-based study) completed on 2026-11-23 with a written report (R53, R176). The record does not separately document NCD validity, but the Type I study type is named and completed as required.",
+      "evidence_ids": [
+        "ac0a4c8d-7843-48fb-bbc6-1fd29127d87c",
+        "ba3717b8-9169-4361-bce3-ebeb24a0b81c"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "not met",
+      "evidence": [
+        "R90",
+        "R176"
+      ],
+      "explanation": "The sleep test results (AHI 3 events per hour, R90 and R176) do not meet either alternative of the initial coverage AHI criteria (criterion I.B), so the results do not satisfy the coverage criteria for the PAP device.",
+      "evidence_ids": [
+        "af4b5eff-960c-4e08-88ad-312d88d2c51a",
+        "ba3717b8-9169-4361-bce3-ebeb24a0b81c"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R52"
+      ],
+      "explanation": "The attended polysomnography order was placed by Dr. Damaris45 Funk324 (R43), who is the treating practitioner seeing the patient for the sleep apnea evaluation (R52).",
+      "evidence_ids": [
+        "7c9e3f20-c357-420e-9c99-ce6b998b6d1f",
+        "6224b84c-bcd9-48b4-9e56-c886c90f555f"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.B is not met because the sleep test AHI of 3 events per hour (20 events over 6.5 hours) is below both the 15-event threshold and the 5-event threshold with qualifying symptoms or comorbidities. Sleep Tests.3 is likewise not met because the sleep test results do not meet the AHI criteria in effect. Criteria I.A, I.C, Sleep Tests.1 and Sleep Tests.4 are met. FDA approval and supplier compliance requirements of the sleep test criteria were excluded as regulatory or administrative. The continued-coverage, oxygen, replacement and entering-Medicare sections do not apply to this initial order. Because required criteria are not met, the E0601 claim is denied as not reasonable and necessary.",
+  "summary_sha256": "81e2bd8a1942e7031ccce8c67f693eadf43b24955cfd9bf7e6b60a495ee66192",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

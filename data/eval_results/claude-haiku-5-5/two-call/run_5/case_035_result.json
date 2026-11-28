@@ -1,0 +1,169 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "L38398, L38307 and L38528 are the same Hypoglossal Nerve Stimulation policy issued by different regional contractors, and they cover HGNS implantation for OSA. The patient has severe OSA (AHI 32), documented CPAP intolerance despite mask and pressure changes, BMI 29.5 (under the 32 limit), no complete concentric palatal collapse on DISE, and no listed contraindications. Any of the three versions applies, so L38398 is selected.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R45"
+      ],
+      "explanation": "The sleep medicine note documents a 42 year-old male, which satisfies the minimum age of 22.",
+      "evidence_ids": [
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R41",
+        "R46"
+      ],
+      "explanation": "BMI is recorded as 29.5 kg/m2 on 2029-04-26, which is below 35.",
+      "evidence_ids": [
+        "b24804da-0a84-4b5f-be1e-efcdc45d7398",
+        "d56f75b4-9f35-447a-8b77-2de303908800"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "not met",
+      "evidence": [
+        "R45",
+        "R36"
+      ],
+      "explanation": "The attended polysomnography was performed on 2026-10-02 per the sleep medicine note. The first HGNS consultation was on 2029-03-31 (R36). That interval is about 29 months, which exceeds the 24-month limit. No later PSG is documented.",
+      "evidence_ids": [
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa",
+        "b9408de0-3e32-433a-8be9-2d0d6d95be57"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R45"
+      ],
+      "explanation": "The note states central and mixed apneas are 8% of the total AHI, which is below 25%.",
+      "evidence_ids": [
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R45"
+      ],
+      "explanation": "Diagnostic polysomnography showed an AHI of 32 events per hour, which is within 15 to 65.",
+      "evidence_ids": [
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Documentation of CPAP failure (AHI greater than 15 despite CPAP usage) or CPAP intolerance (less than 4 hours per night, 5 nights per week, or CPAP returned), including shared decision making with a sleep expert that the patient was intolerant of CPAP",
+      "verdict": "met",
+      "evidence": [
+        "R40",
+        "R42",
+        "R43",
+        "R45",
+        "R46"
+      ],
+      "explanation": "The intolerance alternative applies. CPAP use averages 1.5 hours on nights used and occurred on only 6 of the last 30 nights, which is below the 4 hours per night and 5 nights per week threshold. Shared decision making with a sleep medicine physician (R45) documents that the patient was intolerant of CPAP despite mask and pressure changes, and the otolaryngologist (R46) reviewed the same with the patient.",
+      "evidence_ids": [
+        "80509cd2-ab35-4816-9f2d-40dac32fc2c2",
+        "1e1d638d-c350-41e1-b12c-1b1dad4679cd",
+        "2d45fa8f-0e45-4e4c-be4d-add9ff0a1063",
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa",
+        "d56f75b4-9f35-447a-8b77-2de303908800"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R44",
+        "R38",
+        "R39"
+      ],
+      "explanation": "The DISE report documents partial anteroposterior collapse at the soft palate and no complete concentric collapse.",
+      "evidence_ids": [
+        "cf68eaa0-f345-48ff-a5ee-e0b93a6e3c82",
+        "64a25028-b832-4dff-b223-3279dbdf1ac0",
+        "331d47a2-dbfd-47b6-b66a-af7569fdd6e1"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4)",
+      "verdict": "met",
+      "evidence": [
+        "R46",
+        "R44"
+      ],
+      "explanation": "Tonsils are documented as size 1 on the Brodsky scale, and no other anatomical finding that would compromise the device is recorded. Neck exam is unremarkable and Mallampati is class II.",
+      "evidence_ids": [
+        "d56f75b4-9f35-447a-8b77-2de303908800",
+        "cf68eaa0-f345-48ff-a5ee-e0b93a6e3c82"
+      ]
+    },
+    {
+      "criterion": "Limitations.3",
+      "policy_text": "HGNS is not reasonable and necessary when any listed contraindication is present (e.g., central/mixed apneas above one-quarter of AHI, implanted devices, BMI 35 or more, neuromuscular disease, hypoglossal palsy, severe pulmonary disease, pulmonary arterial hypertension, severe valvular disease, NYHA III/IV heart failure, recent MI or severe arrhythmia, uncontrolled hypertension, active serious mental illness, nonrespiratory sleep disorders, pregnancy, MRI need, inability to operate remote, compromised neurological control of upper airway)",
+      "verdict": "met",
+      "evidence": [
+        "R46",
+        "R45",
+        "R41",
+        "R2",
+        "R17",
+        "R18",
+        "R21",
+        "R27"
+      ],
+      "explanation": "The otolaryngology screen (R46) documents none of the listed contraindications. Central/mixed apneas are 8% (R45) and BMI is 29.5 (R41). The record includes active drug dependence (R2) and recurrent overdoses (R17, R18, R21, R27), but the treating clinicians document no serious mental illness that impairs ADLs or device operation, so no contraindication is found on the record. This is a clinical judgment that a reviewer may wish to confirm.",
+      "evidence_ids": [
+        "d56f75b4-9f35-447a-8b77-2de303908800",
+        "51d44a09-9ae6-40a1-a2bf-34dcafa818fa",
+        "b24804da-0a84-4b5f-be1e-efcdc45d7398",
+        "8034b960-0ebd-4e25-6a0c-224aa80a7529",
+        "8034b960-0ebd-4e25-2e81-d28e76ef1e8f",
+        "8034b960-0ebd-4e25-24c9-504ff3224f47",
+        "8034b960-0ebd-4e25-2ed2-8695cdf218f3",
+        "8034b960-0ebd-4e25-b724-935f3944518f"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Covered Indications.3 is not met. The only polysomnography is dated 2026-10-02, about 29 months before the first HGNS consultation on 2029-03-31, which exceeds the 24-month requirement. All other applicable clinical criteria are met or no contraindication is documented, but any unmet criterion requires denial.",
+  "summary_sha256": "6b1ff7777efb8fd5f8e1b759092dad93564cc2574519ddae0e6f97d83cc26a83",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

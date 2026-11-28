@@ -1,7 +1,7 @@
 import base64
 import json
 import re
-from prior_auth_checker import summarize_fhir_record
+from prior_auth_checker import MAX_NOTES, summarize_fhir_record
 
 def concept(text):
     return {"text": text}
@@ -81,6 +81,22 @@ def test_reports_need_a_conclusion():
 def test_notes_are_decoded():
     summary, _ = summarize_fhir_record(make_record())
     assert "note by Dr. Lee:\nPatient reports loud snoring and daytime sleepiness." in summary
+
+def test_only_the_latest_notes():
+    """Tests that a record with more notes than MAX_NOTES keeps only the newest ones"""
+    record = make_record()
+    for i in range(MAX_NOTES + 2):
+        text = base64.b64encode(f"Visit note {i}.".encode()).decode()
+        record["entry"].append({"resource": {"resourceType": "DocumentReference", "id": f"visit-{i}",
+                                             "date": f"2025-{i + 1:02d}-10",
+                                             "content": [{"attachment": {"data": text}}]}})
+    summary, refs = summarize_fhir_record(record)
+    notes = [ref for ref, resource_id in refs.items() if resource_id == "note" or resource_id.startswith("visit-")]
+    assert len(notes) == MAX_NOTES
+    #13 notes in all: the newest (2026-03-01) is kept, and the three oldest (January to March 2025) are left out
+    assert "Patient reports loud snoring" in summary and "Visit note 11." in summary
+    assert not any(f"Visit note {i}." in summary for i in range(3))
+    assert "Visit note 3." in summary
 
 def test_every_tag_points_to_its_resource():
     """Tests that the tags in the summary are numbered in order, and refs maps each one to a resource id"""

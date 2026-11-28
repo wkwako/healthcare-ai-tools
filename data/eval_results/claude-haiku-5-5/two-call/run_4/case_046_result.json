@@ -1,0 +1,179 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "The order is CPT 64582, hypoglossal nerve stimulator implantation for obstructive sleep apnea, and L38398 covers this item. The patient has severe OSA (AHI 32, central/mixed apneas 8%) with documented CPAP intolerance despite mask and pressure changes. Drug-induced sleep endoscopy shows no complete concentric velum collapse, and BMI is 29.5. L38307 and L38528 are the same HGNS policy from other contractors, so L38398 is selected without regard to region.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R105",
+        "R106"
+      ],
+      "explanation": "Patient was 22 years old on the 2026-06-05 and 2026-05-05 notes, and the date of birth (2003-08-23) makes him 22 as of 2026-06-24.",
+      "evidence_ids": [
+        "60339194-55f7-4218-a899-894dc9c738ab",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R68",
+        "R106"
+      ],
+      "explanation": "Most recent BMI is 29.5 kg/m2 on 2026-06-05, which is below 35. Earlier BMIs (22.77 and 23.3) are also below 35.",
+      "evidence_ids": [
+        "a1ba2f3c-b498-4566-a54a-8ac9b620a66a",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R30",
+        "R31",
+        "R100"
+      ],
+      "explanation": "Attended in-laboratory polysomnography was performed 2025-12-06. The first consultation for HGNS evaluation was with a sleep medicine physician on 2026-05-05. The PSG falls well within 24 months before that consultation.",
+      "evidence_ids": [
+        "5ba5886c-3456-4b39-8b92-91963296f2ae",
+        "64071aa7-2f2f-45be-a8bd-2d018938ffc3",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (defined as central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R70",
+        "R100"
+      ],
+      "explanation": "Central and mixed apneas are 8% of total AHI on the 2025-12-07 study, which is below the 25% threshold.",
+      "evidence_ids": [
+        "f717b3f7-f616-4f16-a745-1a58b75a52af",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R58",
+        "R100"
+      ],
+      "explanation": "AHI is 32 events per hour on the 2025-12-07 polysomnography, which is within 15 to 65. The report also documents severe obstructive sleep apnea.",
+      "evidence_ids": [
+        "d84cec67-a181-4d45-8c95-66a11c00f2ab",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Beneficiary has documentation that demonstrates CPAP failure (defined as AHI greater than 15 despite CPAP usage) or CPAP intolerance (defined as less than 4 hours per night, 5 nights per week or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R69",
+        "R105",
+        "R106"
+      ],
+      "explanation": "CPAP intolerance is documented: CPAP was used on only 10 of the last 30 nights (about 2.3 nights per week) and averaged 2.3 hours on nights used, which is under the 4 hours and 5 nights per week threshold. The sleep medicine physician (a sleep expert) documented a shared decision making conversation with the patient on 2026-05-05 that he was intolerant of CPAP despite mask and pressure changes. The otolaryngologist documented a further shared decision making discussion on 2026-06-05.",
+      "evidence_ids": [
+        "76f95326-408b-4c3e-9dc7-021f0ba730e7",
+        "303a34d8-20af-49ff-a7ab-d1cc43fb29de",
+        "60339194-55f7-4218-a899-894dc9c738ab",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R101",
+        "R57"
+      ],
+      "explanation": "The DISE report from 2026-06-24 documents partial anteroposterior collapse at the soft palate and explicitly states no complete concentric collapse.",
+      "evidence_ids": [
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1",
+        "b7b11848-091e-42d5-9ac7-2a03bec047e4"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R101",
+        "R106"
+      ],
+      "explanation": "The DISE report shows partial lateral wall collapse in the oropharynx and no epiglottic collapse, but it does not document tonsil size or grade. The otolaryngology exam records only that the neck is supple with no masses. The record does not show whether any other anatomical finding would compromise the device, so this cannot be judged.",
+      "evidence_ids": [
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present (including BMI equal to or greater than 35, central and mixed apneas over one-quarter of AHI, persistent uncontrolled hypertension, serious mental illness, implantable device interaction, MRI requirements, inability to operate the sleep remote, neuromuscular disease, hypoglossal nerve palsy, pulmonary disease, cardiac conditions, pregnancy, nonrespiratory sleep disorders, and compromised neurological control of the upper airway)",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R68",
+        "R70",
+        "R61",
+        "R60",
+        "R3",
+        "R16",
+        "R17",
+        "R86",
+        "R73",
+        "R100",
+        "R106"
+      ],
+      "explanation": "Several contraindications are ruled out: BMI 29.5 is under 35, central and mixed apneas are 8%, blood pressures (102/79 and 117/80) are not uncontrolled, no serious mental illness is recorded, and the patient is male. Other contraindications are not addressed anywhere in the record: neuromuscular disease, hypoglossal nerve palsy, pulmonary and heart conditions, other implantable devices, MRI requirements, the patient's ability to operate the sleep remote, nonrespiratory sleep disorders, and neurological control of the upper airway. Because these are undocumented, the absence of contraindications cannot be confirmed.",
+      "evidence_ids": [
+        "a1ba2f3c-b498-4566-a54a-8ac9b620a66a",
+        "f717b3f7-f616-4f16-a745-1a58b75a52af",
+        "2b6ff529-5434-6e3f-9548-f07330a02fec",
+        "2b6ff529-5434-6e3f-3562-b47c418e59b3",
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-2941-fe5e0d16e572",
+        "2b6ff529-5434-6e3f-67f7-ebd86378dd3f",
+        "2b6ff529-5434-6e3f-09af-3f6164b4b034",
+        "2b6ff529-5434-6e3f-d7af-95de9ba58949",
+        "26124d05-e145-4487-bdda-f65e59016737",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Covered Indications 1 through 7 are met. Covered Indication 8 (tonsil size or other anatomical findings that would compromise the device) is not documented in the record. The contraindication review under Limitations.3 also cannot be completed because several listed contraindications, such as neuromuscular disease, implantable device interaction, MRI needs, and ability to operate the sleep remote, are not addressed. With these criteria unresolved, the decision is insufficient information.",
+  "summary_sha256": "996aabaef91f2fec71f1234a28b76cb93583c809b29e96573d82c8018eacbb7e",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

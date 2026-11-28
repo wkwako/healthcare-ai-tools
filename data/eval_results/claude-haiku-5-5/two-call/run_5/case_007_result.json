@@ -1,0 +1,117 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the PAP device policy that sets coverage criteria for E0601 (CPAP) in obstructive sleep apnea, so it governs this order. The patient does not appear to meet its criteria: the 2026-11-06 polysomnography showed AHI 4 events/hour with no significant OSA, which falls below the sleep-test threshold in the policy's criterion B. The order would therefore be unlikely to be covered under this LCD.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R184",
+        "R53"
+      ],
+      "explanation": "R52 (2026-10-28) is an encounter with Dr. Damaris45 Funk324 for snoring and possible sleep apnea, and R184 documents that the patient was seen in person for evaluation of possible OSA. The attended polysomnography (R53) took place on 2026-11-05, after this evaluation.",
+      "evidence_ids": [
+        "b1a4e78d-f792-408a-8ff2-1999a398f57c",
+        "93c50254-8c73-4423-84bd-3eb45a9b3f35",
+        "2fb473f6-e3e8-4be6-9af3-f30ba284ebf3"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either (1) AHI or RDI of at least 15 events per hour with a minimum of 30 events, or (2) AHI or RDI of 5 to 14 events per hour with a minimum of 10 events plus documentation of excessive daytime sleepiness, impaired cognition, mood disorders or insomnia, or of hypertension, ischemic heart disease or history of stroke.",
+      "verdict": "not met",
+      "evidence": [
+        "R90",
+        "R168",
+        "R171",
+        "R176"
+      ],
+      "explanation": "The sleep test reports an AHI of 4 events per hour with 26 events over 6.5 hours of sleep. That is below 15 (alternative 1) and below 5 (alternative 2), so neither alternative is satisfied. No RDI is reported. The sleep test does not qualify under any alternative.",
+      "evidence_ids": [
+        "7b5fdc22-d3be-48b1-928e-e9215812f9e4",
+        "491fc3c6-2a0c-41ce-8147-875b7df29b97",
+        "a71eb214-4b16-4c4d-b2b9-8afb13be4ab0",
+        "1bf2314a-7c29-47f5-8701-7f77998e94b8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV or Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R53",
+        "R176"
+      ],
+      "explanation": "The record documents an attended in-laboratory polysomnography, which is a Type I facility-based sleep study, completed on 2026-11-05 and reported on 2026-11-07. The test type is clinically documented; the FDA and provider-compliance elements are regulatory and were not assessed here.",
+      "evidence_ids": [
+        "2fb473f6-e3e8-4be6-9af3-f30ba284ebf3",
+        "1bf2314a-7c29-47f5-8701-7f77998e94b8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "not met",
+      "evidence": [
+        "R90",
+        "R176"
+      ],
+      "explanation": "The sleep test result of AHI 4 events per hour does not meet the AHI or RDI thresholds of criterion I.B, which require at least 5 events per hour with additional qualifying findings or at least 15 events per hour.",
+      "evidence_ids": [
+        "7b5fdc22-d3be-48b1-928e-e9215812f9e4",
+        "1bf2314a-7c29-47f5-8701-7f77998e94b8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R184"
+      ],
+      "explanation": "R43 shows the attended polysomnography was ordered by Dr. Damaris45 Funk324, who is the treating practitioner in the record. R184 documents the same practitioner's order for a sleep study.",
+      "evidence_ids": [
+        "8480749a-ded8-42e9-b950-e3950da2ce6e",
+        "93c50254-8c73-4423-84bd-3eb45a9b3f35"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R83"
+      ],
+      "explanation": "R83 (2026-11-19) documents instruction on use and care of the CPAP device given by the DME supplier.",
+      "evidence_ids": [
+        "07f9e250-0de7-4363-b72b-4b6740fd5450"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.B is not met because the sleep test shows an AHI of 4 events per hour, below both the 15-event threshold and the 5-event threshold with qualifying comorbidity or symptoms. Sleep Tests.3 fails for the same reason. Criteria I.A, I.C, Sleep Tests.1 and Sleep Tests.4 are met. Because an applicable coverage criterion is not met, the E0601 claim would be denied as not reasonable and necessary. Requirements on FDA status, provider credentials, orders, refills and documentation were excluded as administrative.",
+  "summary_sha256": "e98f4b9588c2761ef0408d41ce43968702411dd3bd9b201e889fcc8e3e31305e",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

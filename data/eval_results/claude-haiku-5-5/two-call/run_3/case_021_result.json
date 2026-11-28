@@ -1,0 +1,59 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33800",
+  "selection_reason": "The order is for an E0470 bi-level device without backup rate, and the treating physician's stated indication is nocturnal hypoxemia from COPD without significant obstructive sleep apnea. L33800 (Respiratory Assist Devices) covers E0470 for chronic respiratory failure consequent to COPD and requires a facility-based PSG showing oxygen saturation at or below 88% for at least 5 minutes with AHI below 5. The 2026-11-23 PSG shows AHI 2 and an SpO2 nadir of 88%, but the record does not document the duration of desaturation at or below 88%, so that criterion is not clearly established. L33718 governs E0470 for obstructive sleep apnea, which the study does not support, and L33405 covers sleep testing rather than the device.",
+  "criteria": [
+    {
+      "criterion": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES",
+      "policy_text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea.",
+      "verdict": "met",
+      "evidence": [
+        "R98",
+        "R144"
+      ],
+      "explanation": "The treating practitioner, Dr. Cletus494 Paucek755, documented on 2026-11-03 that the patient dozes off while reading and watching television, with an Epworth Sleepiness Scale score of 11. This is daytime hypersomnolence, one of the listed symptoms. The policy requires only symptoms of this kind, so this requirement is met.",
+      "evidence_ids": [
+        "d938fcd8-edd8-4dc1-a6d7-aadc7b6e12d9",
+        "b71cd306-a3dd-45cd-97f5-d8eed7f1c2ad"
+      ]
+    },
+    {
+      "criterion": "CHRONIC RESPIRATORY FAILURE CONSEQUENT TO COPD",
+      "policy_text": "A respiratory assist device is covered when the beneficiary meets the initial coverage criteria for either an E0470 or E0471 as described in the Medicare National Coverage Determinations (NCD) Manual (CMS Pub. 100-03) Chapter 1, Part 4, Section 240.9 Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD).",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48",
+        "R116",
+        "R145"
+      ],
+      "explanation": "The record lists chronic obstructive pulmonary disease (R48, dated 2026-12-07, the same day as the order). The 2026-12-07 note attributes nocturnal hypoxemia to COPD, and the sleep study shows an oxygen saturation nadir of 88% (R116). However, no chronic respiratory failure diagnosis is documented, and no awake arterial blood gas (PaCO2 or PaO2) or spirometry (FEV1/FVC) results appear in the record. The initial criteria in NCD 240.9 that this requirement cites are not included in the supplied policy text, so the patient cannot be shown to meet them.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Two criteria apply to this E0470 order. The symptom requirement is met. The COPD-related chronic respiratory failure requirement cannot be confirmed: the record has no chronic respiratory failure diagnosis, no awake blood gas or spirometry results, and the NCD 240.9 criteria are not in the supplied text. Nothing in the record contradicts the requirement, so the decision is insufficient information rather than denied. The restrictive thoracic, central or complex sleep apnea, hypoventilation syndrome, ventilator, and continued coverage sections were left out because this patient is not in those situations. The sleep-disordered breathing test requirements were also left out because the indication is COPD-related nocturnal hypoxemia, and the sleep study shows an AHI of 2 with no sleep apnea diagnosis.",
+  "summary_sha256": "274687963017c0569763d0facb0308c8bcdece47fe5fd6957351b220446a1fe7",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

@@ -19,7 +19,7 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "L33718 is the PAP device policy that directly covers E0601 CPAP for obstructive sleep apnea. Its initial coverage criteria A-C (in-person clinical evaluation before the sleep test, a qualifying sleep test, and related requirements) match this patient: a Type I polysomnography showed AHI 14 events/hour with SpO2 nadir 81%, and the in-person evaluation preceded the study. The policy governs the E0601 order for this OSA diagnosis, while L33405 and L36902 cover sleep testing and sleep study criteria rather than the device itself.",
+  "selection_reason": "L33718 is the PAP device policy governing E0601 (CPAP) coverage for OSA. Patient has OSA diagnosed on sleep study (AHI 14, mild), an in-person evaluation (2026-03-12) preceded the sleep test (2026-03-23), and the order is for E0601 for OSA. L33718 criteria A-C (in-person evaluation, qualifying sleep test) are the applicable coverage criteria. L36902 supports the sleep test positivity but the AHI of 14 is below its 15 threshold, and L33405 covers APAP/BPAP rather than the CPAP device itself.",
   "criteria": [
     {
       "criterion": "I.A",
@@ -27,33 +27,35 @@
       "verdict": "met",
       "evidence": [
         "R152",
-        "R49",
-        "R50"
+        "R50",
+        "R49"
       ],
-      "explanation": "On 2026-03-12 Dr. Irene779 Kirlin939 saw the patient in person for evaluation of possible obstructive sleep apnea (R152, encounter R49). The attended in-laboratory polysomnography was performed on 2026-03-23 (R50), after that evaluation.",
+      "explanation": "The treating practitioner, Dr. Irene779 Kirlin939, saw the patient in person on 2026-03-12 for evaluation of possible obstructive sleep apnea (R152, R49). The attended in-laboratory polysomnography followed on 2026-03-23 (R50), so the evaluation came before the sleep test.",
       "evidence_ids": [
         "8ab24879-0a23-40e5-ae23-72d3c271455f",
-        "d9442b2e-1e7d-4cba-beb4-0eefb6421fcb",
-        "54898869-acb3-47ed-b0f9-e80297f94875"
+        "54898869-acb3-47ed-b0f9-e80297f94875",
+        "d9442b2e-1e7d-4cba-beb4-0eefb6421fcb"
       ]
     },
     {
       "criterion": "I.B",
-      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. Hypertension, ischemic heart disease, or history of stroke.",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. AHI or RDI >= 15 events per hour with a minimum of 30 events; or 2. AHI or RDI >= 5 and <= 14 events per hour with a minimum of 10 events and documentation of a. excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. hypertension, ischemic heart disease, or history of stroke.",
       "verdict": "met",
       "evidence": [
         "R82",
         "R139",
+        "R143",
         "R147",
         "R102",
         "R152",
         "R11",
         "R12"
       ],
-      "explanation": "Alternative 1 is not met because the AHI is 14 events/hour, below 15. Alternative 2 applies: the AHI of 14 is within 5 to 14, and 91 total events over 6.5 hours of sleep (R139, R143) exceeds the minimum of 10. Documentation of excessive daytime sleepiness is present: Epworth Sleepiness Scale score of 17 (R102) and reported dozing off while reading and watching television (R152). The history of myocardial infarction (R11, R12) could also satisfy 2b but is not needed.",
+      "explanation": "Alternative 1 is not met because the AHI is 14 events/hour, below 15 (R82, R147). Alternative 2 applies: the AHI is 14 with 91 events over 6.5 hours, which exceeds the 10-event minimum (R139, R143, R147). The record documents excessive daytime sleepiness through an Epworth Sleepiness Scale score of 17, which is well above the 0-9 normal range, and the patient dozing off while reading and watching television (R102, R152). A history of myocardial infarction is also recorded (R11, R12), which supports the ischemic heart disease option.",
       "evidence_ids": [
         "a779ef78-e321-407f-ac66-e4a118d85106",
         "02d53a85-e49d-46f9-983f-b4abab78779f",
+        "43b95bd4-8570-41e4-8cc9-7b0636f7462c",
         "b57b819a-9882-4f1a-8c35-765e5d30edba",
         "a0681564-f68e-4773-957b-00f96ac3b420",
         "8ab24879-0a23-40e5-ae23-72d3c271455f",
@@ -68,7 +70,7 @@
       "evidence": [
         "R81"
       ],
-      "explanation": "Record R81 (2026-04-09) documents instruction on use and care of the CPAP device by the DME supplier.",
+      "explanation": "A record entry dated 2026-04-09 documents instruction on use and care of the CPAP device given by the DME supplier (R81).",
       "evidence_ids": [
         "7fcbc1c8-4a0a-4ade-8940-a9f84a6a78e2"
       ]
@@ -78,15 +80,15 @@
       "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
       "verdict": "met",
       "evidence": [
-        "R43",
         "R50",
-        "R147"
+        "R147",
+        "R43"
       ],
-      "explanation": "The sleep test was an attended in-laboratory polysomnography, a Type I facility-based study, which is a permitted sleep test type (R43, R50, R147). The record names the study type but does not document each NCD 240.4.1 validity element separately.",
+      "explanation": "The sleep test was an attended in-laboratory polysomnography, a Type I facility-based study, performed 2026-03-23 and reported 2026-03-25 (R50, R147). The record names the test type. The validity requirements themselves are administrative and are not otherwise assessed here.",
       "evidence_ids": [
-        "8dfe88f4-3ee7-41b2-b573-55af39f0eb05",
         "54898869-acb3-47ed-b0f9-e80297f94875",
-        "b57b819a-9882-4f1a-8c35-765e5d30edba"
+        "b57b819a-9882-4f1a-8c35-765e5d30edba",
+        "8dfe88f4-3ee7-41b2-b573-55af39f0eb05"
       ]
     },
     {
@@ -96,15 +98,15 @@
       "evidence": [
         "R82",
         "R139",
-        "R147",
-        "R102"
+        "R102",
+        "R147"
       ],
-      "explanation": "The Type I study results (AHI 14 events/hour with 91 events and Epworth score 17) satisfy the AHI-based criteria in I.B, alternative 2 (see I.B).",
+      "explanation": "The results satisfy the AHI-based alternative in I.B: an AHI of 14 with at least 10 events and documented excessive daytime sleepiness (Epworth 17). The results are the same as those assessed under I.B.",
       "evidence_ids": [
         "a779ef78-e321-407f-ac66-e4a118d85106",
         "02d53a85-e49d-46f9-983f-b4abab78779f",
-        "b57b819a-9882-4f1a-8c35-765e5d30edba",
-        "a0681564-f68e-4773-957b-00f96ac3b420"
+        "a0681564-f68e-4773-957b-00f96ac3b420",
+        "b57b819a-9882-4f1a-8c35-765e5d30edba"
       ]
     },
     {
@@ -113,23 +115,17 @@
       "verdict": "met",
       "evidence": [
         "R43",
-        "R49",
-        "R50",
-        "R152",
-        "R153"
+        "R152"
       ],
-      "explanation": "The attended polysomnography order (R43) was placed by Dr. Irene779 Kirlin939. The same practitioner evaluated the patient in person (R152), documented ordering the sleep study ('Ordered a sleep study'), and reviewed the results (R153).",
+      "explanation": "The attended in-laboratory polysomnography was ordered on 2026-03-12 by Dr. Irene779 Kirlin939, who is the treating practitioner and saw the patient in person (R43, R152).",
       "evidence_ids": [
         "8dfe88f4-3ee7-41b2-b573-55af39f0eb05",
-        "d9442b2e-1e7d-4cba-beb4-0eefb6421fcb",
-        "54898869-acb3-47ed-b0f9-e80297f94875",
-        "8ab24879-0a23-40e5-ae23-72d3c271455f",
-        "b9f82d6b-cb71-4434-86f4-be8a1b1991a5"
+        "8ab24879-0a23-40e5-ae23-72d3c271455f"
       ]
     }
   ],
   "decision": "covered",
-  "decision_explanation": "All applicable criteria for initial E0601 coverage are met. The in-person evaluation preceded the Type I sleep test. The AHI of 14 with at least 10 events qualifies under alternative 2, supported by documented excessive daytime sleepiness (Epworth 17 and dozing while reading and watching television). The treating practitioner ordered the sleep test, and the supplier provided use and care instruction. Sleep Tests.2 and Sleep Tests.5 (FDA status and provider qualification) are administrative and were excluded. Continued-coverage, replacement, oxygen, accessory, humidifier, and billing rules do not apply to this initial device order.",
-  "patient_file_sha256": "670d068704565ef49c416758e9b72f450679424f3b7c4d17ca70e3b95022531d",
+  "decision_explanation": "All applicable criteria are met. The in-person evaluation preceded a Type I sleep test with AHI 14 and 91 events, which qualifies under the alternative for AHI 5-14 with documented excessive daytime sleepiness (Epworth 17). The sleep test was ordered by the treating practitioner, and the beneficiary received supplier instruction in CPAP use and care. Sleep Tests items 2 (FDA approval of the test) and 5 (provider qualification and state compliance) were omitted as regulatory status and provider requirements, not clinical documentation. Oxygen, continued-coverage, replacement, E0470 trial and accessory rules were omitted because they do not apply to this initial E0601 order.",
+  "summary_sha256": "eaf83b39d82e37cfb1292fbcca1e4561ad3f0014e732904936e7f77fde7afda9",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

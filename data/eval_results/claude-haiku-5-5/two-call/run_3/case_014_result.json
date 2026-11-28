@@ -1,0 +1,119 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the PAP device policy that directly governs E0601 (CPAP) coverage for obstructive sleep apnea. Its initial coverage criteria require an in-person clinical evaluation before the sleep test, a qualifying sleep test, and related documentation. The patient has a 2026-07-13 in-person evaluation before the sleep study, a completed sleep study showing AHI 25 events/hour with moderate OSA, and a 2026-08-06 CPAP order for E0601, so L33718 covers this order. The sleep-testing LCDs (L33405, L36902) address diagnosis and testing rather than the PAP device itself.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R94",
+        "R37",
+        "R31"
+      ],
+      "explanation": "On 2026-07-13 Dr. Whitney250 Wiza601, the treating practitioner, saw the patient in person for evaluation of possible obstructive sleep apnea (R94, R37). The sleep study was ordered at that visit (R31). The sleep test results are dated 2026-07-27 (R55), so the in-person evaluation came before the sleep test.",
+      "evidence_ids": [
+        "faf4cad4-0113-41b4-9915-4895ce7ef822",
+        "57e02b91-4463-4cd2-94ad-a41221352d84",
+        "9704775a-39ba-49e0-9d0d-b537aeb6916b"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either: (1) AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events; or (2) AHI or RDI 5 to 14 with a minimum of 10 events plus symptoms or comorbidities.",
+      "verdict": "met",
+      "evidence": [
+        "R55",
+        "R84",
+        "R85",
+        "R89"
+      ],
+      "explanation": "Alternative 1 applies. The AHI is 25 events/h, which is at or above 15, and there were 162 events, above the minimum of 30. The recording lasted 6.5 hours, so the 2-hour minimum is satisfied. The report labels the value AHI but computes it over recording time, and the study type is not named, so the AHI-versus-RDI basis cannot be confirmed. The numeric threshold is met either way. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "a2df4dbe-e39d-4f8e-8923-6ee4acb3a94f",
+        "7deab94f-b685-4392-b44b-e4b1d09e7805",
+        "d0c7dff1-ac94-463a-a421-e5f2aeae189b",
+        "8df585f8-5319-403d-b998-6befc801a585"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R54"
+      ],
+      "explanation": "The record documents instruction on use and care of the CPAP device given by the DME supplier (R54).",
+      "evidence_ids": [
+        "ea6f0dc9-8914-4c7b-ad5c-eb337dd8a020"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R31",
+        "R89"
+      ],
+      "explanation": "The record describes the test only as a sleep study (R31, R89) and never names its type. A Type I facility-based polysomnogram and a home sleep test (Types II to IV) have different validity requirements, and the record does not say which was performed. Without the type, validity under NCD 240.4.1 cannot be determined.",
+      "evidence_ids": [
+        "9704775a-39ba-49e0-9d0d-b537aeb6916b",
+        "8df585f8-5319-403d-b998-6befc801a585"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R55",
+        "R84",
+        "R85"
+      ],
+      "explanation": "The results show AHI 25 events/h with 162 events over 6.5 hours. This meets the AHI of at least 15 with at least 30 events required for coverage under the criteria in effect.",
+      "evidence_ids": [
+        "a2df4dbe-e39d-4f8e-8923-6ee4acb3a94f",
+        "7deab94f-b685-4392-b44b-e4b1d09e7805",
+        "d0c7dff1-ac94-463a-a421-e5f2aeae189b"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R31",
+        "R94"
+      ],
+      "explanation": "The sleep study was ordered by Dr. Whitney250 Wiza601 (R31). The same practitioner saw the patient in person and documented ordering a sleep study (R94), so the ordering practitioner is the treating practitioner.",
+      "evidence_ids": [
+        "9704775a-39ba-49e0-9d0d-b537aeb6916b",
+        "faf4cad4-0113-41b4-9915-4895ce7ef822"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "The in-person evaluation, the sleep test severity threshold, the device instruction, the sleep test result criteria and the treating-practitioner order are all met. The record does not name the sleep test type (Type I through IV or other), so it cannot be confirmed that the sleep test was valid under NCD 240.4.1. This criterion is therefore insufficient information, and the claim cannot be decided until the sleep test type is documented.",
+  "summary_sha256": "15317f519fa80985671ebde77fe94cd121871cbbbc14d9b377a90c3234b01d7b",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

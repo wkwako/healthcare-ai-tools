@@ -6,12 +6,16 @@
     python evaluate.py --runs 5            #judge each case 5 times, to measure run-to-run variance
 
 Each case costs two model calls (~15-20k input tokens, ~20-40 seconds). Results are saved to
-data/eval_results/<model>/, so rerunning rescores saved results instead of paying for new calls. A case is judged again
-automatically if its patient file changed since its result was saved (e.g. it was rebuilt), or if the model,
-prompts or output schema did.
+data/eval_results/<model>/<pipeline version>/, so rerunning rescores saved results instead of paying for new calls. A case is judged again
+automatically if the patient summary the model reads changed since its result was saved (the patient file was rebuilt,
+or summarize_fhir_record changed), or if the model, prompts or output schema did.
 
-Repeat runs are independent samples of the same cases: run 1 is saved in data/eval_results/<model>/ itself, and
-runs 2, 3, ... in run_2/, run_3/, ... beneath it, each cached the same way. analyze_results.py reports across them.
+Repeat runs are independent samples of the same cases, saved in run_1/, run_2/, ... in that folder, each cached the
+same way. analyze_results.py reports across them. The pipeline version is PIPELINE_VERSION in prior_auth_checker.py;
+renaming it starts a new, empty folder, so the previous version's results stay to compare against.
+
+Each model call's tokens and time are logged to the llm_calls table of the monitoring database (see monitoring.py),
+with the run and case, so analyze_monitoring.py can report each run's latency and cost. Reused results aren't logged.
 
 The scorer (score_against_answer_key) lives here rather than in prior_auth_checker.py, which is only the system
 under test: the pipeline never scores itself.
@@ -21,6 +25,7 @@ import hashlib
 import json
 import re
 from collections import Counter
+from functools import cache
 from pathlib import Path
 
 import prior_auth_checker
@@ -28,7 +33,8 @@ from prior_auth_checker import summarize_fhir_record, judge_criteria
 
 cases_path = Path(__file__).parent / "data" / "modified_patient_data"
 #one folder per model, so results from different models are kept side by side for comparison
-results_path = Path(__file__).parent / "data" / "eval_results" / prior_auth_checker.MODEL
+results_path = (Path(__file__).parent / "data" / "eval_results" / prior_auth_checker.MODEL
+                / prior_auth_checker.PIPELINE_VERSION)
 
 def load_answer_keys(case_ids=None):
     keys = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(cases_path.glob("*_answer_key.json"))]
@@ -42,6 +48,14 @@ def load_answer_keys(case_ids=None):
 def file_fingerprint(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
+@cache
+def summary_fingerprint(path):
+    """A hash of the summary the model reads for a patient file. It changes when the file is rebuilt or when
+    summarize_fhir_record changes what it writes, either of which can change a verdict. Cached, since each run checks
+    every case."""
+    summary, _ = summarize_fhir_record(path)
+    return hashlib.sha256(summary.encode("utf-8")).hexdigest()
+
 def pipeline_fingerprint():
     """Changes whenever the model, prompts or output schema change, since any of those can change a verdict"""
     p = prior_auth_checker
@@ -49,22 +63,22 @@ def pipeline_fingerprint():
     return hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()
 
 def is_current(result, key):
-    """Whether a saved result was judged on this patient file with this pipeline"""
-    return (result.get("patient_file_sha256") == file_fingerprint(cases_path / key["patient_file"])
+    """Whether a saved result was judged on the summary the model would read now, with this pipeline"""
+    return (result.get("summary_sha256") == summary_fingerprint(cases_path / key["patient_file"])
             and result.get("pipeline_sha256") == pipeline_fingerprint())
 
 def run_path(run=1):
-    """Where a run's results are saved: run 1 in results_path itself, repeat runs in run_2/, run_3/, ..."""
-    return results_path if run == 1 else results_path / f"run_{run}"
+    """Where a run's results are saved: run_1/, run_2/, ... in results_path"""
+    return results_path / f"run_{run}"
 
 def saved_runs():
     """The run numbers that have a results folder"""
-    return [1] + sorted(int(p.name.removeprefix("run_")) for p in results_path.glob("run_*") if p.is_dir())
+    return sorted(int(p.name.removeprefix("run_")) for p in results_path.glob("run_*") if p.is_dir())
 
 def get_result(key, rejudge=False, run=1):
     """The tool's result for a case in a given run: the saved one, or a new judge_criteria() run (which is then
-    saved). A saved result is only reused if neither the patient file nor the pipeline (model, prompts, schema) has
-    changed since it was judged; otherwise it is judged again."""
+    saved). A saved result is only reused if neither the patient summary nor the pipeline (model, prompts, schema)
+    has changed since it was judged; otherwise it is judged again."""
     folder = run_path(run)
     saved = folder / f"{key['case_id']}_result.json"
     patient_file = cases_path / key["patient_file"]
@@ -72,10 +86,12 @@ def get_result(key, rejudge=False, run=1):
         result = json.loads(saved.read_text(encoding="utf-8"))
         if is_current(result, key):
             return result
-        print(f"{key['case_id']}: the patient file or pipeline changed since the saved result, judging again")
+        print(f"{key['case_id']}: the patient summary or pipeline changed since the saved result, judging again")
+    import monitoring   #here rather than at the top, since monitoring imports this module
+    log_call = monitoring.call_logger("evaluation", monitoring.new_request_id(), run_id=run, case_id=key["case_id"])
     summary, refs = summarize_fhir_record(patient_file)
-    result = judge_criteria(summary, key["order"]["code"], refs) | {
-        "patient_file_sha256": file_fingerprint(patient_file), "pipeline_sha256": pipeline_fingerprint()}
+    result = judge_criteria(summary, key["order"]["code"], refs, log_call) | {
+        "summary_sha256": summary_fingerprint(patient_file), "pipeline_sha256": pipeline_fingerprint()}
     folder.mkdir(parents=True, exist_ok=True)
     saved.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
     return result

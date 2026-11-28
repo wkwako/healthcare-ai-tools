@@ -6,15 +6,17 @@ every patient/order result is judged ahead of time by this script, so the site n
     python demo.py --rejudge   #judges every combination again
 
 Patients, answer keys and results are saved in data/demo/, which is committed (unlike the other test cases), so a
-deployed copy has them. A result is out of date once the model, prompts or schema change, or the patient file is
-rebuilt; tests/test_demo.py fails until this script is run again.
+deployed copy has them. A result is out of date once the model, prompts or schema change, or the patient summary
+does (the patient file is rebuilt, or summarize_fhir_record changes); tests/test_demo.py fails until this script is
+run again.
 """
 import argparse
 import json
 import shutil
 from pathlib import Path
 
-from evaluate import cases_path, file_fingerprint, load_answer_keys, pipeline_fingerprint
+import monitoring
+from evaluate import cases_path, load_answer_keys, pipeline_fingerprint, summary_fingerprint
 from prior_auth_checker import summarize_fhir_record, judge_criteria
 
 demo_path = Path(__file__).parent / "data" / "demo"
@@ -46,8 +48,8 @@ def result_path(case_id, order):
     return demo_path / "results" / f"{case_id}_{order}.json"
 
 def is_current(result, case_id):
-    """Whether a saved result was judged on this patient file with this pipeline (model, prompts, schema)"""
-    return (result.get("patient_file_sha256") == file_fingerprint(patient_path(case_id))
+    """Whether a saved result was judged on this patient's current summary with this pipeline (model, prompts, schema)"""
+    return (result.get("summary_sha256") == summary_fingerprint(patient_path(case_id))
             and result.get("pipeline_sha256") == pipeline_fingerprint())
 
 def cached_result(case_id, order):
@@ -79,8 +81,9 @@ def build(rejudge=False):
             if saved and is_current(saved, case_id) and not rejudge:
                 continue
             print(f"Judging {case_id} with {order}...")
-            result = judge_criteria(summary, order, refs) | {
-                "patient_file_sha256": file_fingerprint(patient_path(case_id)), "pipeline_sha256": pipeline_fingerprint()}
+            log_call = monitoring.call_logger("demo", monitoring.new_request_id(), case_id=case_id)
+            result = judge_criteria(summary, order, refs, log_call) | {
+                "summary_sha256": summary_fingerprint(patient_path(case_id)), "pipeline_sha256": pipeline_fingerprint()}
             result_path(case_id, order).write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
             print(f"  {result['selected_policy']}: {result['decision']}")
 

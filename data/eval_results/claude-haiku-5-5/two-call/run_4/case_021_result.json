@@ -1,0 +1,67 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33800",
+  "selection_reason": "The order is for an E0470 bi-level device without backup rate, and L33800 (Respiratory Assist Devices) is the LCD that covers E0470 for chronic respiratory failure consequent to COPD. The patient has COPD with nocturnal hypoxemia, an AHI of 2 (below 5, so not obstructive), and an SpO2 nadir of 88% on an attended in-laboratory PSG. The record does not explicitly document the 5-minute duration at or below 88%, so that criterion is not fully confirmed. L33718 applies only to obstructive sleep apnea, which the study ruled out, and L33405 covers only sleep testing.",
+  "criteria": [
+    {
+      "criterion": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES (symptoms of sleep-associated hypoventilation documented by the treating practitioner)",
+      "policy_text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea.",
+      "verdict": "met",
+      "evidence": [
+        "R98",
+        "R144"
+      ],
+      "explanation": "The treating practitioner (Dr. Cletus494 Paucek755) documented on 2026-11-03 that the patient dozes off while reading and watching television (daytime hypersomnolence), with an Epworth Sleepiness Scale score of 11 (R98, R144). This matches the listed symptom categories. The record does not document morning headache, fatigue, cognitive dysfunction or dyspnea, but only one characteristic symptom is required by the wording given.",
+      "evidence_ids": [
+        "d938fcd8-edd8-4dc1-a6d7-aadc7b6e12d9",
+        "b71cd306-a3dd-45cd-97f5-d8eed7f1c2ad"
+      ]
+    },
+    {
+      "criterion": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES (qualifying clinical disorder: restrictive thoracic disorder, CSA or CompSA, hypoventilation syndrome, or CRF consequent to COPD)",
+      "policy_text": "A RAD (E0470, E0471) is covered for those beneficiaries with one of the following clinical disorders: restrictive thoracic disorders (i.e., neuromuscular diseases or severe thoracic cage abnormalities), CSA or CompSA, hypoventilation syndrome, or chronic respiratory failure (CRF) consequent to chronic obstructive pulmonary disease (COPD).",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48",
+        "R116",
+        "R145",
+        "R81",
+        "R139",
+        "R59",
+        "R66"
+      ],
+      "explanation": "This is one criterion with alternatives, and the record supports none of them in full. Restrictive thoracic disorder: no neuromuscular disease or severe thoracic cage abnormality is documented. CSA/CompSA: not met. The attended Type I PSG (R59, R66, R139) shows AHI 2 per hour (R81), and the CSA definition requires AHI of at least 5, so no CSA diagnosis is documented. The CompSA titration study is also absent. Hypoventilation syndrome: no arterial blood gas PaCO2 is recorded, so the PaCO2 criteria cannot be assessed. CRF consequent to COPD: COPD is documented (R48), and the treating practitioner attributes nocturnal hypoxemia to COPD with an SpO2 nadir of 88% (R116, R145). However, the record contains no chronic respiratory failure diagnosis, no awake arterial blood gas, no spirometry and no FEV1/FVC value. The criteria for this pathway sit in NCD 240.9, which is not in the policy text, so they cannot be checked. The SpO2 nadir of 88% also does not show that saturation was at or below 88% for at least 5 minutes of recording, which the hypoventilation and restrictive pathways require. The qualifying disorder therefore cannot be confirmed or excluded from the record.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a",
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc",
+        "caeb02f4-3420-4b59-b4da-37ddb8f29100",
+        "d29db9b3-8279-4d57-88a5-a94759ad3018"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "The symptom requirement is met (R98, R144). The qualifying clinical disorder requirement cannot be determined. The record documents COPD with nocturnal hypoxemia, but it has no chronic respiratory failure diagnosis, no arterial blood gas, no spirometry, and no documented duration of at or below 88% oxygen saturation. Central sleep apnea is not supported because the AHI is 2 (R81), and the restrictive thoracic pathway has no supporting evidence. The sleep-test requirements in the Sleep Tests section were not applied because the treating practitioner's documented indication is nocturnal hypoxemia from COPD with no significant obstructive sleep apnea (R145), not sleep-disordered breathing. The sections on continued coverage, replacement, beneficiaries entering Medicare, ventilators and refills were not applied because this is an initial order for an E0470 device. Coverage cannot be confirmed until the missing clinical data are documented.",
+  "summary_sha256": "274687963017c0569763d0facb0308c8bcdece47fe5fd6957351b220446a1fe7",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

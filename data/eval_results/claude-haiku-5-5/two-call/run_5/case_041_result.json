@@ -1,0 +1,179 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "All three candidates are the same Hypoglossal Nerve Stimulation for OSA policy from different MACs, and the order (64582 HGNS implant for OSA) falls under it, so any version governs. L38398 is selected. The record notes NYHA class III chronic heart failure, which the implanting surgeon documented as a contraindication, so the order is likely not coverable under this LCD's criteria. That affects the coverage outcome rather than which LCD governs. The excerpts provided do not include the full criteria text, so this could not be verified.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R100",
+        "R101"
+      ],
+      "explanation": "The record documents a 69-year-old male in the 2026-11-27 sleep medicine note and the 2026-12-18 otolaryngology note, which is well above the minimum age of 22.",
+      "evidence_ids": [
+        "90e771c2-2158-463a-92d1-6c5feda71a97",
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R67",
+        "R101"
+      ],
+      "explanation": "BMI is 29.5 kg/m2 on 2026-12-18 (R67, R101), which is below 35. Earlier BMI values of 27.86 (R65, R66) are also below 35.",
+      "evidence_ids": [
+        "14e4978b-8e7a-4e48-a8d6-822a1f829783",
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R38",
+        "R94",
+        "R39"
+      ],
+      "explanation": "An attended in-laboratory PSG was performed on 2026-07-14 (R38, R94). The first HGNS-evaluation consultation was with sleep medicine on 2026-11-27 (R39), which is within 24 months of the PSG.",
+      "evidence_ids": [
+        "b7a752d9-d1af-4b90-9040-c3b95d2f2fce",
+        "6fbdb5d4-60ad-4db5-8f53-285fe3af34fb",
+        "55b649af-bf08-4a62-b7d6-e77989996387"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Predominantly obstructive events (central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R69",
+        "R94"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI (R69, R94), which is below the 25% threshold.",
+      "evidence_ids": [
+        "f27aa099-3848-4ecf-9192-ea68b7dd77a5",
+        "6fbdb5d4-60ad-4db5-8f53-285fe3af34fb"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R57",
+        "R94"
+      ],
+      "explanation": "AHI is 32 events per hour on the 2026-07 PSG (R57, R94), which is within the 15 to 65 range.",
+      "evidence_ids": [
+        "4ea1feb0-a3dd-4815-b19f-b09ce2856d01",
+        "6fbdb5d4-60ad-4db5-8f53-285fe3af34fb"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Documentation that demonstrates CPAP failure (AHI greater than 15 despite CPAP usage) or CPAP intolerance (less than 4 hours per night, 5 nights per week, or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R58",
+        "R68",
+        "R85",
+        "R100",
+        "R101"
+      ],
+      "explanation": "The intolerance alternative applies. CPAP was used on 9 of the last 30 nights, about 2.1 nights per week, averaging 2.1 hours on nights used (R68, R58), which is below the 4 hours per night and 5 nights per week thresholds. The sleep medicine physician, a sleep expert, documented shared decision making with the patient about CPAP intolerance (R100), and the otolaryngologist also documented shared decision making (R101). The CPAP failure alternative is not met because residual AHI on CPAP is 6 (R85), but that does not affect the intolerance alternative.",
+      "evidence_ids": [
+        "0ac2c73a-1d8d-4108-a1d3-76fabd966cf5",
+        "284e03f3-1659-43f3-ab01-60cfd716fc24",
+        "45edaac0-a223-45db-8ab7-ce80e38d3d0b",
+        "90e771c2-2158-463a-92d1-6c5feda71a97",
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R41",
+        "R56",
+        "R95"
+      ],
+      "explanation": "The DISE report of 2027-01-02 states velum partial anteroposterior collapse with no complete concentric collapse (R95). The DISE was performed by the otolaryngologist (R41, R56).",
+      "evidence_ids": [
+        "05d38fb0-e476-4f7a-9258-44c13872465d",
+        "02c6e96c-97f4-4e00-9bc2-ad5401153590",
+        "f45bba1d-eee0-4456-b34a-34a39db7df0d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "met",
+      "evidence": [
+        "R101",
+        "R95"
+      ],
+      "explanation": "The otolaryngology exam documents tonsils size 1 on the Brodsky scale, a neck without masses and Mallampati class II (R101). The DISE documents only partial collapses at the velum, oropharynx and tongue base with no epiglottic collapse, and no finding is described as compromising device performance (R95).",
+      "evidence_ids": [
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076",
+        "f45bba1d-eee0-4456-b34a-34a39db7df0d"
+      ]
+    },
+    {
+      "criterion": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the listed contraindications are present, including New York Heart Association class III or IV heart failure",
+      "verdict": "not met",
+      "evidence": [
+        "R17",
+        "R101"
+      ],
+      "explanation": "The patient has chronic heart failure, NYHA class III, which is active (R17). The otolaryngologist explicitly documents this as a contraindication to hypoglossal nerve stimulation (R101). This contraindication is present, so the implant is not reasonable and necessary under this LCD.",
+      "evidence_ids": [
+        "999aedc0-0c8a-4f68-9710-366e95fb1575",
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076"
+      ]
+    },
+    {
+      "criterion": "Limitations.5",
+      "policy_text": "Shared decision making is any documented conversation between an attending provider and the patient, and not between multiple providers",
+      "verdict": "met",
+      "evidence": [
+        "R100",
+        "R101"
+      ],
+      "explanation": "The sleep medicine physician documented a shared decision-making discussion with the patient about CPAP, alternatives and HGNS risks and benefits (R100). The otolaryngologist documented a separate discussion with the patient (R101). Each is a conversation between a single provider and the patient.",
+      "evidence_ids": [
+        "90e771c2-2158-463a-92d1-6c5feda71a97",
+        "19e1bc8f-a15b-47fb-beb8-909ca9f14076"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Covered Indications 1 through 8 and Limitations 5 are met, but Limitations 3 is not met. The patient has NYHA class III chronic heart failure (R17, R101), which the LCD lists as a contraindication to hypoglossal nerve stimulation, so the requested implant is denied.",
+  "summary_sha256": "fb27c76fe122abe44b4b9a8b38c50fcc82c94e32d34045187ef800488541d920",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

@@ -1,0 +1,45 @@
+{
+  "order": "E0471",
+  "order_description": "Respiratory assist device, bi-level pressure capability, with back-up rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 38310,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "Noridian Healthcare Solutions, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0471 bi-level device with back-up rate, and the patient's condition is obstructive sleep apnea (AHI 22, obstructive events, no central or hypoventilation diagnosis documented). L33718 addresses PAP devices for OSA and states that an E0471 with a primary diagnosis of OSA is not reasonable and necessary and will be denied. L33800 covers E0471 only for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or CRF consequent to COPD, none of which is documented here. L38310 is hypoglossal nerve stimulation and does not govern this order.",
+  "criteria": [
+    {
+      "criterion": "INITIAL COVERAGE",
+      "policy_text": "A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA. If an E0471 is billed with a diagnosis of OSA, it will be denied as not reasonable and necessary.",
+      "verdict": "not met",
+      "evidence": [
+        "R38",
+        "R191",
+        "R183"
+      ],
+      "explanation": "The order is for E0471, a bi-level device with back-up rate, and the record documents obstructive sleep apnea as the diagnosis. The patient's active problem list includes obstructive sleep apnea (R38). The 2026-11-01 visit assesses obstructive sleep apnea and orders the E0471 for it (R191). The 2026-10-25 polysomnography report confirms moderate obstructive sleep apnea (R183). The policy states that E0471 is not reasonable and necessary when OSA is the primary diagnosis, so this criterion is contradicted. The other initial coverage criteria (I.A-C, II.A-D) govern E0601 and E0470 and do not apply to this E0471 order, and the sleep test section is limited to PAP devices defined as E0601 or E0470. Administrative items such as the standard written order were excluded as ordering and billing rules.",
+      "evidence_ids": [
+        "c5dc36c2-d41e-486b-9383-462946978d0a",
+        "dd0555a2-094d-4eee-a2ce-05a238af7ee1",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "The only applicable criterion is the policy's rule that E0471 is not reasonable and necessary when the primary diagnosis is obstructive sleep apnea. The record documents moderate obstructive sleep apnea confirmed by in-laboratory polysomnography, and the E0471 was ordered for that diagnosis. The claim therefore falls under the stated denial condition.",
+  "summary_sha256": "995c89c8e63a7eab194eeb943373ae186ce46a5d40780690c703bd4299293f49",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

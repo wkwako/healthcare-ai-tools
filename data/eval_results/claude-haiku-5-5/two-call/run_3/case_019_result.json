@@ -1,0 +1,45 @@
+{
+  "order": "E0471",
+  "order_description": "Respiratory assist device, bi-level pressure capability, with back-up rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 38310,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "Noridian Healthcare Solutions, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for E0471 (bi-level PAP with backup rate) and the documented primary diagnosis is obstructive sleep apnea (AHI 22, obstructive events, no central apnea or hypoventilation documented). L33718 addresses OSA directly and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0470/E0471 only for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or CRF from COPD, none of which is documented here. The order therefore falls under L33718 and does not meet its criteria.",
+  "criteria": [
+    {
+      "criterion": "INITIAL COVERAGE",
+      "policy_text": "A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA. If an E0471 is billed with a diagnosis of OSA, it will be denied as not reasonable and necessary.",
+      "verdict": "not met",
+      "evidence": [
+        "R53",
+        "R38",
+        "R191"
+      ],
+      "explanation": "The order is for an E0471 bi-level device with back-up rate (R53). The patient has an active diagnosis of obstructive sleep apnea (R38), and the 2026-11-01 visit assesses obstructive sleep apnea and orders the E0471 for it (R191). The policy states that an E0471 is not reasonable and necessary when the primary diagnosis is OSA, so this criterion is not met. The record does not identify any primary diagnosis other than OSA. The other initial coverage criteria (A through D) govern E0601 and E0470 and are not applicable to an E0471 for OSA.",
+      "evidence_ids": [
+        "7c17f9ef-a2db-4250-b99e-97d01dc09a65",
+        "c5dc36c2-d41e-486b-9383-462946978d0a",
+        "dd0555a2-094d-4eee-a2ce-05a238af7ee1"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "The only applicable criterion is the policy's explicit exclusion of E0471 when the primary diagnosis is obstructive sleep apnea. The record documents OSA as the diagnosis for this order, so the E0471 is denied as not reasonable and necessary.",
+  "summary_sha256": "995c89c8e63a7eab194eeb943373ae186ce46a5d40780690c703bd4299293f49",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

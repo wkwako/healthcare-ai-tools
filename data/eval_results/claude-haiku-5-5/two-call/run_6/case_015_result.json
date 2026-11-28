@@ -1,0 +1,123 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the PAP device policy that directly covers E0601 CPAP for obstructive sleep apnea. The patient has a new OSA diagnosis (AHI 22, moderate OSA on 2026-03-07 polysomnography), an in-person evaluation by the treating practitioner before the sleep test (2026-02-27), and a sleep test meeting the criteria, so the E0601 coverage criteria A-C of L33718 apply. L33405 and L36902 address sleep testing rather than the device coverage criteria for E0601.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R151",
+        "R48",
+        "R49"
+      ],
+      "explanation": "Dr. Irene779 Kirlin939 saw the patient in person on 2026-02-27 for evaluation of possible obstructive sleep apnea (R151), and the sleep test was performed on 2026-03-07 (R49), so the evaluation came before the sleep test.",
+      "evidence_ids": [
+        "53b78d21-694d-4e8f-aae4-089c3608b1ea",
+        "0b78bf06-c37d-4292-9d3d-5c80f893330e",
+        "fd817336-a2af-4085-8eff-55f80e58c8a8"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either (1) AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events, or (2) AHI or RDI 5 to 14 events per hour with a minimum of 10 events plus documented excessive daytime sleepiness, impaired cognition, mood disorder, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R81",
+        "R138",
+        "R146",
+        "R142",
+        "R49"
+      ],
+      "explanation": "Alternative 1 applies. The 2026-03-08 in-laboratory polysomnogram reported an AHI of 22 events/hour, which is at least 15, with 143 total apnea and hypopnea events, which is at least 30. The study was a facility-based Type I sleep study (R49, R146), so it is a valid sleep test for this purpose. Alternative 2 does not need to be assessed.",
+      "evidence_ids": [
+        "144b5ca7-72e4-430d-a202-1a846783efe8",
+        "9f39a644-7311-4ea6-b7bd-fa1d4ff1882c",
+        "6ecd2476-7ac4-4276-b000-2a5182f0bea8",
+        "1327edf8-3f9f-4cd5-a708-11b93cf9ba29",
+        "fd817336-a2af-4085-8eff-55f80e58c8a8"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R80"
+      ],
+      "explanation": "A procedure record dated 2026-03-25 documents instruction on use and care of the CPAP device given by the DME supplier.",
+      "evidence_ids": [
+        "dbece15b-e53e-48a9-8a20-22f0546acfa0"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R49",
+        "R146"
+      ],
+      "explanation": "The sleep test was an attended in-laboratory polysomnography, which is a Type I facility-based study, as the policy requires. The record shows no defect in the test type or its results.",
+      "evidence_ids": [
+        "fd817336-a2af-4085-8eff-55f80e58c8a8",
+        "6ecd2476-7ac4-4276-b000-2a5182f0bea8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R81",
+        "R138",
+        "R142",
+        "R146"
+      ],
+      "explanation": "The polysomnogram results (AHI 22 events/hour, 143 events over 6.5 hours of sleep) meet the AHI of at least 15 with at least 30 events threshold, as shown under I.B.",
+      "evidence_ids": [
+        "144b5ca7-72e4-430d-a202-1a846783efe8",
+        "9f39a644-7311-4ea6-b7bd-fa1d4ff1882c",
+        "1327edf8-3f9f-4cd5-a708-11b93cf9ba29",
+        "6ecd2476-7ac4-4276-b000-2a5182f0bea8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R151",
+        "R49"
+      ],
+      "explanation": "The 2026-02-27 note says only 'Discussed sleep testing,' which describes a discussion, not an order. The polysomnography encounter (R49) lists a sleep center technologist and does not name the ordering practitioner. The record does not document that the treating practitioner ordered the sleep test.",
+      "evidence_ids": [
+        "53b78d21-694d-4e8f-aae4-089c3608b1ea",
+        "fd817336-a2af-4085-8eff-55f80e58c8a8"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Criteria I.A, I.B, I.C, Sleep Tests.1 and Sleep Tests.3 are met. Sleep Tests.4 requires that the treating practitioner ordered the sleep test, and the record only documents that sleep testing was discussed, not ordered by that practitioner. Because a criterion lacks evidence, the decision is insufficient information. Excluded as administrative: FDA status of the test, supplier and lab qualification and state compliance, and the standard written order. Criteria for continued coverage, replacement, beneficiaries entering Medicare, and concurrent oxygen are not applicable to this initial E0601 order.",
+  "summary_sha256": "ae613e66a8a2680d22c737e71cf30ec44299d89d7e3a5662c11f3dea127a447e",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

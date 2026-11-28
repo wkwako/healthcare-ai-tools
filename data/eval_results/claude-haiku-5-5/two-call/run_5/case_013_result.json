@@ -1,0 +1,125 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the policy that governs E0601 (single-level CPAP) for obstructive sleep apnea, which matches this order and the patient's OSA diagnosis. The 2026-09-14 in-person evaluation preceded the sleep test, satisfying criterion A. Criterion B is doubtful because the 2026-09-24 overnight pulse oximetry recorded no airflow or effort channels and may not meet the policy's sleep test definition, so the coverage outcome is uncertain even though this is the governing LCD. L33405 covers APAP/BPAP and L36902 covers polysomnography testing criteria, but neither governs the E0601 order itself.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R172",
+        "R77",
+        "R68"
+      ],
+      "explanation": "On 2026-09-14 Dr. Marth98 Mayer370, the treating practitioner, saw the patient in person for evaluation of possible obstructive sleep apnea (R172, R77). The overnight oximetry was ordered the same day (R68), which is after the in-person evaluation and before the sleep test on 2026-09-24 (R78).",
+      "evidence_ids": [
+        "bd4f9359-b552-4023-a811-3212ac1efc66",
+        "39f25181-3514-4098-a53c-adeb5a7e148f",
+        "23a2925c-77fc-4964-8c84-c2c878a580c3"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "not met",
+      "evidence": [
+        "R78",
+        "R164",
+        "R143",
+        "R156",
+        "R133",
+        "R7"
+      ],
+      "explanation": "The only sleep test on record is an overnight home pulse oximetry (R78, R164). The report states no airflow or effort channels were recorded, so no AHI or RDI was calculated and none is documented anywhere in the record. Neither alternative 1 nor alternative 2 is satisfied. The Epworth score of 18 (R133) and the ischemic heart disease diagnosis (R7) could support the documentation in alternative 2 only if an AHI or RDI of 5 to 14 were established, which it is not. The oxygen saturation nadir of 84% with 17 minutes at or below 88% (R143, R156) is an oximetry finding, not an AHI or RDI.",
+      "evidence_ids": [
+        "802d8a49-d31a-4cb9-b0a8-c0b6c6a586bf",
+        "848ed5b3-dfab-4855-87da-a2618189d31b",
+        "932d7fa4-1c44-4b6f-9253-3d9d43c9feae",
+        "f3ac8489-cfac-46c9-af89-d5eb56ba983b",
+        "079c75d2-d820-4db7-a4ea-d9b691a7be1a",
+        "3becd134-79d8-dc95-a06d-daf65d9dd23d"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R116"
+      ],
+      "explanation": "Record R116 documents instruction on use and care of the CPAP device given by the DME supplier on 2026-10-08.",
+      "evidence_ids": [
+        "357ea2f2-6069-46e1-9a0d-5c926809477e"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "not met",
+      "evidence": [
+        "R78",
+        "R164"
+      ],
+      "explanation": "The sleep test named in the record is an overnight home pulse oximetry with no airflow or effort channels (R78, R164). It is not documented as a facility-based Type I study or as a Type II, III, IV or other sleep test with the required channels, so the record does not show a qualifying sleep test type.",
+      "evidence_ids": [
+        "802d8a49-d31a-4cb9-b0a8-c0b6c6a586bf",
+        "848ed5b3-dfab-4855-87da-a2618189d31b"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "not met",
+      "evidence": [
+        "R164",
+        "R143",
+        "R156"
+      ],
+      "explanation": "The test results contain no AHI or RDI, because the recording had no airflow or effort channels (R164). The results therefore cannot meet the AHI or RDI thresholds in criterion I.B, which are the coverage criteria in effect.",
+      "evidence_ids": [
+        "848ed5b3-dfab-4855-87da-a2618189d31b",
+        "932d7fa4-1c44-4b6f-9253-3d9d43c9feae",
+        "f3ac8489-cfac-46c9-af89-d5eb56ba983b"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R68",
+        "R172",
+        "R173"
+      ],
+      "explanation": "The overnight home pulse oximetry was ordered by Dr. Marth98 Mayer370 (R68), who is the treating practitioner. The note of 2026-09-14 documents Ordered a sleep study (R172).",
+      "evidence_ids": [
+        "23a2925c-77fc-4964-8c84-c2c878a580c3",
+        "bd4f9359-b552-4023-a811-3212ac1efc66",
+        "c773105f-04f8-4837-89f3-c17bd1e96a8e"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.B is not met because the only sleep test on record is an overnight home pulse oximetry with no airflow or effort channels, so no AHI or RDI was obtained to meet either threshold. Sleep Tests.1 and Sleep Tests.3 are also not met for the same reason. Because at least one applicable criterion is not met, the E0601 claim is denied. Criteria I.A, I.C and Sleep Tests.4 are met.",
+  "summary_sha256": "66abc8a3885c42d2d9474dd896eb0db5a12345bc24c11ab65aaefb9b22ecfd6b",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

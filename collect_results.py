@@ -4,7 +4,7 @@
     python collect_results.py case_002     #just these cases
 
 Writes decisions.csv (one row per case) and criteria.csv (one row per answer-key criterion) to
-data/eval_results/<model>/, the inputs for a confusion matrix later. Each row has a status:
+data/eval_results/<model>/<pipeline version>/, the inputs for a confusion matrix later. Each row has a status:
   current  the result was judged on the patient file as it is now
   stale    the patient file or pipeline (model, prompts, schema) changed since; rerun evaluate.py for this case
   missing  no saved result yet; run evaluate.py for this case

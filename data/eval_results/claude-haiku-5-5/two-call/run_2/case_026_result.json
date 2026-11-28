@@ -1,0 +1,125 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0601 single-level CPAP device for obstructive sleep apnea, which L33718 covers. The patient had an in-person evaluation for suspected OSA on 2026-10-25, before the 2026-11-03 home sleep test. That test reported an RDI of 18 events/hour with 117 events, meeting the policy's sleep-test threshold, and the treating physician ordered the device on 2026-11-12. L33405 and L36902 address sleep testing and APAP/BPAP details rather than the E0601 coverage criteria.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R184",
+        "R53"
+      ],
+      "explanation": "Dr. Damaris45 Funk324, the treating practitioner, saw the patient in person on 2026-10-25 for evaluation of possible obstructive sleep apnea (R184 states seen in person). The home sleep test was performed later, on 2026-11-03 (R53), so the evaluation came before the sleep test.",
+      "evidence_ids": [
+        "6104b08f-573b-4d93-b029-08066d7bc33c",
+        "ca80b4d2-e35d-4d5c-b0ef-63f02aedd769",
+        "e71b921d-1c37-4a19-8dc9-8b23da17f292"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria: (1) AHI or RDI >= 15 events per hour with a minimum of 30 events; or (2) AHI or RDI 5 to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or of hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R168",
+        "R159",
+        "R169",
+        "R176"
+      ],
+      "explanation": "Alternative 1 applies. The RDI is 18 events per hour (>= 15) based on 117 total apnea and hypopnea events (>= 30) over 6.5 hours of recording, as reported in the 2026-11-06 report. Alternative 2 is not needed and is not relied on.",
+      "evidence_ids": [
+        "4290cd31-a2ae-4296-8a55-5a65216af9ae",
+        "d495d97c-caaf-4d3e-92cc-a058d5afebe9",
+        "5018ba97-6a16-4b5d-b041-3a0e798f7b53",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R83"
+      ],
+      "explanation": "The record documents instruction on use and care of the CPAP device by the DME supplier on 2026-11-17.",
+      "evidence_ids": [
+        "d6da670e-ea3c-4d3a-91e2-266249f1d137"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R53",
+        "R176"
+      ],
+      "explanation": "The test is a Type IV home sleep apnea test, which is an allowed sleep test type. It was completed (R43) and has a written report with an interpretation of moderate obstructive sleep apnea (R176). The record does not describe every NCD 240.4.1 technical detail, but the test type and interpreted report are documented.",
+      "evidence_ids": [
+        "3ffd1d79-3b7f-48ab-a1c3-292ed030ef44",
+        "e71b921d-1c37-4a19-8dc9-8b23da17f292",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R159",
+        "R168",
+        "R169",
+        "R176"
+      ],
+      "explanation": "The results (RDI 18 per hour from 117 events over 6.5 hours) meet the AHI/RDI criterion of I.B.1 (>= 15 events per hour with a minimum of 30 events).",
+      "evidence_ids": [
+        "d495d97c-caaf-4d3e-92cc-a058d5afebe9",
+        "4290cd31-a2ae-4296-8a55-5a65216af9ae",
+        "5018ba97-6a16-4b5d-b041-3a0e798f7b53",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R52",
+        "R184"
+      ],
+      "explanation": "The home sleep apnea test order (R43) was placed by Dr. Damaris45 Funk324, who is the treating practitioner that evaluated the patient at R52 and R184.",
+      "evidence_ids": [
+        "3ffd1d79-3b7f-48ab-a1c3-292ed030ef44",
+        "6104b08f-573b-4d93-b029-08066d7bc33c",
+        "ca80b4d2-e35d-4d5c-b0ef-63f02aedd769"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "All applicable criteria for an initial E0601 are met: an in-person evaluation before the sleep test (I.A), a sleep test meeting the RDI 15 or greater criterion with at least 30 events (I.B.1), instruction in use and care from the supplier (I.C), and the sleep test requirements that apply to OSA diagnosis (Sleep Tests.1, 3 and 4). The FDA device status and provider qualification items under Sleep Tests (items 2 and 5) and the standard written order, humidifier and accessory rules were left out because they are regulatory, provider or ordering requirements rather than clinical facts. The continued coverage, replacement, oxygen and entering-Medicare sections do not apply to this initial order.",
+  "summary_sha256": "b8da1eaa48d870a724f41087046b7360336b4da3cdd87c2369ed1927591e2c0b",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

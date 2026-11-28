@@ -1,0 +1,185 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "The order is for HCPCS 64582 hypoglossal nerve stimulator implantation for OSA, and L38398 (First Coast) covers hypoglossal nerve stimulation for OSA with the three-component system (stimulation lead, breathing sensor lead, generator) matching the order description. L38307 (CGS) is the same policy and equally applies; L38528 (WPS) describes a different device configuration with a chest-implanted neurostimulator and is less aligned with the order's described components. Patient has severe OSA (AHI 32), CPAP intolerance despite adjustments, BMI 29.5 under 40, and no contraindications documented, so the criteria appear met under the matching policy.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R118"
+      ],
+      "explanation": "The record documents the patient as a 60-year-old male in the 2026-12-21 sleep medicine note and the 2027-01-11 otolaryngology note, which satisfies the age requirement.",
+      "evidence_ids": [
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R74",
+        "R118"
+      ],
+      "explanation": "BMI was 29.5 kg/m2 on 2027-01-11 (R74) and is restated as 29.5 kg/m2 in the otolaryngology exam (R118). This is below 35. Earlier 2025 and 2026 values of 30.24 (R72, R73) are also below 35.",
+      "evidence_ids": [
+        "2b74f373-d6f6-4e48-bdea-7e41b32731a5",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R39",
+        "R110",
+        "R40"
+      ],
+      "explanation": "Attended in-laboratory polysomnography was performed on 2026-07-27 (R39, report R110). The first HGNS evaluation consultation with the sleep medicine physician was on 2026-12-21 (R40), within 24 months of the PSG.",
+      "evidence_ids": [
+        "29c9a2b1-e75e-488c-8e12-647d495f59a6",
+        "73106edf-73f1-49d5-8370-866d3117011c",
+        "4f86b15b-9916-4c08-8b0e-d05cdfb4a84c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Predominantly obstructive events (central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R76",
+        "R110"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI, which is below 25%.",
+      "evidence_ids": [
+        "62fc7efe-f32a-4d43-b1d7-beb7b87b4d59",
+        "73106edf-73f1-49d5-8370-866d3117011c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R64",
+        "R110"
+      ],
+      "explanation": "AHI was 32 events per hour on 2026-07-28 (R64), within the 15 to 65 range, and the polysomnography report confirms severe OSA at AHI 32 (R110).",
+      "evidence_ids": [
+        "7919a8dd-54a0-43b7-8435-2b0f9a5049e2",
+        "73106edf-73f1-49d5-8370-866d3117011c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Documentation of CPAP failure (AHI greater than 15 despite CPAP usage) or CPAP intolerance (less than 4 hours per night, 5 nights per week, or CPAP returned), including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R65",
+        "R75",
+        "R117",
+        "R118",
+        "R40"
+      ],
+      "explanation": "Intolerance is met: CPAP was used on only 8 of the last 30 nights (R75), which is fewer than 5 nights per week, and averaged 1.7 hours on nights used (R65), which is under 4 hours. Shared decision making was documented by the sleep medicine physician in the 2026-12-21 consultation (R117) after consultation with a sleep expert (R40), and again by the otolaryngologist (R118). Per Limitations.5, SDM must be a documented conversation between the attending provider and the patient, and both notes describe that. Residual AHI on CPAP was 8 (R102), so the intolerance route applies rather than the failure route.",
+      "evidence_ids": [
+        "51716d6d-5ab4-4c22-9115-1c9d97bf7d5f",
+        "13b9c177-2c0d-4b45-a2cc-1e15cf14d12d",
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79",
+        "d9d3567c-d242-445a-beb7-c155be71314d",
+        "4f86b15b-9916-4c08-8b0e-d05cdfb4a84c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R111",
+        "R42",
+        "R63"
+      ],
+      "explanation": "The 2027-02-04 DISE report documents partial anteroposterior collapse at the velum and explicitly states no complete concentric collapse (R111). The DISE encounter and procedure are recorded in R42 and R63.",
+      "evidence_ids": [
+        "dcfdb01a-70ed-4724-8bd4-0cf311bd94e1",
+        "fd2db1b9-59bf-4f65-8da7-bd2d5c59b312",
+        "071ba76f-e820-4f52-95be-0f3d768f5638"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4)",
+      "verdict": "met",
+      "evidence": [
+        "R118",
+        "R111"
+      ],
+      "explanation": "The otolaryngology exam documents tonsils size 1 on the Brodsky scale, a supple neck without masses, and Mallampati class II (R118). The DISE shows only partial collapse at the oropharynx, tongue base and velum, with no epiglottic collapse (R111). The surgeon documents no anatomical contraindication and proceeds with implant planning. No finding is recorded that would compromise the device.",
+      "evidence_ids": [
+        "d9d3567c-d242-445a-beb7-c155be71314d",
+        "dcfdb01a-70ed-4724-8bd4-0cf311bd94e1"
+      ]
+    },
+    {
+      "criterion": "Limitations.3",
+      "policy_text": "HGNS is not medically reasonable and necessary when any contraindication is present, including persistent uncontrolled hypertension despite medication use, plus the other listed contraindications",
+      "verdict": "not met",
+      "evidence": [
+        "R2",
+        "R27",
+        "R66",
+        "R67",
+        "R118"
+      ],
+      "explanation": "Essential hypertension is active (R2) and the patient takes lisinopril 10 mg (R27). Blood pressure remains above controlled levels on medication: 138/107 mm Hg on 2025-06-24 (R66) and 136/104 mm Hg on 2026-06-30 (R67). This is persistent uncontrolled hypertension despite medication, which is a listed contraindication. The otolaryngology note states blood pressure is controlled (R118), but that assertion is not supported by the recorded values and is contradicted by them. The other listed contraindications are documented as absent: central/mixed apneas 8% (R76), BMI under 35 (R74), no implanted device, no neuromuscular disease, no hypoglossal palsy, no significant pulmonary, valvular, heart failure or arrhythmia history, no serious mental illness, no other sleep disorder, no anticipated MRI, and able to operate the remote (R118). Pregnancy does not apply to a male patient.",
+      "evidence_ids": [
+        "fd51467b-6db3-bca2-b05e-68e95a185011",
+        "fd51467b-6db3-bca2-9f59-d62eacf303d6",
+        "fd51467b-6db3-bca2-3ae8-47f3d9f8351d",
+        "fd51467b-6db3-bca2-2065-053e4f59f745",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Place of Services (POS)",
+      "policy_text": "Hypoglossal nerve stimulation for the treatment of OSA must be furnished in accordance with the accepted standards of medical practice in a setting appropriate to the patient's medical needs and condition",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R28",
+        "R31"
+      ],
+      "explanation": "The record lists operating room environment entries (R28, R31) but does not link any of them to the planned implantation, and no setting for the implant procedure is documented in the order or notes. The setting therefore cannot be confirmed from the record.",
+      "evidence_ids": [
+        "fd51467b-6db3-bca2-f3c0-645f12e56d0a",
+        "fd51467b-6db3-bca2-efc2-e3de24ea2a8e"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Covered Indications 1 through 8 are met, but Limitations.3 is not met. The patient has persistent uncontrolled hypertension despite lisinopril, with recorded blood pressures of 138/107 (R66) and 136/104 (R67), which is a listed contraindication. The surgeon's statement that blood pressure is controlled (R118) conflicts with these values. Because one applicable criterion is not met, the request is denied regardless of the remaining insufficient item on the place of service. Provider credentials, device training and DISE certification requirements were excluded as administrative, and Limitations.1 and 2 were not applied because they address other indications and non-FDA devices.",
+  "summary_sha256": "497ae195ac413fdfd63892e158f2c6a7fcad1a8024dca85fbd0f5aff104b9f9a",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

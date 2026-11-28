@@ -19,10 +19,10 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "The order is for E0471 (bi-level with back-up rate), and the patient's diagnosis is obstructive sleep apnea (AHI 32, obstructive events on DISE, no documented central apnea, hypoventilation, or COPD). L33718 explicitly states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0471 only for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or CRF from COPD, none of which is documented. The hypoglossal nerve stimulator implant in the chart (order R20) is governed by L38310, not by this E0471 order.",
+  "selection_reason": "The order is for an E0471 bi-level PAP device with back-up rate, and the patient's condition is severe obstructive sleep apnea (AHI 32), not hypoventilation, CSA, restrictive thoracic disorder, or COPD-related CRF. L33718 directly addresses E0471 for OSA and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary, so the order would be denied under it. L33800 covers E0471 only for the non-OSA conditions, and L38310 covers hypoglossal nerve stimulation, which is the procedure the notes describe but not the E0471 code ordered.",
   "criteria": [
     {
-      "criterion": "INITIAL COVERAGE",
+      "criterion": "INITIAL COVERAGE: E0471 is not reasonable and necessary if the primary diagnosis is OSA",
       "policy_text": "A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA. If an E0471 is billed with a diagnosis of OSA, it will be denied as not reasonable and necessary.",
       "verdict": "not met",
       "evidence": [
@@ -31,7 +31,7 @@
         "R81",
         "R82"
       ],
-      "explanation": "The ordered item is E0471, a bi-level device with back-up rate. The record documents obstructive sleep apnea as an active diagnosis (R17, 2025-11-06). The 2025-11-05 polysomnography report (R76) describes severe OSA with AHI 32, and the 2026-03-06 sleep medicine note (R81) and the 2026-03-31 otolaryngology note (R82) both assess the patient for OSA. The record gives no diagnosis other than OSA for which this device would be used, so OSA is the primary diagnosis and this policy makes E0471 not reasonable and necessary. Coverage for E0471 with non-OSA diagnoses is governed by the separate RAD LCD, and the record contains no such diagnosis. Note that the record's order entry (R20) is for hypoglossal nerve neurostimulator implantation, not E0471, and the patient's existing device (R19) is described only as a CPAP unit. Those discrepancies do not change the outcome for the E0471 order as written.",
+      "explanation": "The order is for E0471, and the record's only sleep-related diagnosis is obstructive sleep apnea, active since 2025-11-17 (R17). The 2025-11-05 polysomnography report confirms severe OSA with AHI 32 (R76). The sleep medicine and otolaryngology notes treat OSA as the condition being managed (R81, R82). Nothing in the record gives a different primary diagnosis, so the E0471 would be billed with an OSA primary diagnosis, which the policy excludes. The record does not show a separate E0471 order (R20 is the hypoglossal nerve stimulator implant), but the diagnosis criterion is contradicted by the record regardless.",
       "evidence_ids": [
         "3c239a52-a77d-40a7-b74c-f6117ba39184",
         "a34ac905-6a52-467c-b131-72813a395d74",
@@ -41,7 +41,7 @@
     }
   ],
   "decision": "denied",
-  "decision_explanation": "The only applicable criterion is the policy's explicit rule that E0471 billed with an OSA diagnosis is not reasonable and necessary. The patient has active, polysomnography-confirmed OSA (R17, R76), so the E0471 order is denied. The E0470/E0601 criteria and sleep-test requirements apply only to PAP devices for OSA treatment as defined in this policy, and E0471 is excluded from that definition, so they were not assessed for this order.",
-  "patient_file_sha256": "f2c21dab22744221f88dc52203212870fd49bd0c5f60ce71e2f91bf60c8da769",
+  "decision_explanation": "The only applicable criterion is the policy's exclusion of E0471 when the primary diagnosis is OSA. The patient's primary diagnosis is OSA (R17, R76, R81, R82), so the criterion is not met and the E0471 is not reasonable and necessary under this LCD.",
+  "summary_sha256": "83fa2d41cd98190feb9de68455f798ad0cbb6722d301d7c2d152896c4e48e591",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

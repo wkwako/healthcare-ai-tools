@@ -1,0 +1,89 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (PAP Devices for the Treatment of OSA) is the policy that governs coverage of E0601 CPAP devices. Its criteria require an in-person clinical evaluation before the sleep test (documented 2026-09-20), a qualifying sleep test (AHI 22 with 143 events, meeting the AHI of 15 or greater threshold), and the device being used for OSA treatment. L33405 and L36902 address sleep testing rather than the CPAP device itself, so L33718 is the governing LCD for this order.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R160",
+        "R78",
+        "R104"
+      ],
+      "explanation": "On 2026-09-20 Dr. Chang901 Kutch271 saw the patient in person for evaluation of possible obstructive sleep apnea (R160), and a sleep apnea assessment was recorded that day (R104). The attended polysomnography was on 2026-09-27 (R79), so the evaluation came before the sleep test. Dr. Chang901 is the treating practitioner, as shown by the sleep study order (R67) and the follow-up visit (R161).",
+      "evidence_ids": [
+        "e0b93821-62e4-4f99-b852-ff1046e47d62",
+        "f2ed3b0c-b28e-42fe-aec7-4b82e51174ba",
+        "f54e101b-f8dc-4aca-96b2-048581513811"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R105",
+        "R147",
+        "R148",
+        "R151",
+        "R79"
+      ],
+      "explanation": "Alternative 1 applies. The AHI is 22 events/h (R105, R151), which is at least 15, and 143 total apnea and hypopnea events were recorded (R147), which is at least 30. The study covered 6.5 hours of sleep (R148), so the 2-hour minimum rule does not change the count. The sleep test was a Type I attended in-laboratory polysomnogram (R79, R151). Alternative 2 is not needed. The results meet the coverage criteria in effect for the date of service, which is the 'Sleep Tests.3' requirement and is checked here.",
+      "evidence_ids": [
+        "42f0fee6-a531-48e5-b07c-3892d0f2d5c0",
+        "40ba81a3-1157-402e-b4da-bb25bf09b7c5",
+        "4c078b1d-70b7-4211-8a5a-7b2bc1dec0f9",
+        "301b87c7-1a8d-4fec-aab8-a13493b9bffe",
+        "55c69a99-e58f-4167-aed6-fa111345f258"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record shows that the CPAP order was sent to a DME supplier (R161), but it does not document that the supplier gave the beneficiary or a caregiver instruction in proper use and care of the device. The device has not yet been dispensed, so this requirement cannot be confirmed from the record.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R67",
+        "R160",
+        "R161"
+      ],
+      "explanation": "Dr. Chang901 Kutch271, the treating practitioner, ordered the attended in-laboratory polysomnography (R67). The 2026-09-20 note documents 'Ordered a sleep study' (R160). The sleep test was completed on 2026-09-27 (R79).",
+      "evidence_ids": [
+        "dcbf5dae-bc33-45b7-8057-6b467767b30b",
+        "e0b93821-62e4-4f99-b852-ff1046e47d62",
+        "b4a2d145-9ef0-48fe-a0cc-eef3d39100ab"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Criteria I.A, I.B and Sleep Tests.4 are met. Criterion I.C (supplier instruction in proper use and care of the device) is not documented in the record, so coverage cannot be confirmed. Sleep Tests items 1, 2 and 5 concern the test's regulatory status and the provider's Medicare enrollment and state compliance, so they were treated as administrative and left out. Continued-coverage, replacement, oxygen, and beneficiaries-entering-Medicare sections do not apply to this initial E0601 order.",
+  "summary_sha256": "c6a5d95e72aa286ff417ea2cee9a1265c47397bc257915e5d0c04211616ecce0",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

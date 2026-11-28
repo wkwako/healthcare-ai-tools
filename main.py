@@ -86,7 +86,7 @@ def evidence_lines(summary):
 def respond(request, info, row):
     """Saves the request's monitoring row, then renders the page. The row's id goes on the page so feedback on the
     decision can be matched to it."""
-    info |= {"request_id": monitoring.log_request(row), "feedback_enabled": monitoring.FEEDBACK_ENABLED,
+    info |= {"row_id": monitoring.log_request(row), "feedback_enabled": monitoring.FEEDBACK_ENABLED,
              "feedback_choices": monitoring.FEEDBACK_CHOICES}
     return render(request, info)
 
@@ -162,10 +162,13 @@ async def check_prior_auth(request: Request, file: UploadFile = File(...), order
         info["error"] = "That file doesn't look like a FHIR patient bundle the tool can read."
         return respond(request, info, row | {"status": "invalid record", "error": f"summary failed: {e!r}"})
 
+    #one id for this check's model calls (llm_calls) and its requests row, so the two can be joined
+    row["request_id"] = monitoring.new_request_id()
+    log_call = monitoring.call_logger("website", row["request_id"])
     #judge_criteria blocks for ~30 seconds, so it runs in a worker thread to keep the server responsive
     started = time.perf_counter()
     try:
-        result = await run_in_threadpool(judge_criteria, summary, order, refs)
+        result = await run_in_threadpool(judge_criteria, summary, order, refs, log_call)
     except (anthropic.APIError, RuntimeError) as e:
         info["error"] = f"The analysis failed: {e}"
         return respond(request, info, row | {"status": "failed", "error": str(e),
@@ -174,8 +177,8 @@ async def check_prior_auth(request: Request, file: UploadFile = File(...), order
     return show_result(request, info, row, result, summary, warnings, monitoring.find_test_case(contents))
 
 @app.post("/prior-auth-checker/feedback", response_class=HTMLResponse)
-async def prior_auth_feedback(request: Request, request_id: int = Form(...), feedback: str = Form(...)):
-    saved = monitoring.FEEDBACK_ENABLED and monitoring.record_feedback(request_id, feedback)
+async def prior_auth_feedback(request: Request, row_id: int = Form(...), feedback: str = Form(...)):
+    saved = monitoring.FEEDBACK_ENABLED and monitoring.record_feedback(row_id, feedback)
     return render(request, {"feedback_saved": saved})
 
 @app.get("/denial-validator", response_class=HTMLResponse)

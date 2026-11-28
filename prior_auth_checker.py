@@ -1,5 +1,6 @@
 import base64
 import json
+import time
 from datetime import date
 from pathlib import Path
 from dotenv import load_dotenv
@@ -14,6 +15,9 @@ SKIPPED_TYPES = {"Claim", "ExplanationOfBenefit", "SupplyDelivery", "Immunizatio
                  "Medication", "MedicationAdministration", "ImagingStudy", "Provenance"}
 #how many values to show per observation name (e.g. the last 3 blood pressures)
 MAX_VALUES_PER_OBSERVATION = 3
+#how many clinical notes to show, newest first. Synthea's notes repeat the patient's whole history, so a patient with
+#many visits (one test patient has 84 notes in 2 years) would otherwise get a summary of 100K+ tokens
+MAX_NOTES = 10
 
 def concept_name(concept):
     """Returns the readable name of a FHIR CodeableConcept"""
@@ -64,7 +68,8 @@ def decode_note(document):
 def summarize_fhir_record(record, lookback_years=2):
     """Turns a Synthea FHIR bundle (a file path, or the already-parsed bundle) into a compact text summary for the LLM.
     Conditions, active medications, devices and orders are always included; encounters, procedures,
-    observations, reports and notes only from the last lookback_years before the record's latest date.
+    observations, reports and notes only from the last lookback_years before the record's latest date, and only the
+    latest MAX_NOTES notes.
     Each line is tagged [R1], [R2], ... so the LLM can cite evidence.
     Returns (summary, refs), where refs maps each tag to its FHIR resource id."""
     bundle = record if isinstance(record, dict) else json.loads(Path(record).read_text(encoding="utf-8"))
@@ -139,8 +144,8 @@ def summarize_fhir_record(record, lookback_years=2):
             lines.append(f"{tag(report)} {resource_date(report)} {resource_name(report)}: {report['conclusion']}")
 
     #Synthea stores each note twice (DiagnosticReport + DocumentReference), so only the DocumentReference is used
-    lines.append("\nCLINICAL NOTES:")
-    for document in of_type("DocumentReference"):
+    lines.append(f"\nCLINICAL NOTES (latest {MAX_NOTES}):")
+    for document in of_type("DocumentReference")[-MAX_NOTES:]:
         author = ", ".join(a.get("display", "") for a in document.get("author", []))
         lines.append(f"{tag(document)} {resource_date(document)} note by {author or 'unknown'}:\n{decode_note(document)}\n")
 
@@ -149,6 +154,9 @@ def summarize_fhir_record(record, lookback_years=2):
 #Haiku while developing (~1/40th of Opus's per-token price); "claude-opus-5-5" for final results.
 #Eval results are saved per model, so switching back doesn't overwrite either set.
 MODEL = "claude-haiku-5-5"
+#a name for this version of the pipeline. Eval results are saved per version, so rename it before a change you want
+#to compare against the current results (otherwise they're judged again and overwritten). Logged with each call too.
+PIPELINE_VERSION = "two-call"
 #how many distinct policies retrieval hands to the LLM to choose from
 CANDIDATE_POLICIES = 3
 
@@ -182,8 +190,10 @@ def load_policy_text(lcd_id):
     policy = json.loads((lcd_path / "clean" / f"L{lcd_id}.json").read_text(encoding="utf-8"))
     return "\n\n".join(policy["sections"].values())
 
-def ask_claude(system, prompt, schema, effort):
-    """Sends one request and returns the response parsed as JSON matching schema"""
+def ask_claude(system, prompt, schema, effort, purpose, log_call=None):
+    """Sends one request and returns the response parsed as JSON matching schema. If given, log_call(purpose,
+    response, latency_seconds) is called with each response, to record its tokens and time (monitoring.call_logger)."""
+    started = time.perf_counter()
     #no refusal fallback: a different model answering some cases would confound the evaluation
     response = client.messages.create(
         model=MODEL,
@@ -192,6 +202,9 @@ def ask_claude(system, prompt, schema, effort):
         system=system,
         messages=[{"role": "user", "content": prompt}],
     )
+    #logged before the checks below, since refused and cut-off responses are billed too
+    if log_call:
+        log_call(purpose, response, time.perf_counter() - started)
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Claude declined the request: {response.stop_details}")
     if response.stop_reason == "max_tokens":
@@ -285,12 +298,13 @@ JUDGE_SCHEMA = {
     "additionalProperties": False,
 }
 
-def judge_criteria(pt_summary, order, refs=None):
+def judge_criteria(pt_summary, order, refs=None, log_call=None):
     """Decides a prior authorization order (a HCPCS code, e.g. "E0601") against the patient summary.
     1. RAG: finds the top 3 LCDs for the order code + description
     2. LLM call: picks the LCD that governs the order
     3. LLM call: judges each of that LCD's criteria against the patient summary
     refs (from summarize_fhir_record) maps the evidence tags back to FHIR resource ids.
+    log_call (from monitoring.call_logger), if given, records each LLM call's tokens and time.
     Returns a dict with the policy, the decision ("covered", "denied" or "insufficient information"),
     and each criterion's verdict with evidence."""
     description = order_description(order)
@@ -306,7 +320,7 @@ def judge_criteria(pt_summary, order, refs=None):
         SELECT_SYSTEM,
         f"<order>{order_text}</order>\n\n<patient_record>\n{pt_summary}\n</patient_record>\n\n{candidate_text}\n\n"
         "Which candidate LCD governs this order?",
-        select_schema(candidates), effort="low")
+        select_schema(candidates), effort="low", purpose="policy selection", log_call=log_call)
 
     result = {
         "order": order,
@@ -325,7 +339,7 @@ def judge_criteria(pt_summary, order, refs=None):
         f"<policy lcd=\"L{lcd_id}\">\n{load_policy_text(lcd_id)}\n</policy>\n\n<order>{order_text}</order>\n\n"
         f"<patient_record>\n{pt_summary}\n</patient_record>\n\n"
         "Judge each applicable criterion of this policy for this order, then decide.",
-        JUDGE_SCHEMA, effort="high")
+        JUDGE_SCHEMA, effort="high", purpose="judge criteria", log_call=log_call)
 
     #swap tags for FHIR ids so verdicts can be scored against an answer key; unknown tags are kept as-is
     if refs:
