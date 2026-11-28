@@ -1,0 +1,123 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the policy governing E0601 CPAP for obstructive sleep apnea. The patient had an in-person evaluation on 2026-10-25 before the home sleep test on 2026-11-03, and the test showed an RDI of 18 events/hour with 117 events, which meets the RDI of 15 or more threshold. L33718 covers E0601 when these criteria are met. L36902 supports the sleep test criteria but does not govern the device order, and L33405 addresses APAP and BPAP rather than the E0601 device.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R184",
+        "R53"
+      ],
+      "explanation": "Dr. Damaris45 Funk324, the treating practitioner, saw the patient in person on 2026-10-25 for evaluation of possible obstructive sleep apnea (R184 states 'seen in person'; R52 is the matching encounter). The home sleep test was performed afterward, on 2026-11-03 (R53), so the evaluation came before the sleep test.",
+      "evidence_ids": [
+        "6104b08f-573b-4d93-b029-08066d7bc33c",
+        "ca80b4d2-e35d-4d5c-b0ef-63f02aedd769",
+        "e71b921d-1c37-4a19-8dc9-8b23da17f292"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of symptoms or comorbidities.",
+      "verdict": "met",
+      "evidence": [
+        "R159",
+        "R168",
+        "R169",
+        "R176"
+      ],
+      "explanation": "Alternative 1 applies. The RDI is 18 events per hour (R159), which meets the threshold of 15 or more, and there are 117 apnea and hypopnea events (R168), which meets the minimum of 30. The recording lasted 6.5 hours (R169), so the 2-hour adjustment does not apply. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "d495d97c-caaf-4d3e-92cc-a058d5afebe9",
+        "4290cd31-a2ae-4296-8a55-5a65216af9ae",
+        "5018ba97-6a16-4b5d-b041-3a0e798f7b53",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R83"
+      ],
+      "explanation": "The record documents 'Instruction on use and care of continuous positive airway pressure (cpap) device by DME supplier' (R83), dated 2026-11-17.",
+      "evidence_ids": [
+        "d6da670e-ea3c-4d3a-91e2-266249f1d137"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R53",
+        "R176"
+      ],
+      "explanation": "The sleep test is a Type IV home sleep apnea test with 3-channel airflow (R43, R53, R176), a test type this policy accepts. The report gives the recording time, event counts and RDI. The record does not document each NCD 240.4.1 technical detail, but the test type and its reported results are present.",
+      "evidence_ids": [
+        "3ffd1d79-3b7f-48ab-a1c3-292ed030ef44",
+        "e71b921d-1c37-4a19-8dc9-8b23da17f292",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R159",
+        "R168",
+        "R176"
+      ],
+      "explanation": "The RDI of 18 events per hour with 117 events over 6.5 hours meets the AHI/RDI criterion of 15 or more events per hour with at least 30 events (see I.B.1).",
+      "evidence_ids": [
+        "d495d97c-caaf-4d3e-92cc-a058d5afebe9",
+        "4290cd31-a2ae-4296-8a55-5a65216af9ae",
+        "7e68de17-6c91-4442-929c-04bf3289a525"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R184",
+        "R185"
+      ],
+      "explanation": "The home sleep apnea test was ordered by Dr. Damaris45 Funk324 (R43). The same practitioner documented the decision to order the sleep study (R184) and reviewed the results (R185). This practitioner is the treating practitioner who performed the in-person evaluation.",
+      "evidence_ids": [
+        "3ffd1d79-3b7f-48ab-a1c3-292ed030ef44",
+        "ca80b4d2-e35d-4d5c-b0ef-63f02aedd769",
+        "5fc96058-d73b-46ae-9e0f-6123c049ccea"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "All applicable criteria for an initial E0601 are met. The in-person evaluation preceded the sleep test (I.A). The RDI of 18 events per hour with 117 events meets the threshold (I.B.1). Instruction in use and care was given by the supplier (I.C). The sleep test is a permitted Type IV home test, its results meet the criteria, and the treating practitioner ordered it (Sleep Tests.1, .3, .4). Sleep Tests.2 (FDA status of the test) and Sleep Tests.5 (provider qualification and state compliance) were left out because they are regulatory requirements the clinical record would not document. Criteria for E0470, continued coverage, replacement, oxygen, accessories, refills and standard written orders were left out because they do not apply to this initial E0601 order or are administrative.",
+  "summary_sha256": "b8da1eaa48d870a724f41087046b7360336b4da3cdd87c2369ed1927591e2c0b",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

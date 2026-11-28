@@ -1,0 +1,125 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (Positive Airway Pressure Devices for the Treatment of OSA) governs E0601 CPAP coverage. Criteria for E0601 include an in-person clinical evaluation before the sleep test, and a sleep test meeting specified criteria. The patient had an in-person evaluation on 2026-04-11 before the 2026-04-30 home sleep apnea test, which showed RDI 22 events/hour (143 events over 6.5 hours), meeting the AHI/RDI threshold of 15 or more with at least 30 events in L36902's criteria as well. The patient has moderate OSA, so the order is covered under the PAP device policy.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R191",
+        "R108",
+        "R76",
+        "R77"
+      ],
+      "explanation": "The 2026-04-11 note by the treating practitioner Dr. Bea654 Schiller186 documents that the patient was seen in person for evaluation of possible obstructive sleep apnea. This came before the home sleep test on 2026-04-30 (R77).",
+      "evidence_ids": [
+        "f6c40ab8-45ec-4d68-a0d8-a52624a9ac71",
+        "2eda8108-7294-43b1-9bf3-140e0f56b603",
+        "39f5d460-cb41-437d-ab25-cf1fdb2cce0d",
+        "4bf2f908-7877-4d6b-b2b1-d31e2bbb1cc6"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria: (1) the AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or (2) the AHI or RDI is 5 to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders or insomnia, or of hypertension, ischemic heart disease or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R176",
+        "R177",
+        "R184"
+      ],
+      "explanation": "Alternative 1 applies. The 2026-05-01 home sleep test reports an RDI of 22 events per hour with 143 total apnea and hypopnea events over 6.5 hours of recording. This satisfies RDI of at least 15 per hour with at least 30 events. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "6a15199b-fb66-415d-abcd-49b32711a2e9",
+        "ddefece1-d3f0-44f8-b47f-979d63acd58b",
+        "3d422f50-f448-4ef2-9c71-a1ab22c2f960",
+        "6d358d74-94bd-45a9-80d1-17d7bda35489"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R109"
+      ],
+      "explanation": "The record documents that on 2026-05-18 the DME supplier gave instruction on use and care of the CPAP device.",
+      "evidence_ids": [
+        "a4e54e4e-42da-44a6-a162-a7ef8beb171e"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R77",
+        "R184",
+        "R177"
+      ],
+      "explanation": "The sleep test is named as a Type III, 4-channel home sleep apnea test performed 2026-04-30. The recording time of 6.5 hours meets the 2-hour minimum for AHI/RDI calculation under the definitions in this policy. The record does not describe the other NCD validity elements in detail, but the test type and duration are documented.",
+      "evidence_ids": [
+        "4bf2f908-7877-4d6b-b2b1-d31e2bbb1cc6",
+        "6d358d74-94bd-45a9-80d1-17d7bda35489",
+        "3d422f50-f448-4ef2-9c71-a1ab22c2f960"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R176",
+        "R177",
+        "R184"
+      ],
+      "explanation": "The sleep test results meet the current AHI/RDI criterion. The RDI is 22 per hour with 143 events, which satisfies the threshold of at least 15 per hour with at least 30 events.",
+      "evidence_ids": [
+        "6a15199b-fb66-415d-abcd-49b32711a2e9",
+        "ddefece1-d3f0-44f8-b47f-979d63acd58b",
+        "3d422f50-f448-4ef2-9c71-a1ab22c2f960",
+        "6d358d74-94bd-45a9-80d1-17d7bda35489"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R77",
+        "R191"
+      ],
+      "explanation": "The home sleep test record lists Dr. Bea654 Schiller186 as the encounter practitioner. The 2026-04-11 note only says 'Discussed sleep testing,' and the 2026-05-12 note reviews the test that was already done. Neither document explicitly records the treating practitioner ordering the sleep test. Discussing or performing it is not enough, so the ordering action is not documented.",
+      "evidence_ids": [
+        "4bf2f908-7877-4d6b-b2b1-d31e2bbb1cc6",
+        "f6c40ab8-45ec-4d68-a0d8-a52624a9ac71"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Criteria I.A, I.B (alternative 1), I.C and Sleep Tests.1 and .3 are met. Sleep Tests.4 is not documented: the record does not explicitly show that the treating practitioner ordered the 2026-04-30 home sleep test, and a discussion of sleep testing does not satisfy the requirement. Because one applicable criterion lacks evidence, the decision is insufficient information. The humidifier, oxygen, replacement, re-qualification and continued-coverage sections do not apply to this initial E0601 request. The sleep test ordered-by documentation would need to be obtained to finish the review.",
+  "summary_sha256": "1d1c58cf5751a8e860cf289dca89eb3a1f7eef2cfaaec1f141f52b2031472192",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

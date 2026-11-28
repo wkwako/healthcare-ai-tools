@@ -1,0 +1,103 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (Positive Airway Pressure Devices for the Treatment of Obstructive Sleep Apnea) directly governs E0601 CPAP device coverage. Criteria for an E0601 include an in-person clinical evaluation prior to the sleep test, and a sleep test meeting AHI/RDI thresholds. The patient has obstructive sleep apnea with an AHI of 22 on an attended in-laboratory polysomnography on 2026-12-05, a clinical evaluation by the treating physician, and an active CPAP order for E0601. L36902 supports the sleep-test threshold, but the device coverage criteria are in L33718.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R86",
+        "R98"
+      ],
+      "explanation": "The attended in-laboratory polysomnography was ordered 2026-11-23 (R86) and performed 2026-12-05 (R97), with suspected OSA as the reason. The only in-person OSA-directed encounter documented is the 2026-12-14 review of sleep results (R98), which is after the test. The pre-test encounters (R88-R96) are for dental, eye, general, emergency or drug rehabilitation care and do not document an evaluation for sleep apnea. The record does not show the required pre-test evaluation, so this cannot be judged met or not met.",
+      "evidence_ids": [
+        "bb700a61-d215-4183-8c8a-98d13b87ef42",
+        "a7971494-76c4-462e-ae1e-56749bb34884"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R241",
+        "R242",
+        "R247"
+      ],
+      "explanation": "Alternative 1 applies. The Type I attended polysomnography of 2026-12-06 shows an AHI of 22 per hour (R170) and 143 total apnea and hypopnea events over 6.5 hours of sleep (R241, R242). Both the AHI of at least 15 and the minimum of 30 events are met (R247). Alternative 2 is not needed.",
+      "evidence_ids": [
+        "fc0fb0d7-1d21-4700-88fe-f7c7a0ef2a25",
+        "1efb35c4-5f28-4ed1-8c98-71eaffebfc43",
+        "694ea86f-0f0d-4eb4-868f-57a76f3b70de",
+        "6332789c-1421-46c6-9967-390766f7b591"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R169"
+      ],
+      "explanation": "On 2026-12-16 the beneficiary received instruction on use and care of the CPAP device from the DME supplier (R169).",
+      "evidence_ids": [
+        "a664d732-0795-4c04-b36b-192c701a1ff7"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R241",
+        "R242",
+        "R247"
+      ],
+      "explanation": "The sleep test results meet the AHI criterion in effect: AHI 22 per hour with 143 events, which is at least 15 per hour with at least 30 events (R170, R241, R242, R247). This is the same finding as I.B.1.",
+      "evidence_ids": [
+        "fc0fb0d7-1d21-4700-88fe-f7c7a0ef2a25",
+        "1efb35c4-5f28-4ed1-8c98-71eaffebfc43",
+        "694ea86f-0f0d-4eb4-868f-57a76f3b70de",
+        "6332789c-1421-46c6-9967-390766f7b591"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R86"
+      ],
+      "explanation": "The attended in-laboratory polysomnography was ordered by Dr. Ignacio Cortés (R86). Dr. Cortés is the practitioner managing the beneficiary's sleep apnea (R257), so the sleep test was ordered by the treating practitioner.",
+      "evidence_ids": [
+        "bb700a61-d215-4183-8c8a-98d13b87ef42"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Criteria I.B, I.C, Sleep Tests.3 and Sleep Tests.4 are met. Criterion I.A, the in-person clinical evaluation for sleep apnea before the sleep test, is not documented in the record. No criterion is contradicted by the record, so the decision is insufficient information rather than denied. Sleep Tests.1, .2 and .5 (test validity under NCD 240.4.1, FDA status, and provider compliance) were left out as regulatory and provider requirements. Standard written order, refill, documentation and coding rules were left out as administrative. The heated humidifier criterion was left out because this order is for the E0601 device only. Continued coverage, replacement, entering-Medicare and oxygen criteria do not apply to this initial request.",
+  "summary_sha256": "a60d92dfde6ed0899834141bbc4c1746863b622bc0a28e3c5432fa584f8bd489",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

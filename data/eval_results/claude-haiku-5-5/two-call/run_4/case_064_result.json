@@ -1,0 +1,59 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "Three candidates are the same HGNS policy from different contractors; L38398 describes the FDA-approved hypoglossal nerve stimulation system (stimulation lead, breathing sensor lead, generator) matching the ordered implant (64582), and it covers this patient's severe OSA (AHI 32) with CPAP intolerance. Per instructions, any version covering the order may be selected, so L38398 is chosen.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1 (age 22 or older)",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R110",
+        "R111"
+      ],
+      "explanation": "The 2026-10-17 otolaryngology note describes a 53 year-old male, and the 2026-09-16 sleep medicine note also gives age 53. This satisfies the age requirement.",
+      "evidence_ids": [
+        "356eaf5c-5431-4f9c-9fa6-87d059c2ae56",
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2 (BMI less than 35)",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R69",
+        "R111",
+        "R68"
+      ],
+      "explanation": "",
+      "evidence_ids": [
+        "b4ac0bbe-8528-454d-b107-9dce5af7b421",
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90",
+        "ec084d82-e517-88af-ba3b-2203bba02c52"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "",
+  "summary_sha256": "e53fc21e982e6e097f9d34b0c363953b3aaa3f7fcb9127e875be83ba35380a05",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

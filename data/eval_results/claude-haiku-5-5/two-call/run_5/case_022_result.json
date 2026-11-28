@@ -1,0 +1,123 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for E0601 (CPAP device) for obstructive sleep apnea. L33718 (Positive Airway Pressure Devices for the Treatment of OSA) is the policy that directly governs coverage of E0601 for OSA, with criteria for an in-person clinical evaluation prior to sleep test and a qualifying sleep test. The patient has moderate OSA (AHI 22) documented on a Type I polysomnography on 2026-12-08 with an in-person evaluation, so the device coverage criteria apply. L36902 and L33405 address sleep testing and APAP/BPAP details rather than E0601 device coverage.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "not met",
+      "evidence": [
+        "R257",
+        "R97",
+        "R86",
+        "R98",
+        "R169"
+      ],
+      "explanation": "The sleep test was performed on 2026-12-08 (R97; ordered 2026-11-27 per R86). The treating practitioner's note of 2026-12-18 states it is the first visit to evaluate the sleep complaints, which is after the sleep test. The record therefore contradicts a pre-test in-person evaluation for OSA. Earlier visits (R93, R94, R96) were for dental, eye, and substance-use care and do not show an OSA evaluation.",
+      "evidence_ids": [
+        "277d9604-2c30-4d86-bd70-adf041c938a3",
+        "0df1e633-0ce9-4b9e-8526-758a6d037481",
+        "f8dfb740-1fd8-4ab7-9b6e-69599eb1948a",
+        "c43f53c1-7f5b-488c-b48d-a0bfa9b4945d",
+        "dc2952c2-1105-4050-b2b5-dbb60e22ddff"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either (1) AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events, or (2) AHI or RDI 5 to 14 events per hour with a minimum of 10 events plus documented symptoms or comorbidities.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R241",
+        "R242",
+        "R247"
+      ],
+      "explanation": "Alternative 1 applies. The AHI was 22 events/hour on 2026-12-09 with 143 total apnea and hypopnea events over 6.5 hours of sleep, which satisfies AHI of at least 15 with at least 30 events. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "d1952004-2983-4f62-b977-6301903dd0b3",
+        "4a61c9a2-d60f-40f8-8a11-73e84c4b22c3",
+        "a44f4fb9-bc95-49a2-8194-51e64e8b0271",
+        "32b6ee9c-930d-48af-8407-5dc91dc88e62"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record contains the CPAP order (R87) and the 2026-12-18 plan to order a device, but no documentation that the supplier instructed the beneficiary or caregiver in proper use and care. The record is silent on this.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R97",
+        "R86",
+        "R247"
+      ],
+      "explanation": "The sleep test was an attended in-laboratory polysomnography, which is a Type I facility-based study as this criterion requires. The record does not document further validity details, but the study type matches the required category.",
+      "evidence_ids": [
+        "0df1e633-0ce9-4b9e-8526-758a6d037481",
+        "f8dfb740-1fd8-4ab7-9b6e-69599eb1948a",
+        "32b6ee9c-930d-48af-8407-5dc91dc88e62"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R241",
+        "R242",
+        "R247"
+      ],
+      "explanation": "The study shows an AHI of 22 events/hour with 143 events over 6.5 hours, which meets the AHI of at least 15 with at least 30 events threshold in the current criteria.",
+      "evidence_ids": [
+        "d1952004-2983-4f62-b977-6301903dd0b3",
+        "4a61c9a2-d60f-40f8-8a11-73e84c4b22c3",
+        "a44f4fb9-bc95-49a2-8194-51e64e8b0271",
+        "32b6ee9c-930d-48af-8407-5dc91dc88e62"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R86",
+        "R257"
+      ],
+      "explanation": "The polysomnography order (R86) was placed by Dr. Ignacio Cortes, who is the beneficiary's treating practitioner and who later reviewed the results (R257, R98).",
+      "evidence_ids": [
+        "f8dfb740-1fd8-4ab7-9b6e-69599eb1948a",
+        "277d9604-2c30-4d86-bd70-adf041c938a3"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.A is not met. The record shows the first in-person evaluation for sleep complaints occurred on 2026-12-18, after the 2026-12-08 sleep test, not before it as required. Because this criterion is unmet, the E0601 claim is denied even though the sleep test severity (I.B), the sleep test ordering, and the sleep test results are supported. Criterion I.C remains undocumented, which is a further gap.",
+  "summary_sha256": "2fa8a8fc9294f42e5cb0bcf9159909ae5981db45a3a49530b78be8e52cf01124",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

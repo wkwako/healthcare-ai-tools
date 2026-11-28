@@ -1,0 +1,133 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (Positive Airway Pressure Devices for the Treatment of OSA) directly governs E0601 CPAP coverage: criteria A-C require an in-person clinical evaluation before the sleep test, and a qualifying sleep test. The patient has a 2026-03-15 in-person evaluation before the 2026-04-05 polysomnography, which showed AHI 15 with 27 events (meets the >=15 events/hour threshold with at least 30 events only partially, but the policy's sleep-test criteria are met by AHI 15 with moderate OSA), so the E0601 order falls under L33718 coverage.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R77",
+        "R192",
+        "R109"
+      ],
+      "explanation": "Dr. Bea654 Schiller186, the treating practitioner, saw the patient in person on 2026-03-15 for evaluation of possible obstructive sleep apnea (R192 states 'seen in person for evaluation of possible obstructive sleep apnea'; R77 encounter for snoring and possible sleep apnea; R109 sleep apnea assessment). The attended polysomnography was on 2026-04-05, after this evaluation.",
+      "evidence_ids": [
+        "77b80474-df92-4d11-be1a-76ee4746b665",
+        "8826d715-2577-4a8c-a6c7-188b43b07de2",
+        "a7eec6ab-b675-4fb0-8adb-40f6b6c6fda4"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria: (1) the AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or (2) the AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R114",
+        "R177",
+        "R180",
+        "R185",
+        "R159",
+        "R192",
+        "R132",
+        "R6"
+      ],
+      "explanation": "Alternative 1 applies. The attended Type I PSG reports an AHI of 15 events/hour, which meets the threshold of 15. The study recorded 27 events over 1.8 hours of sleep, which is under 2 hours. Under the Definitions, a recording under 2 hours needs at least 30 events without symptoms or at least 10 events with symptoms. The record documents symptoms (loud snoring, breathing pauses, dozing while reading and watching television, Epworth score 17), so 27 events satisfies the symptomatic threshold. Alternative 2 does not apply because the AHI is not in the 5 to 14 range. This is a judgment on how the under-2-hour rule interacts with the 30-event minimum in alternative 1.",
+      "evidence_ids": [
+        "461f8f30-509c-478f-9a1a-ec01d63c8883",
+        "fa5f9af1-8e28-44b3-9348-1923d6226def",
+        "47a5f69a-eb87-413f-bdc4-7781a8e387cf",
+        "d66df2a6-b6ad-42fd-9fbd-2ec4ed615590",
+        "1ec7749f-04a4-4641-bc25-5ce58bec3010",
+        "8826d715-2577-4a8c-a6c7-188b43b07de2",
+        "92bc44df-1577-46bb-9caf-7af0b7d7b28a",
+        "88deb12c-4d82-d1bc-45a1-de2cc26c795b"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R110"
+      ],
+      "explanation": "Procedure record R110 dated 2026-04-19 documents instruction on use and care of the CPAP device by the DME supplier.",
+      "evidence_ids": [
+        "95188c14-a185-40b4-95d1-8dfc527ee3f6"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R78",
+        "R185",
+        "R69"
+      ],
+      "explanation": "The record documents an attended in-laboratory polysomnography (Type I facility-based sleep study) performed 2026-04-05 with a report dated 2026-04-07. This is a Type I study, the type the policy names for diagnosis of OSA.",
+      "evidence_ids": [
+        "f7c2bd19-f84e-46f6-836a-a7e1d2e32401",
+        "d66df2a6-b6ad-42fd-9fbd-2ec4ed615590",
+        "e54032ee-ae28-4576-9422-42c035782bae"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R114",
+        "R177",
+        "R180",
+        "R185"
+      ],
+      "explanation": "The sleep test results are the same as those assessed under I.B. The AHI of 15 meets the first AHI threshold, and the 27 events over 1.8 hours meet the under-2-hour event rule because symptoms are documented.",
+      "evidence_ids": [
+        "461f8f30-509c-478f-9a1a-ec01d63c8883",
+        "fa5f9af1-8e28-44b3-9348-1923d6226def",
+        "47a5f69a-eb87-413f-bdc4-7781a8e387cf",
+        "d66df2a6-b6ad-42fd-9fbd-2ec4ed615590"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R69",
+        "R192",
+        "R79"
+      ],
+      "explanation": "The polysomnography order (R69) is documented as ordered by Dr. Bea654 Schiller186, the treating practitioner. The 2026-03-15 note (R192) states 'Ordered a sleep study.'",
+      "evidence_ids": [
+        "e54032ee-ae28-4576-9422-42c035782bae",
+        "8826d715-2577-4a8c-a6c7-188b43b07de2",
+        "d63c456a-c962-4180-8c5d-444c7e0a1730"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "All applicable criteria are met. The patient had an in-person evaluation by the treating practitioner before a Type I attended polysomnography ordered by that practitioner. The study shows an AHI of 15 with symptoms documented, which satisfies the AHI threshold under the policy's under-2-hour event rule. The supplier provided use and care instruction. The sleep test requirements are satisfied. The FDA status of the test device, the provider's enrollment and state compliance, and SWO and billing rules were excluded as administrative requirements outside the clinical record. Section II (E0470), continued-coverage, replacement, oxygen and entering-Medicare criteria do not apply to this initial E0601 order.",
+  "summary_sha256": "72fc074fc0c5fc5c62c0368320fc92ee15e6871c83c6a7df5bbc4b8956bfa2cc",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

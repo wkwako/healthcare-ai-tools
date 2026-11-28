@@ -1,0 +1,65 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is an E0470 bi-level device without backup rate for obstructive sleep apnea. L33718 governs E0470 for OSA and requires an E0601 trial proven ineffective despite optimal therapy. The record documents an in-person evaluation (2026-10-30), an attended PSG with AHI 22 (at least 15 with at least 30 events, 143 total), CPAP failure after mask refit and re-titration with residual AHI 18, and supplier instruction on use (2027-02-02). L33800 covers E0470 for hypoventilation, CSA/CompSA, and COPD-related respiratory failure, not OSA; the patient's events are obstructive, so it does not apply.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R150",
+        "R67",
+        "R68"
+      ],
+      "explanation": "Dr. Cletus494 Paucek755, the treating practitioner, saw the patient in person on 2026-10-30 for evaluation of possible obstructive sleep apnea (R150, R67). The attended polysomnography followed on 2026-11-15 (R68). Under the policy's substitution rule, this earlier evaluation also satisfies the requirement for the E0470 order.",
+      "evidence_ids": [
+        "8b58c779-1e7d-4c52-ac25-1c452e6616d4",
+        "c833146b-52c6-4513-b66c-5f2ee3549b04",
+        "3e823617-5078-45b6-b80d-38098e6e94c5"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or, b. Hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R85",
+        "R139",
+        "R142",
+        "R145",
+        "R68"
+      ],
+      "explanation": "",
+      "evidence_ids": [
+        "9805e572-e1d3-4571-bd0a-a7b65daa68a4",
+        "3ddec54e-afba-434f-b6b4-8daaac3e2ef8",
+        "932a0a7e-e5fd-46e2-8fd4-ea83486b08c0",
+        "452a9521-b548-4cd9-9a2a-b9352fa8ca3b",
+        "3e823617-5078-45b6-b80d-38098e6e94c5"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "",
+  "summary_sha256": "905ba734e88fba39d3098014a91d08f3635b7b20677696614610c98878498d78",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

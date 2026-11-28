@@ -19,7 +19,7 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "The order is E0471 (bi-level with back-up rate) and the patient's documented condition is obstructive sleep apnea (mild, AHI 14, SpO2 nadir 83%). L33718 addresses OSA and explicitly states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0470/E0471 only for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or CRF from COPD, and none of these are documented here. The chart supports CPAP (E0601), not E0471, so the E0471 order would be denied under the governing policy.",
+  "selection_reason": "The order is for an E0471 bi-level device with back-up rate, but the patient's only documented diagnosis is obstructive sleep apnea (AHI 14, no central apnea or hypoventilation findings). L33718 governs OSA treatment and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0471 only for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or COPD-related chronic respiratory failure, none of which is documented. The clinician's note also orders a CPAP device (E0601), which L33718 covers if its criteria are met.",
   "criteria": [
     {
       "criterion": "INITIAL COVERAGE",
@@ -27,21 +27,17 @@
       "verdict": "not met",
       "evidence": [
         "R27",
-        "R90",
-        "R96",
-        "R32"
+        "R96"
       ],
-      "explanation": "The order is for E0471, a bi-level device with back-up rate. The record documents obstructive sleep apnea as an active diagnosis (R27). The 2026-09-05 assessment states 'Obstructive sleep apnea' (R96), and the polysomnography report confirms mild OSA (R90). The primary diagnosis is therefore OSA, which makes E0471 not reasonable and necessary under this policy. The treating practitioner's documented order is for a CPAP device (E0601) with heated humidifier (R96, R32), not E0471. The E0470 and E0601 criteria apply to other devices and are not evaluated here.",
+      "explanation": "The order is for an E0471 (bi-level device with back-up rate). The record shows obstructive sleep apnea as an active diagnosis (R27) and the 2026-09-05 assessment is 'Obstructive sleep apnea' (R96), so the primary diagnosis is OSA. The policy states an E0471 is not reasonable and necessary when the primary diagnosis is OSA. The record also says the device ordered was a CPAP (E0601) with heated humidifier (R96, R32), which does not match the E0471 order. Because the E0471 order is with an OSA diagnosis, this criterion is not met.",
       "evidence_ids": [
         "f059ea3a-1d9b-41fb-816e-45af0e7a85a9",
-        "4ed28a56-1c7c-47e0-a92d-603dd6619fda",
-        "1451882b-4fc1-4197-8f9e-62866930b135",
-        "4fe12d47-cbcd-465c-8271-ae1ef98a3b38"
+        "1451882b-4fc1-4197-8f9e-62866930b135"
       ]
     }
   ],
   "decision": "denied",
-  "decision_explanation": "The only applicable criterion is not met. Policy states E0471 is not reasonable and necessary when the primary diagnosis is OSA, and the record documents OSA as the primary diagnosis (R27, R96, R90). The practitioner's documented order is for E0601 CPAP, not E0471 (R96, R32).",
-  "patient_file_sha256": "8f7d0d51bf366c86b78cce30aeeaebabcc61ca4bd00457ec5cbbdab8fae2fddd",
+  "decision_explanation": "The only applicable criterion is the policy's prohibition on E0471 for a primary diagnosis of OSA. The patient's primary diagnosis is OSA (R27, R96), so the E0471 is not reasonable and necessary and the claim is denied. The record documents a CPAP (E0601) order instead (R32, R96), so the E0471 order does not match the documented device.",
+  "summary_sha256": "53af6c197fd892e30b0c58c519fa79e26bb0fdcf39446c5946898dac731b83ee",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

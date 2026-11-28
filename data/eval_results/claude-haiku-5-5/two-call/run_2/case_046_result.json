@@ -1,0 +1,441 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "The order is for a hypoglossal nerve stimulator system (stimulation lead, pulse generator, respiratory sensor), which matches the three-component FDA-approved system described in L38398 and L38307. These are the same policy from different contractors, and L38398 is selected. L38528 describes a chest-implanted neurostimulator with a chest lead, which does not match the order. The patient has severe OSA (AHI 32, polysomnography 2025-12-06), documented CPAP intolerance despite mask and pressure changes (10 of 30 nights, 2.3 h average), BMI 29.5, and drug-induced sleep endoscopy showing no complete concentric collapse at the velum. The record supports the coverage criteria in this policy.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications",
+      "policy_text": "FDA-approved hypoglossal nerve neurostimulation is considered medically reasonable and necessary for the treatment of moderate to severe obstructive sleep apnea when all of the following criteria are met",
+      "verdict": "met",
+      "evidence": [
+        "R20",
+        "R100",
+        "R58"
+      ],
+      "explanation": "The patient has active obstructive sleep apnea (R20). The attended PSG report (R100) describes severe OSA with AHI 32 events/hour, which falls in the moderate-to-severe range the indication covers.",
+      "evidence_ids": [
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828",
+        "26124d05-e145-4487-bdda-f65e59016737",
+        "d84cec67-a181-4d45-8c95-66a11c00f2ab"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R105",
+        "R106"
+      ],
+      "explanation": "The patient was born 2003-08-23 and is 22 years old as of 2026-06-24. The 2026 consultation notes also record age 22.",
+      "evidence_ids": [
+        "60339194-55f7-4218-a899-894dc9c738ab",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R68",
+        "R106"
+      ],
+      "explanation": "The most recent BMI is 29.5 kg/m2 (R68, 2026-06-05), which is below 35. The otolaryngology exam (R106) records the same BMI.",
+      "evidence_ids": [
+        "a1ba2f3c-b498-4566-a54a-8ac9b620a66a",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R30",
+        "R100",
+        "R31"
+      ],
+      "explanation": "The attended in-laboratory PSG was performed 2025-12-06 (R30, report R100). The first consultation for HGNS evaluation was 2026-05-05 (R31), about five months later, which is within 24 months.",
+      "evidence_ids": [
+        "5ba5886c-3456-4b39-8b92-91963296f2ae",
+        "26124d05-e145-4487-bdda-f65e59016737",
+        "64071aa7-2f2f-45be-a8bd-2d018938ffc3"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (defined as central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R70",
+        "R100"
+      ],
+      "explanation": "Central and mixed apneas make up 8% of the total AHI (R70, R100), which is less than 25%.",
+      "evidence_ids": [
+        "f717b3f7-f616-4f16-a745-1a58b75a52af",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R58",
+        "R100"
+      ],
+      "explanation": "The AHI is 32 events per hour (R58 on 2025-12-07; R100 reports 32 events/hour), which is within 15 to 65.",
+      "evidence_ids": [
+        "d84cec67-a181-4d45-8c95-66a11c00f2ab",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Beneficiary has documentation that demonstrates CPAP failure (defined as AHI greater than 15 despite CPAP usage) or CPAP intolerance (defined as less than 4 hours per night, 5 nights per week or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R69",
+        "R105",
+        "R106"
+      ],
+      "explanation": "CPAP intolerance is shown by the device download: CPAP was used on only 10 of the last 30 nights (R69), which is fewer than 5 nights per week, and averaged 2.3 hours on nights used (R59), which is under 4 hours. CPAP failure is not shown because residual AHI on CPAP is 3 (R92), but intolerance alone satisfies the alternative. Shared decision making with the patient about CPAP intolerance was documented by the sleep medicine physician (R105), and the otolaryngologist documented it again (R106).",
+      "evidence_ids": [
+        "76f95326-408b-4c3e-9dc7-021f0ba730e7",
+        "303a34d8-20af-49ff-a7ab-d1cc43fb29de",
+        "60339194-55f7-4218-a899-894dc9c738ab",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R101",
+        "R57"
+      ],
+      "explanation": "The DISE report (R101) shows partial anteroposterior collapse at the velum and states there is no complete concentric collapse.",
+      "evidence_ids": [
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1",
+        "b7b11848-091e-42d5-9ac7-2a03bec047e4"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R101",
+        "R106"
+      ],
+      "explanation": "The DISE report lists partial lateral wall collapse in the oropharynx, partial anteroposterior collapse at the tongue base, and no epiglottic collapse (R101). The neck exam notes no masses (R106). Tonsil size is not documented, and the record does not state whether any anatomical finding would compromise device performance.",
+      "evidence_ids": [
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: central and mixed apneas make up more than one-quarter of the total AHI",
+      "policy_text": "Beneficiaries with central and mixed apneas that make up more than one-quarter of the total AHI.",
+      "verdict": "met",
+      "evidence": [
+        "R70",
+        "R100"
+      ],
+      "explanation": "Central and mixed apneas are 8% of total AHI (R70, R100), so the contraindication is absent.",
+      "evidence_ids": [
+        "f717b3f7-f616-4f16-a745-1a58b75a52af",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: implantable device that could interact with the HGNS implant system",
+      "policy_text": "Beneficiaries with an implantable device could experience unintended interaction with the HGNS implant system.",
+      "verdict": "met",
+      "evidence": [
+        "R24",
+        "R25"
+      ],
+      "explanation": "The device list shows only a dental x-ray system and a home CPAP unit (R24, R25). No implantable device is recorded.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-fda5-5aaf34f1c85c",
+        "95d0699e-c815-448d-a3f8-274e8368b9f1"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: BMI equal to or greater than 35",
+      "policy_text": "BMI equal to or greater than 35",
+      "verdict": "met",
+      "evidence": [
+        "R68",
+        "R106"
+      ],
+      "explanation": "BMI is 29.5 kg/m2 (R68, R106), which is below 35, so the contraindication is absent.",
+      "evidence_ids": [
+        "a1ba2f3c-b498-4566-a54a-8ac9b620a66a",
+        "89a78b03-5760-4ccf-89c2-bf1fc4fddce8"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: neuromuscular disease",
+      "policy_text": "Neuromuscular disease",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "The condition list records chronic pain findings and obstructive sleep apnea only (R3, R4, R5, R20). No neuromuscular disease is recorded.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: hypoglossal-nerve palsy",
+      "policy_text": "Hypoglossal-nerve palsy",
+      "verdict": "met",
+      "evidence": [
+        "R20",
+        "R101"
+      ],
+      "explanation": "No hypoglossal-nerve palsy is recorded. The DISE report describes collapse patterns and does not mention nerve palsy.",
+      "evidence_ids": [
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828",
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: severe restrictive or obstructive pulmonary disease",
+      "policy_text": "Severe restrictive or obstructive pulmonary disease",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "The condition list does not include any pulmonary disease apart from OSA. The only respiratory diagnoses (R2, R12) are resolved acute infections.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: moderate-to-severe pulmonary arterial hypertension",
+      "policy_text": "Moderate-to-severe pulmonary arterial hypertension",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "Pulmonary arterial hypertension is not recorded in the conditions or medications.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: severe valvular heart disease",
+      "policy_text": "Severe valvular heart disease",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "Valvular heart disease is not recorded in the conditions.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: New York Heart Association class III or IV heart failure",
+      "policy_text": "New York Heart Association class III or IV heart failure",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "Heart failure is not recorded in the conditions.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: recent myocardial infarction or severe cardiac arrhythmias within the past 6 months",
+      "policy_text": "Recent myocardial infarction or severe cardiac arrhythmias (within the past 6 months)",
+      "verdict": "met",
+      "evidence": [
+        "R74",
+        "R75",
+        "R3",
+        "R4",
+        "R5",
+        "R20"
+      ],
+      "explanation": "No myocardial infarction or arrhythmia is recorded. Heart rates of 76 and 83 per minute (R74, R75) do not indicate an arrhythmia diagnosis.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-2dc7-d5410ad47b53",
+        "2b6ff529-5434-6e3f-df8c-ea63d3fbf5dd",
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: persistent uncontrolled hypertension despite medication use",
+      "policy_text": "Persistent uncontrolled hypertension despite medication use",
+      "verdict": "met",
+      "evidence": [
+        "R60",
+        "R61",
+        "R21",
+        "R22",
+        "R23"
+      ],
+      "explanation": "Blood pressures are 117/80 (R60) and 102/79 (R61), which are not hypertensive. No antihypertensive medication is listed (R21, R22, R23).",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-3562-b47c418e59b3",
+        "2b6ff529-5434-6e3f-9548-f07330a02fec",
+        "2b6ff529-5434-6e3f-fe32-3e3eba8937de",
+        "2b6ff529-5434-6e3f-d6ce-2641ac557337",
+        "2b6ff529-5434-6e3f-a218-ba61f67ced67"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: active serious mental illness that reduces ADL ability and would interfere with operating the HNS",
+      "policy_text": "An active, serious mental illness that reduces the ability to carry out ADLs and would interfere with the patient's ability to operate the HNS and report problems to the attending provider",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R14",
+        "R16",
+        "R17",
+        "R73",
+        "R85",
+        "R86"
+      ],
+      "explanation": "Active conditions are chronic pain, unhealthy alcohol drinking, stress, and intimate partner abuse victimization (R3, R14, R16, R17). None is a serious mental illness. Screening scores are low: GAD-7 of 2 (R73) and PHQ-2 of 0 and 1 (R85, R86).",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-14c6-acf7a053e2e1",
+        "2b6ff529-5434-6e3f-2941-fe5e0d16e572",
+        "2b6ff529-5434-6e3f-67f7-ebd86378dd3f",
+        "2b6ff529-5434-6e3f-d7af-95de9ba58949",
+        "2b6ff529-5434-6e3f-be6c-43c7843f5a23",
+        "2b6ff529-5434-6e3f-09af-3f6164b4b034"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: coexisting nonrespiratory sleep disorders that would confound functional sleep assessment",
+      "policy_text": "Coexisting nonrespiratory sleep disorders that would confound functional sleep assessment",
+      "verdict": "met",
+      "evidence": [
+        "R20",
+        "R100"
+      ],
+      "explanation": "The only sleep disorder recorded is obstructive sleep apnea (R20). The PSG report (R100) documents no other sleep disorder.",
+      "evidence_ids": [
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828",
+        "26124d05-e145-4487-bdda-f65e59016737"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: requires MRI with model 3024",
+      "policy_text": "Beneficiaries who require Magnetic resonance imaging (MRI) with model 3024.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record does not say whether the patient will require MRI, so it cannot be determined whether this contraindication applies.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Limitations.3 bullet: requires MRI with model 3028 (head and extremity MRI only under manufacturer conditions)",
+      "policy_text": "Beneficiaries, who require Magnetic resonance imaging (MRI) with model 3028, can undergo MRI on the head and extremities if certain conditions and precautions are met.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record does not say whether the patient will require MRI, and the order does not specify a device model, so this requirement cannot be assessed.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Limitations.3 bullet: unable or lacks necessary assistance to operate the sleep remote",
+      "policy_text": "Beneficiaries who are unable or do not have the necessary assistance to operate the sleep remote.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R25",
+        "R90",
+        "R91"
+      ],
+      "explanation": "The patient uses a home CPAP device (R25), and the PRAPARE records list a household of one (R90, R91), so he appears to live alone. The record does not document whether he can operate the sleep remote or whether he has assistance.",
+      "evidence_ids": [
+        "95d0699e-c815-448d-a3f8-274e8368b9f1",
+        "2b6ff529-5434-6e3f-757c-b900567e6c4e",
+        "2b6ff529-5434-6e3f-c4fb-2180cda00b8d"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 bullet: any condition or procedure that has compromised neurological control of the upper airway",
+      "policy_text": "Beneficiaries with any condition or procedure that has compromised neurological control of the upper airway",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R4",
+        "R5",
+        "R20",
+        "R101"
+      ],
+      "explanation": "No condition or procedure affecting neurological control of the upper airway is recorded. The DISE report describes structural collapse patterns and does not describe neurological impairment.",
+      "evidence_ids": [
+        "2b6ff529-5434-6e3f-0cd7-6250e5b14807",
+        "2b6ff529-5434-6e3f-3933-40e634a11bd8",
+        "2b6ff529-5434-6e3f-8bad-3dd5b136544b",
+        "f3b193b8-ccca-4ca3-b8e6-daeb5fcc0828",
+        "6a7222c6-f82c-4afe-aae3-4f59c8e0eca1"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "No criterion is 'not met'. Most applicable criteria are met, including age, BMI, PSG timing, central/mixed percentage, AHI, CPAP intolerance with shared decision making, and absence of complete concentric collapse. Three criteria are insufficient: Covered Indications.8 (tonsil size and device-compromising anatomy are not documented), and the MRI (model 3024 and 3028) and sleep remote items, which the record does not address. The pregnancy bullet was omitted because the patient is male. Credential, device-regulatory, billing, and place-of-service requirements were omitted as administrative. The DISE provider-certification requirement was omitted as a credential. The shared decision making definition was folded into Covered Indications.6.",
+  "summary_sha256": "996aabaef91f2fec71f1234a28b76cb93583c809b29e96573d82c8018eacbb7e",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

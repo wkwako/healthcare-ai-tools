@@ -1,0 +1,205 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "Order is HGNS implantation (64582) for OSA. Patient has AHI 32 with central/mixed apneas 8% (under 25%), CPAP intolerance despite mask and pressure changes, BMI 29.5-30.24 (under 35), no contraindications, and DISE shows no complete concentric collapse. L38398 (First Coast) describes the stimulation lead, breathing sensor lead and generator matching the order's components (stimulation lead, pulse generator, respiratory sensor), and it is the same policy as L38307 issued by another contractor, so either version may be selected; L38398 is chosen.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R118"
+      ],
+      "explanation": "The sleep medicine note (R117) and otolaryngology note (R118) both document a 60 year-old male, which satisfies the age requirement of 22 or older.",
+      "evidence_ids": [
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R74",
+        "R72",
+        "R73",
+        "R118"
+      ],
+      "explanation": "BMI was 29.5 kg/m2 on 2027-01-11 (R74) and 30.24 kg/m2 on 2025-06-24 and 2026-06-30 (R72, R73). All values are below 35 kg/m2.",
+      "evidence_ids": [
+        "2b74f373-d6f6-4e48-bdea-7e41b32731a5",
+        "fd51467b-6db3-bca2-4521-6bfdc9ae6ddb",
+        "fd51467b-6db3-bca2-9c98-e92eafb1236e",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R39",
+        "R110",
+        "R40"
+      ],
+      "explanation": "Attended in-laboratory PSG was performed on 2026-07-27 (R39, report R110). The first HGNS consultation was with the sleep medicine physician on 2026-12-21 (R40). The PSG falls well within 24 months before that consultation.",
+      "evidence_ids": [
+        "29c9a2b1-e75e-488c-8e12-647d495f59a6",
+        "73106edf-73f1-49d5-8370-866d3117011c",
+        "4f86b15b-9916-4c08-8b0e-d05cdfb4a84c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Predominantly obstructive events (central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R76",
+        "R110"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI on the 2026-07-28 PSG, which is below 25%.",
+      "evidence_ids": [
+        "62fc7efe-f32a-4d43-b1d7-beb7b87b4d59",
+        "73106edf-73f1-49d5-8370-866d3117011c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R64",
+        "R110"
+      ],
+      "explanation": "The AHI on the 2026-07-28 PSG was 32 events per hour, which is within the 15 to 65 range.",
+      "evidence_ids": [
+        "7919a8dd-54a0-43b7-8435-2b0f9a5049e2",
+        "73106edf-73f1-49d5-8370-866d3117011c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Documentation demonstrates CPAP failure (AHI greater than 15 despite CPAP usage) or CPAP intolerance (less than 4 hours per night, 5 nights per week, or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R65",
+        "R75",
+        "R102",
+        "R117",
+        "R118"
+      ],
+      "explanation": "The alternative applied is CPAP intolerance, not failure. The device download shows CPAP used on only 8 of 30 nights (R75), which is fewer than 5 nights per week, with an average of 1.7 hours on nights used (R65), which is under 4 hours. Residual AHI on CPAP was 8 (R102), which does not meet the failure definition of greater than 15. The sleep medicine physician documented shared decision making with the patient about CPAP intolerance (R117), and the otolaryngologist reaffirmed CPAP intolerance (R118).",
+      "evidence_ids": [
+        "51716d6d-5ab4-4c22-9115-1c9d97bf7d5f",
+        "13b9c177-2c0d-4b45-a2cc-1e15cf14d12d",
+        "80f0296a-aec7-4471-bb97-6f0e9946743c",
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R111",
+        "R63"
+      ],
+      "explanation": "The DISE report (R111) states velum shows partial anteroposterior collapse with no complete concentric collapse.",
+      "evidence_ids": [
+        "dcfdb01a-70ed-4724-8bd4-0cf311bd94e1",
+        "071ba76f-e820-4f52-95be-0f3d768f5638"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "met",
+      "evidence": [
+        "R118",
+        "R111"
+      ],
+      "explanation": "Tonsils are size 1 on the Brodsky scale (R118), which is not 3 or 4. The DISE report (R111) shows no epiglottis collapse and only partial collapse at the oropharynx and tongue base, with no other documented anatomical finding that would compromise the device.",
+      "evidence_ids": [
+        "d9d3567c-d242-445a-beb7-c155be71314d",
+        "dcfdb01a-70ed-4724-8bd4-0cf311bd94e1"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (persistent uncontrolled hypertension despite medication use)",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when persistent uncontrolled hypertension despite medication use is present",
+      "verdict": "not met",
+      "evidence": [
+        "R2",
+        "R27",
+        "R66",
+        "R67",
+        "R118"
+      ],
+      "explanation": "The patient has active essential hypertension (R2) and takes lisinopril 10 mg (R27). Recorded blood pressures remain elevated on this therapy: 138/107 on 2025-06-24 and 136/104 on 2026-06-30 (R66, R67). Diastolic readings above 100 are uncontrolled under any standard. The otolaryngology note states blood pressure is controlled (R118), but the recorded values contradict that. Persistent uncontrolled hypertension despite medication is therefore present, which is a listed contraindication.",
+      "evidence_ids": [
+        "fd51467b-6db3-bca2-b05e-68e95a185011",
+        "fd51467b-6db3-bca2-9f59-d62eacf303d6",
+        "fd51467b-6db3-bca2-3ae8-47f3d9f8351d",
+        "fd51467b-6db3-bca2-2065-053e4f59f745",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (other listed contraindications)",
+      "policy_text": "Contraindications: central and mixed apneas over one-quarter of AHI; implantable device; BMI 35 or greater; neuromuscular disease; hypoglossal nerve palsy; severe pulmonary disease; moderate-to-severe pulmonary arterial hypertension; severe valvular heart disease; NYHA class III or IV heart failure; recent MI or severe arrhythmia within 6 months; serious mental illness; coexisting nonrespiratory sleep disorders; pregnancy; MRI requirements; inability to operate sleep remote; condition compromising neurological control of the upper airway",
+      "verdict": "met",
+      "evidence": [
+        "R118",
+        "R76",
+        "R74",
+        "R117"
+      ],
+      "explanation": "Central and mixed apneas are 8% (R76), and BMI is 29.5 (R74). The otolaryngology contraindication screen (R118) documents no neuromuscular disease, hypoglossal palsy, severe pulmonary disease, pulmonary arterial hypertension, valvular disease, heart failure, recent MI or severe arrhythmia, serious mental illness, other sleep disorder, implanted device, anticipated MRI, or neurological airway compromise. It also documents that the patient can operate the sleep remote. Pregnancy does not apply to this male patient. No record entry contradicts these items.",
+      "evidence_ids": [
+        "d9d3567c-d242-445a-beb7-c155be71314d",
+        "62fc7efe-f32a-4d43-b1d7-beb7b87b4d59",
+        "2b74f373-d6f6-4e48-bdea-7e41b32731a5",
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79"
+      ]
+    },
+    {
+      "criterion": "Limitations.5 (Shared Decision Making)",
+      "policy_text": "SDM is any documented conversation between an attending provider and the patient, and not between multiple providers",
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R118"
+      ],
+      "explanation": "The sleep medicine physician documented a shared decision making discussion with the patient covering CPAP trial, alternatives, and risks and benefits (R117). The otolaryngologist documented a separate discussion with the patient about the implant's risks and benefits and the patient's wish to proceed (R118). Both are one-to-one conversations between a provider and the patient.",
+      "evidence_ids": [
+        "ffc7b3c6-519f-42ac-9010-fbde67f5ae79",
+        "d9d3567c-d242-445a-beb7-c155be71314d"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Every Covered Indication is met, but Limitations.3 is not met. The patient has persistent uncontrolled hypertension despite lisinopril, as shown by recorded diastolic pressures of 104 to 107 mm Hg in 2025 and 2026. The otolaryngology note states blood pressure is controlled, but the measured values contradict it. Because a listed contraindication is present, the request is denied.",
+  "summary_sha256": "497ae195ac413fdfd63892e158f2c6a7fcad1a8024dca85fbd0f5aff104b9f9a",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

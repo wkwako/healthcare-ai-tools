@@ -1,0 +1,159 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "Candidates L38398 and L38307 are the same HGNS policy from different contractors, and L38528 is the same policy from WPS. All three cover hypoglossal nerve stimulator implantation for obstructive sleep apnea, which matches order 64582 and this patient's severe OSA (AHI 32, CPAP intolerance, and a DISE showing no complete concentric collapse). Per instructions, any version may be chosen, so L38398 is selected.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R110",
+        "R111"
+      ],
+      "explanation": "The 2026 sleep medicine and otolaryngology notes describe the patient as a 53-year-old male, which satisfies the age of 22 or older requirement.",
+      "evidence_ids": [
+        "356eaf5c-5431-4f9c-9fa6-87d059c2ae56",
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R69",
+        "R111"
+      ],
+      "explanation": "The most recent BMI is 29.5 kg/m2 recorded on 2026-10-17 (R69) and documented in the otolaryngology exam (R111). This is below 35. Earlier values of 30.36 (R67, R68) are superseded by the latest measurement.",
+      "evidence_ids": [
+        "b4ac0bbe-8528-454d-b107-9dce5af7b421",
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R33",
+        "R105",
+        "R34"
+      ],
+      "explanation": "The attended in-laboratory PSG was performed on 2026-04-13 (R33) and reported on 2026-04-15 (R105). The first HGNS-related consultation was on 2026-09-16 (R34), well within 24 months.",
+      "evidence_ids": [
+        "499aeb53-5a63-4387-9c76-b0e62d1e880f",
+        "9e76ba10-06de-44f0-8f20-779d324f06bf",
+        "9bee641d-4fa7-46c3-92f4-2c56efeb127c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (defined as central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R105"
+      ],
+      "explanation": "The PSG report gives a total AHI of 32 events/hour and labels the condition severe obstructive sleep apnea (R105). It does not report the number or percentage of central or mixed apneas, so the less-than-25% threshold cannot be confirmed from the record.",
+      "evidence_ids": [
+        "9e76ba10-06de-44f0-8f20-779d324f06bf"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R105"
+      ],
+      "explanation": "The AHI is 32 events/hour (R59, R105), which falls within the 15 to 65 range.",
+      "evidence_ids": [
+        "12586a70-0651-4112-b3dc-9c60972806fc",
+        "9e76ba10-06de-44f0-8f20-779d324f06bf"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Beneficiary has documentation that demonstrates CPAP failure (defined as AHI greater than 15 despite CPAP usage) or CPAP intolerance (defined as less than 4 hours per night, 5 nights per week or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R60",
+        "R70",
+        "R110",
+        "R111"
+      ],
+      "explanation": "The CPAP intolerance alternative applies. The device download shows an average of 2.5 hours on nights used (R60) and use on only 9 of the last 30 nights (R70), which is below the 4 hours per night and 5 nights per week threshold. The sleep medicine physician documented shared decision making with the patient, including the CPAP history and the patient being intolerant despite mask and pressure changes (R110). The otolaryngologist also documented a shared decision making discussion (R111).",
+      "evidence_ids": [
+        "9f9808f9-5561-447d-bcf4-461907bce1ce",
+        "a5dd5f45-aded-4169-b1af-49e4dd878a03",
+        "356eaf5c-5431-4f9c-9fa6-87d059c2ae56",
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R106"
+      ],
+      "explanation": "The DISE report documents partial anteroposterior collapse at the velum and states no complete concentric collapse (R106).",
+      "evidence_ids": [
+        "3578f6ca-c7c7-439f-a570-5c60e0d13c9c"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "met",
+      "evidence": [
+        "R111",
+        "R106"
+      ],
+      "explanation": "Tonsils are documented as size 1 on the Brodsky scale (R111), which is well below the size 3 or 4 example. The DISE shows partial lateral wall and tongue base collapse and no epiglottis collapse (R106), and no finding is documented as compromising device performance.",
+      "evidence_ids": [
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90",
+        "3578f6ca-c7c7-439f-a570-5c60e0d13c9c"
+      ]
+    },
+    {
+      "criterion": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present (excluding the central and mixed apnea contraindication, which is assessed under Covered Indications.4)",
+      "verdict": "met",
+      "evidence": [
+        "R111",
+        "R62",
+        "R69"
+      ],
+      "explanation": "The otolaryngology contraindication screen documents no neuromuscular disease, hypoglossal nerve palsy, severe pulmonary disease, pulmonary arterial hypertension, valvular heart disease, heart failure, recent MI or severe arrhythmia, serious mental illness, other sleep disorder, implanted devices, anticipated MRI, or inability to operate the remote, and no condition affecting upper airway neurological control (R111). Blood pressure is 109/82 (R62) and documented as controlled (R111). BMI is 29.5 (R69), below 35. None of the listed contraindications is present.",
+      "evidence_ids": [
+        "f46df5d5-6bd6-4d24-bfe1-d7bf4a875a90",
+        "ec084d82-e517-88af-1c5b-0da370e8f558",
+        "b4ac0bbe-8528-454d-b107-9dce5af7b421"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "All applicable criteria are met except Covered Indications.4. The record reports a total AHI of 32 but does not state the central and mixed apnea counts or percentage needed to confirm that central and mixed apneas are under 25% of the total AHI. Because this criterion is undocumented rather than contradicted, the request cannot be decided as covered or denied until the PSG breakdown is obtained.",
+  "summary_sha256": "e53fc21e982e6e097f9d34b0c363953b3aaa3f7fcb9127e875be83ba35380a05",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

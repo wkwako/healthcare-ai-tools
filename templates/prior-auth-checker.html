@@ -118,9 +118,9 @@
   </div>
   {% endfor %}
 
-  {% if feedback_enabled and request_id %}
+  {% if feedback_enabled and row_id %}
   <form class="feedback" action="/prior-auth-checker/feedback" method="post">
-    <input type="hidden" name="request_id" value="{{ request_id }}">
+    <input type="hidden" name="row_id" value="{{ row_id }}">
     <strong>Was this decision right?</strong>
     {% for value, label in feedback_choices.items() %}
     <button type="submit" class="button" name="feedback" value="{{ value }}">{{ label }}</button>

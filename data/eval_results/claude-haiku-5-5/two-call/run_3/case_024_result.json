@@ -1,0 +1,133 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (Positive Airway Pressure Devices for the Treatment of OSA) is the policy governing E0601 CPAP coverage. It covers E0601 for OSA when an in-person clinical evaluation precedes the sleep test and the sleep test meets the stated criteria. The patient has OSA diagnosed on an in-laboratory polysomnography (AHI 9/h, mild), an in-person evaluation on 2026-08-15 preceded the 2026-09-05 sleep test, and the order is for E0601. L33405 and L36902 address sleep testing and general PAP descriptions rather than E0601 coverage criteria.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R93",
+        "R37",
+        "R36"
+      ],
+      "explanation": "On 2026-08-15 Dr. Whitney250 Wiza601 documented a visit that was seen in person for evaluation of possible obstructive sleep apnea. The attended in-laboratory polysomnography followed on 2026-09-05, so the in-person evaluation came before the sleep test.",
+      "evidence_ids": [
+        "99a6ddf0-c490-400e-9648-b4998072b673",
+        "87b6528f-ca07-497d-bda3-42d4df2861c9",
+        "52c3cdcc-a5b6-4ad6-bedd-3f30506700ad"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. AHI or RDI >= 15 events per hour with a minimum of 30 events; or 2. AHI or RDI >= 5 and <= 14 events per hour with a minimum of 10 events and documentation of: a. excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "not met",
+      "evidence": [
+        "R54",
+        "R83",
+        "R88",
+        "R67",
+        "R93",
+        "R55",
+        "R56"
+      ],
+      "explanation": "The AHI is 9 events/hour with 58 total events, so alternative 1 (AHI >= 15) is not met. Alternative 2 applies because the AHI is in the 5 to 14 range and the event count exceeds 10. The record does not document any qualifying condition. The 2026-08-15 note states the patient denies daytime sleepiness and fatigue, and the Epworth Sleepiness Scale score is 3, which is in the normal range. No mood disorder, insomnia, impaired cognition, hypertension, ischemic heart disease or stroke is recorded. Blood pressures of 127/77 and 123/80 are not hypertensive, and the problem list has no hypertension diagnosis.",
+      "evidence_ids": [
+        "4306ed87-c81b-4318-a099-94df000cd55a",
+        "f7e01751-e889-4420-91fe-20fae1fd4f2b",
+        "c0d6b8e5-7d6a-4d03-b516-b14dafd96e40",
+        "970c3469-7087-409e-b06f-a35cce2008ea",
+        "99a6ddf0-c490-400e-9648-b4998072b673",
+        "93547944-a253-d0bb-c465-9250f03223ca",
+        "93547944-a253-d0bb-2c7a-345af841dffb"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R94"
+      ],
+      "explanation": "The 2026-09-19 note says the CPAP order was sent to a DME supplier. The record contains no documentation that the supplier has instructed the beneficiary or a caregiver in proper use and care. The device has not yet been dispensed in the record, so this criterion cannot be confirmed.",
+      "evidence_ids": [
+        "dfd0c6f6-27d2-422f-8fe2-5db3750f91a5"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R37",
+        "R88"
+      ],
+      "explanation": "The record documents an attended in-laboratory polysomnography, which is a Type I facility-based sleep study, on 2026-09-05 with a report dated 2026-09-08 that includes AHI, sleep time and oxygen nadir. The Type I study type is named in the record. Validity beyond study type is not separately documented, but the study type and results needed to judge it are present.",
+      "evidence_ids": [
+        "87b6528f-ca07-497d-bda3-42d4df2861c9",
+        "c0d6b8e5-7d6a-4d03-b516-b14dafd96e40"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "not met",
+      "evidence": [
+        "R54",
+        "R83",
+        "R88",
+        "R67",
+        "R93",
+        "R55",
+        "R56"
+      ],
+      "explanation": "The results (AHI 9, 58 events) fall in the 5 to 14 band, which requires documented excessive daytime sleepiness, impaired cognition, mood disorder or insomnia, or hypertension, ischemic heart disease or stroke. The record contains none of these and affirmatively shows no daytime sleepiness (Epworth 3, denies sleepiness) and normal blood pressure with no hypertension diagnosis. The results therefore do not meet the coverage criteria, as explained under I.B.",
+      "evidence_ids": [
+        "4306ed87-c81b-4318-a099-94df000cd55a",
+        "f7e01751-e889-4420-91fe-20fae1fd4f2b",
+        "c0d6b8e5-7d6a-4d03-b516-b14dafd96e40",
+        "970c3469-7087-409e-b06f-a35cce2008ea",
+        "99a6ddf0-c490-400e-9648-b4998072b673",
+        "93547944-a253-d0bb-c465-9250f03223ca",
+        "93547944-a253-d0bb-2c7a-345af841dffb"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R37",
+        "R93"
+      ],
+      "explanation": "The 2026-08-15 note by Dr. Whitney250 Wiza601 says 'Discussed sleep testing', and the sleep study record gives only a reason for the study. Neither document states that the treating practitioner ordered the polysomnography. Discussing a test is not the same as ordering it, so this criterion is not documented.",
+      "evidence_ids": [
+        "87b6528f-ca07-497d-bda3-42d4df2861c9",
+        "99a6ddf0-c490-400e-9648-b4998072b673"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.B is not met: the AHI of 9 events/hour falls in the 5 to 14 band, and the record documents none of the required comorbidities (daytime sleepiness, impaired cognition, mood disorder, insomnia, hypertension, ischemic heart disease or stroke). The patient denies daytime sleepiness with an Epworth score of 3, and blood pressures are normal with no hypertension diagnosis. Because a required criterion is not met, the claim is denied. Criteria I.C and Sleep Tests.4 are also unresolved because the record lacks documentation of supplier instruction and of the treating practitioner ordering the sleep test.",
+  "summary_sha256": "e34516f397d48d15e8359524263a3a18d144da4b2ea2cf808a8ee32475f2f26e",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

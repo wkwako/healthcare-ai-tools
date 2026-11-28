@@ -19,7 +19,7 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "L33718 is the PAP device policy that directly covers E0601 CPAP for treatment of obstructive sleep apnea. Its initial coverage criteria (in-person clinical evaluation before the sleep test, and a qualifying sleep test) match this patient: an in-person evaluation on 2026-08-18 preceded the 2026-08-30 polysomnography, which showed AHI 14 with 91 events over 6.5 hours and an SpO2 nadir of 83%, and the order was placed 2026-09-05. L36902 is a sleep-testing policy that defines the OSA diagnostic threshold but does not govern the device, and L33405 addresses APAP/BPAP without covering CPAP for this patient's condition.",
+  "selection_reason": "L33718 is the PAP device policy that directly covers E0601 CPAP for treatment of obstructive sleep apnea. Its initial coverage criteria A-C (in-person evaluation before sleep test, qualifying sleep test, and related requirements) match this patient: in-person evaluation on 2026-08-18 preceded the 2026-08-30 polysomnography, and the study showed AHI 14 with 91 events over 6.5 hours, SpO2 nadir 83%, supporting OSA diagnosis. L33405 and L36902 address sleep testing and general polysomnography, not the E0601 device coverage criteria, so L33718 is the governing LCD for this order.",
   "criteria": [
     {
       "criterion": "I.A",
@@ -27,17 +27,21 @@
       "verdict": "met",
       "evidence": [
         "R95",
-        "R37"
+        "R37",
+        "R54",
+        "R38"
       ],
-      "explanation": "Dr. Whitney250 Wiza601 saw the patient in person on 2026-08-18 to evaluate possible obstructive sleep apnea (R95; encounter R37). The sleep study was performed on 2026-08-30 (R38), so the evaluation came before the sleep test.",
+      "explanation": "On 2026-08-18 Dr. Whitney250 Wiza601 saw the patient in person for evaluation of possible obstructive sleep apnea (R95), with a sleep apnea assessment recorded that day (R54). The in-laboratory polysomnography was performed on 2026-08-30 (R38), so the evaluation preceded the sleep test.",
       "evidence_ids": [
         "cce9df38-b8e1-49ab-9cb5-126a911fffa9",
-        "79b2d44c-9612-40b7-8a3e-76b9a4b3c345"
+        "79b2d44c-9612-40b7-8a3e-76b9a4b3c345",
+        "f721d05f-0ce8-4ee1-af87-61f399ec4e43",
+        "40afdf66-280b-4d93-a4a8-787117f182e2"
       ]
     },
     {
       "criterion": "I.B",
-      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events; or 2. AHI or RDI greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of a. excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. hypertension, ischemic heart disease, or history of stroke.",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. Hypertension, ischemic heart disease, or history of stroke.",
       "verdict": "not met",
       "evidence": [
         "R56",
@@ -46,10 +50,12 @@
         "R90",
         "R69",
         "R95",
+        "R72",
+        "R78",
         "R57",
         "R58"
       ],
-      "explanation": "The AHI is 14 events per hour with 91 total events over 6.5 hours (R56, R85, R88, R90), so alternative 1 (AHI of 15 or more) is not met. Alternative 2 applies because the AHI is 14 with at least 10 events, but the record does not document the required condition. The patient denies daytime sleepiness and his Epworth score is 8, which is in the normal range (R95, R69). No mood disorder or insomnia is documented; the GAD-7 and PHQ-2 scores are low (R72, R78). Blood pressures are 127/77 and 123/80 with no hypertension diagnosis, and there is no documented ischemic heart disease or stroke history (R57, R58). The record contradicts the sleepiness requirement and does not contain any of the listed conditions.",
+      "explanation": "The sleep test (Type I PSG, 2026-08-31) reports AHI 14 events/hour with 91 total events over 6.5 hours of sleep (R56, R85, R88, R90). Alternative 1 is not met because the AHI of 14 is below 15. Alternative 2 applies because the AHI is 14 with at least 10 events, but its required comorbidity documentation is contradicted or absent. The patient denies daytime sleepiness, fatigue, or trouble concentrating and has an Epworth score of 8, which is in the normal range (R95, R69). Depression and anxiety screens are negative (PHQ-2 1, GAD-7 3) (R78, R72). Blood pressures are 127/77 and 123/80 (R57, R58), and no hypertension, ischemic heart disease, stroke, or insomnia is documented. Stress is recorded as a finding, not a mood disorder. The record does not satisfy either alternative.",
       "evidence_ids": [
         "1034d0c3-38de-42f5-915d-de4e0e98f8ab",
         "d75bd052-0416-4a83-a7f2-29f13850b1b4",
@@ -57,6 +63,8 @@
         "4ed28a56-1c7c-47e0-a92d-603dd6619fda",
         "5d227404-6fd7-427f-b187-4c5524d2968f",
         "cce9df38-b8e1-49ab-9cb5-126a911fffa9",
+        "93547944-a253-d0bb-9ea4-6cd596aea82c",
+        "93547944-a253-d0bb-151b-56fe7550ffa2",
         "93547944-a253-d0bb-c465-9250f03223ca",
         "93547944-a253-d0bb-2c7a-345af841dffb"
       ]
@@ -68,7 +76,7 @@
       "evidence": [
         "R55"
       ],
-      "explanation": "A DME supplier gave instruction on the use and care of the CPAP device on 2026-09-11 (R55), after the 2026-09-05 order (R32).",
+      "explanation": "On 2026-09-11 the record documents instruction on use and care of the CPAP device given by the DME supplier (R55).",
       "evidence_ids": [
         "d754888f-81f8-48ce-9759-ede530ff914f"
       ]
@@ -79,28 +87,18 @@
       "verdict": "met",
       "evidence": [
         "R38",
-        "R90"
-      ],
-      "explanation": "The sleep study was an attended in-laboratory polysomnography, a Type I facility-based study performed with a sleep center technologist and reported on 2026-09-02 (R38, R90). The record does not document every NCD validity element, but it names the required test type and setting.",
-      "evidence_ids": [
-        "40afdf66-280b-4d93-a4a8-787117f182e2",
-        "4ed28a56-1c7c-47e0-a92d-603dd6619fda"
-      ]
-    },
-    {
-      "criterion": "Sleep Tests.3",
-      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
-      "verdict": "not met",
-      "evidence": [
+        "R90",
         "R56",
         "R85",
-        "R90"
+        "R88"
       ],
-      "explanation": "The sleep test results fail the AHI criteria in effect. The AHI of 14 events per hour is below 15, and the record documents no qualifying symptom or comorbidity for the 5 to 14 range (see I.B).",
+      "explanation": "The sleep test is an attended in-laboratory polysomnography, which is a Type I facility-based study (R38, R90). The report includes the AHI, total sleep time and event counts (R56, R85, R88), so it has the components of a valid Type I study. The regulatory and billing validity of the test is not judged here beyond the documented study type and results.",
       "evidence_ids": [
+        "40afdf66-280b-4d93-a4a8-787117f182e2",
+        "4ed28a56-1c7c-47e0-a92d-603dd6619fda",
         "1034d0c3-38de-42f5-915d-de4e0e98f8ab",
         "d75bd052-0416-4a83-a7f2-29f13850b1b4",
-        "4ed28a56-1c7c-47e0-a92d-603dd6619fda"
+        "eb17f348-a48f-4472-9097-1089bfd17621"
       ]
     },
     {
@@ -109,17 +107,19 @@
       "verdict": "met",
       "evidence": [
         "R31",
-        "R95"
+        "R95",
+        "R96"
       ],
-      "explanation": "Dr. Whitney250 Wiza601, the treating practitioner, ordered the attended in-laboratory polysomnography, and the 2026-08-18 note documents the order for the sleep study.",
+      "explanation": "The attended in-laboratory polysomnography was ordered by Dr. Whitney250 Wiza601 (R31), who is the treating practitioner (R95, R96).",
       "evidence_ids": [
         "6726459d-7c0f-40dc-a88c-fc00f1d55a3c",
-        "cce9df38-b8e1-49ab-9cb5-126a911fffa9"
+        "cce9df38-b8e1-49ab-9cb5-126a911fffa9",
+        "1451882b-4fc1-4197-8f9e-62866930b135"
       ]
     }
   ],
   "decision": "denied",
-  "decision_explanation": "Criterion I.B is not met. The AHI of 14 events per hour does not reach the 15-event threshold, and the record does not document the excessive daytime sleepiness, impaired cognition, mood disorder, insomnia, hypertension, ischemic heart disease or stroke history that the 5 to 14 range requires. The patient denies daytime sleepiness, his Epworth score is 8, and his blood pressures are normal. Because the sleep test results fail the coverage criteria in effect (Sleep Tests.3), the E0601 claim is denied as not reasonable and necessary.",
-  "patient_file_sha256": "8f7d0d51bf366c86b78cce30aeeaebabcc61ca4bd00457ec5cbbdab8fae2fddd",
+  "decision_explanation": "Criterion I.B is not met. The sleep test shows AHI 14, which is below the 15 events per hour threshold for alternative 1. Alternative 2 requires documented excessive daytime sleepiness, impaired cognition, mood disorder, insomnia, hypertension, ischemic heart disease, or stroke. The record shows the patient denies daytime sleepiness with an Epworth score of 8, has negative mood screens, normal blood pressures, and no qualifying comorbidity. Because an applicable criterion is not met, the E0601 claim is denied as not reasonable and necessary. Criteria I.A, I.C, Sleep Tests.1 and Sleep Tests.4 are met. Continued-coverage, replacement, beneficiaries-entering-Medicare, E0470, oxygen and humidifier provisions do not apply to this initial E0601 order. The order also does not include a humidifier, which is a separate item.",
+  "summary_sha256": "53af6c197fd892e30b0c58c519fa79e26bb0fdcf39446c5946898dac731b83ee",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

@@ -1,0 +1,175 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33800",
+  "selection_reason": "The order is for an E0470 bi-level device without backup rate for nocturnal hypoxemia attributed to COPD, with no significant obstructive sleep apnea (AHI 2). L33800 (Respiratory Assist Devices) governs E0470 coverage for chronic respiratory failure consequent to COPD and the non-obstructive desaturation criterion (SpO2 at or below 88% for at least 5 minutes, AHI under 5). L33718 applies only to OSA-treatment PAP devices and does not fit this patient's AHI, so it does not govern. L33405 covers sleep testing rather than the device. The record shows a nadir of 88% but not the duration at or below 88%, and it lacks the spirometry and ABG documentation that L33800 also requires, so coverage is not yet established, but L33800 is the governing policy.",
+  "criteria": [
+    {
+      "criterion": "Initial Coverage Criteria for E0470 and E0471 Devices.1",
+      "policy_text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea.",
+      "verdict": "met",
+      "evidence": [
+        "R144",
+        "R98"
+      ],
+      "explanation": "The treating practitioner (Dr. Paucek, 2026-11-03) documents that the patient dozes off while reading and watching television, which is daytime hypersomnolence, and the Epworth Sleepiness Scale score is 11. This satisfies the symptom documentation requirement.",
+      "evidence_ids": [
+        "b71cd306-a3dd-45cd-97f5-d8eed7f1c2ad",
+        "d938fcd8-edd8-4dc1-a6d7-aadc7b6e12d9"
+      ]
+    },
+    {
+      "criterion": "Initial Coverage Criteria for E0470 and E0471 Devices.2",
+      "policy_text": "A RAD (E0470, E0471) is covered for those beneficiaries with one of the following clinical disorders: restrictive thoracic disorders (neuromuscular diseases or severe thoracic cage abnormalities), CSA or CompSA, hypoventilation syndrome, or chronic respiratory failure consequent to COPD. This criterion is treated as one alternative-based requirement; the applicable route here is the chronic respiratory failure (COPD) route, with the other routes assessed separately below.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48"
+      ],
+      "explanation": "The record documents chronic obstructive pulmonary disease (R48) and a clinical note attributing nocturnal hypoxemia to COPD (R145). It does not document a neuromuscular disease or severe thoracic cage abnormality (restrictive route), does not establish CSA (see the CSA criterion), and does not document chronic respiratory failure or hypoventilation syndrome with the required blood gas or spirometry results. No qualifying disorder is confirmed by the record.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4"
+      ]
+    },
+    {
+      "criterion": "Central Sleep Apnea or Complex Sleep Apnea.1",
+      "policy_text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the diagnosis of CSA or CompSA. CSA requires an AHI of at least 5, central events greater than 50% of apneas and hypopneas, a CAHI of at least 5 per hour, and at least one supporting symptom.",
+      "verdict": "not met",
+      "evidence": [
+        "R81",
+        "R139",
+        "R133"
+      ],
+      "explanation": "The attended in-laboratory PSG (R66, R139) was performed before the device order (R60), but its results contradict the CSA definition: the AHI is 2 events per hour (R81, R139), below the required threshold of 5, and the report describes no significant obstructive sleep apnea and does not report a central apnea-hypopnea index of at least 5. CompSA cannot be assessed because no positive airway pressure titration study is documented.",
+      "evidence_ids": [
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc",
+        "b8662828-e677-4f78-8539-3967667bc6da"
+      ]
+    },
+    {
+      "criterion": "Hypoventilation Syndrome.A",
+      "policy_text": "An initial arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, is greater than or equal to 45 mm Hg.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No arterial blood gas PaCO2 result is recorded. The serum total carbon dioxide values (R92, R93) are venous blood chemistry measurements, not arterial PaCO2, and cannot substitute for this criterion.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Hypoventilation Syndrome.B",
+      "policy_text": "Spirometry shows an FEV1/FVC greater than or equal to 70%.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No spirometry results, FEV1 or FVC values are recorded in the patient record, so this criterion cannot be evaluated.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Hypoventilation Syndrome.C",
+      "policy_text": "An arterial blood gas PaCO2, done during sleep or immediately upon awakening, and breathing the beneficiary's prescribed FIO2, shows the PaCO2 worsened by greater than or equal to 7 mm Hg compared to the original result in criterion A.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No during-sleep or on-awakening arterial blood gas is recorded, so the 7 mm Hg worsening cannot be determined. Criterion D is the alternative to this criterion.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "Hypoventilation Syndrome.D",
+      "policy_text": "A facility-based PSG or HST demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours) that is not caused by obstructive upper airway events, i.e., AHI less than 5.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R116",
+        "R81",
+        "R139",
+        "R136"
+      ],
+      "explanation": "The facility-based PSG shows an AHI of 2 (below 5), so the desaturation is not attributed to obstructive events. The recording time (6.5 hours of sleep) meets the 2-hour minimum. However, the report gives only a nadir SpO2 of 88%, not the duration of saturation at or below 88%, so the 5-minute requirement cannot be confirmed.",
+      "evidence_ids": [
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc",
+        "a0526343-0504-41e6-a6e9-4c49bdc4d80f"
+      ]
+    },
+    {
+      "criterion": "Chronic Respiratory Failure Consequent to COPD",
+      "policy_text": "A respiratory assist device is covered when the beneficiary meets the initial coverage criteria for either an E0470 or E0471 as described in the NCD 240.9 Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure Consequent to COPD.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48",
+        "R145"
+      ],
+      "explanation": "COPD is documented and the physician attributes nocturnal hypoxemia to COPD. However, the NCD 240.9 criteria referenced by this policy are not reproduced in the record, and no chronic respiratory failure diagnosis, arterial blood gas or spirometry result is documented to show that those criteria are met.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R66",
+        "R139"
+      ],
+      "explanation": "An attended in-laboratory polysomnography (Type I sleep study) was completed on 2026-11-22 and reported with AHI, total sleep time and SpO2 nadir, which is a Type I facility-based study as the policy requires.",
+      "evidence_ids": [
+        "caeb02f4-3420-4b59-b4da-37ddb8f29100",
+        "d29db9b3-8279-4d57-88a5-a94759ad3018",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the RAD device.",
+      "verdict": "not met",
+      "evidence": [
+        "R81",
+        "R133",
+        "R136",
+        "R139"
+      ],
+      "explanation": "The sleep test was used to diagnose sleep-disordered breathing and found an AHI of 2 events per hour, no significant obstructive sleep apnea, and no reported central sleep apnea. The results therefore do not meet the sleep apnea coverage criteria in effect (AHI of at least 5 with central predominance), so this sleep-test-based requirement is not satisfied.",
+      "evidence_ids": [
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "b8662828-e677-4f78-8539-3967667bc6da",
+        "a0526343-0504-41e6-a6e9-4c49bdc4d80f",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R65"
+      ],
+      "explanation": "The attended in-laboratory polysomnography was ordered by Dr. Cletus494 Paucek755, the treating practitioner, on 2026-11-03 after the office evaluation for snoring and possible sleep apnea.",
+      "evidence_ids": [
+        "caeb02f4-3420-4b59-b4da-37ddb8f29100",
+        "a6509d0c-57f6-416e-afe4-a238cd203eab"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "The initial coverage criteria for E0470 require a documented qualifying clinical disorder and, depending on the route, a supporting test result. The patient's symptom documentation is met, and the sleep test was valid and ordered by the treating practitioner. However, the only sleep test performed does not meet the sleep apnea coverage criteria: the AHI is 2, below the threshold of 5, and no central sleep apnea is shown. The CSA/CompSA route is therefore not met. The hypoventilation route is missing required arterial blood gas and spirometry data and cannot be verified, and the chronic respiratory failure route depends on NCD 240.9 criteria not documented in the record. Because the sleep test results do not meet the sleep-disordered breathing criteria, at least one applicable criterion is not met, and the device is denied.",
+  "summary_sha256": "274687963017c0569763d0facb0308c8bcdece47fe5fd6957351b220446a1fe7",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

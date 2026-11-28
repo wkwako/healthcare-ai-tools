@@ -18,11 +18,28 @@
       "contractors": "Noridian Healthcare Solutions, LLC"
     }
   ],
-  "selected_policy": "none",
-  "selection_reason": "The order is for E0471, a bi-level device with back-up rate. The patient's condition is severe obstructive sleep apnea (AHI 32, central/mixed apneas 8%), not hypoventilation, CSA/CompSA, restrictive thoracic disorder, or COPD-related chronic respiratory failure, so L33800's E0471 criteria do not apply. L33718 states that an E0471 billed with a primary diagnosis of OSA is not reasonable and necessary and will be denied. L38310 governs hypoglossal nerve stimulator implantation, not E0471 coverage, so it does not cover this order.",
-  "decision": "insufficient information",
-  "criteria": [],
-  "decision_explanation": "None of the retrieved policies covers this order.",
-  "patient_file_sha256": "9a8ab17caa2bd0108ad7a9be93ee06b4d9523ecbfc4c564b03ae65aaec3ced91",
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0471 bi-level device with back-up rate, and the patient's diagnosis is severe obstructive sleep apnea (AHI 32, central/mixed apneas 8%). L33718 governs PAP devices for OSA and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0471 only for conditions such as CSA/CompSA (requires >50% central events after obstructive events are treated), hypoventilation, or CRF from COPD, none of which fit this patient. L38310 covers hypoglossal nerve stimulation, which is not the item ordered (E0471), so it does not govern this order.",
+  "criteria": [
+    {
+      "criterion": "INITIAL COVERAGE",
+      "policy_text": "A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA. If an E0471 is billed with a diagnosis of OSA, it will be denied as not reasonable and necessary.",
+      "verdict": "not met",
+      "evidence": [
+        "R11",
+        "R65",
+        "R75"
+      ],
+      "explanation": "The order is for E0471, a bi-level device with back-up rate. The record documents obstructive sleep apnea as an active condition (R11), confirmed by the attended polysomnography report of severe obstructive sleep apnea (R65). The sleep medicine consultation (R75) also records severe obstructive sleep apnea as the diagnosis under treatment. Because the primary diagnosis for this device is OSA, the policy states that E0471 is not reasonable and necessary, so this criterion is not met. The E0601 and E0470 criteria (A-D) do not apply to E0471 in this policy, so they are omitted.",
+      "evidence_ids": [
+        "73604a5a-95b1-493b-975b-c73f5022d86f",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "43ea0168-786d-417e-b876-8924db746af2"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "The only applicable criterion is that E0471 is not reasonable and necessary when the primary diagnosis is OSA. The record documents severe OSA (R11, R65, R75), so the order would be denied under this policy.",
+  "summary_sha256": "adb476c753262a488a16f171aebc01271cc503ac090674fc413f64790be16410",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

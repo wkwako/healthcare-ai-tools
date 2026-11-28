@@ -5,7 +5,7 @@
     python analyze_results.py --checklist L38307  #just the held-out policy
     python analyze_results.py case_030 case_031   #just these cases (still split by checklist)
 
-Prints each confusion matrix and saves one figure per checklist to data/eval_results/<model>/figures/.
+Prints each confusion matrix and saves one figure per checklist to data/eval_results/<model>/<pipeline version>/figures/.
 Only current results are counted (see collect_results.py); stale and missing cases are reported and skipped.
 
 With repeat runs (evaluate.py --runs N), it also prints each run's scores with their mean and range, and lists the
@@ -181,7 +181,7 @@ def analyze(name, keys):
     plot_matrix(axes[1], f"Criteria verdicts ({len(criteria)})", *criterion_matrix)
     plot_criterion_accuracy(axes[2], criteria)
     runs_text = f", {len(runs)} runs pooled" if len(runs) > 1 else ""
-    fig.suptitle(f"{label}, {results_path.name}{runs_text}", x=0.01, ha="left", fontsize=13, color=INK)
+    fig.suptitle(f"{label}, {results_path.parent.name} ({results_path.name}){runs_text}", x=0.01, ha="left", fontsize=13, color=INK)
     fig.tight_layout()
     figures_path.mkdir(parents=True, exist_ok=True)
     out = figures_path / f"{name}.png"

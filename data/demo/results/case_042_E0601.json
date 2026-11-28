@@ -19,7 +19,7 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "The order is E0601 (CPAP device). L33718 is the PAP devices policy that explicitly covers E0601 for OSA when in-person clinical evaluation, a qualifying sleep test (AHI 32 on attended PSG), and documented CPAP trial/ineffectiveness criteria are met; the patient has severe OSA with CPAP intolerance (11 of 30 nights, 2.8 h average use despite mask and pressure changes). L33405 and L36902 address sleep testing rather than the CPAP device coverage criteria.",
+  "selection_reason": "The order is E0601 (CPAP device). L33718 (Positive Airway Pressure Devices for the Treatment of OSA) directly governs E0601 coverage: criteria A-C require an in-person evaluation before the sleep test and a qualifying sleep test (here AHI 32 on 2025-11-03 polysomnography), and continued coverage rules address adherence. The patient's CPAP trial shows use on 11 of 30 nights averaging 2.8 hours, with residual AHI of 3 on CPAP, so the policy's PAP-based criteria are the relevant framework for judging whether CPAP was tried and found ineffective. L33405 and L36902 address sleep testing rather than the E0601 device coverage criteria, so L33718 is the governing LCD for this CPAP order.",
   "criteria": [
     {
       "criterion": "I.A",
@@ -27,26 +27,26 @@
       "verdict": "insufficient information",
       "evidence": [
         "R21",
-        "R78",
-        "R24"
+        "R24",
+        "R78"
       ],
-      "explanation": "The record shows an in-person general examination on 2025-01-22 with Dr. Nava670 (R21), which preceded the 2025-11-03 polysomnography (R24). However, that visit's note (R78) addresses medication review, social history and stress and does not assess for obstructive sleep apnea. The first documented OSA evaluation is after the sleep test (R81, 2026-03-06). The record does not show a pre-test in-person evaluation to assess for OSA.",
+      "explanation": "The record shows a general examination by Dr. Alfonso758 Nava670 on 2025-01-22 (R21, R78), which predates the 2025-11-03 polysomnography. That note addresses medication review, social contact, stress, alcohol use and dental referral, and does not document an assessment for obstructive sleep apnea. The sleep test encounter (R24) lists suspected OSA as its reason, but no in-person practitioner evaluation for OSA before the test is documented. The first OSA-focused practitioner visits are after the test (R81, R82), so this criterion cannot be confirmed.",
       "evidence_ids": [
         "d8bb1b82-8deb-201a-fa37-133d0073ddd9",
-        "3989e753-7fc0-4a11-196f-0e98643dbc26",
-        "df7220c4-94c4-4356-9709-c50b5e74f501"
+        "df7220c4-94c4-4356-9709-c50b5e74f501",
+        "3989e753-7fc0-4a11-196f-0e98643dbc26"
       ]
     },
     {
       "criterion": "I.B",
-      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or, b. Hypertension, ischemic heart disease, or history of stroke.",
       "verdict": "met",
       "evidence": [
         "R42",
         "R76",
         "R24"
       ],
-      "explanation": "Alternative 1 applies. The attended in-laboratory polysomnography (Type I facility-based study, R24) recorded an AHI of 32 events per hour with 227 events over 7.1 hours of sleep (R76, R42). That is at least 15 events per hour with at least 30 events, so the sleep test meets alternative 1 and alternative 2 is not needed.",
+      "explanation": "Alternative 1 applies. The attended in-laboratory polysomnography of 2025-11-03 (R24, R76) reports an AHI of 32 events/hour, which is at or above 15, with 227 events over 7.1 hours of sleep, well above the 30-event minimum. Alternative 2 is not needed.",
       "evidence_ids": [
         "372289ec-ce85-4beb-996d-e4132d2c71ef",
         "a34ac905-6a52-467c-b131-72813a395d74",
@@ -59,11 +59,13 @@
       "verdict": "insufficient information",
       "evidence": [
         "R19",
+        "R43",
         "R81"
       ],
-      "explanation": "A home CPAP unit is listed (R19), and the sleep medicine note says CPAP was started on 2025-11-30 (R81). Nothing in the record documents that the supplier gave the beneficiary or a caregiver instruction in proper use and care of the equipment.",
+      "explanation": "The record shows a home CPAP unit (R19), device downloads of use (R43, R50), and a sleep medicine note describing CPAP started on 2025-11-30 with mask refitting and pressure adjustment (R81). None of these documents that the supplier gave the beneficiary or caregiver instruction in proper use and care of the equipment, so this cannot be confirmed.",
       "evidence_ids": [
         "4c0026fb-9ea5-4f04-8e4c-b58f7c668088",
+        "dacbe882-b237-4bb2-bfd3-c5d86fc8a61c",
         "0791122f-88f9-4658-92ed-9a7db52dd530"
       ]
     },
@@ -75,7 +77,7 @@
         "R24",
         "R76"
       ],
-      "explanation": "The sleep test is an attended in-laboratory polysomnography (Type I) with a signed report that gives AHI, sleep time and oxygen nadir (R24, R76). The record contains nothing indicating the study was invalid under NCD 240.4.1.",
+      "explanation": "The qualifying test is an attended in-laboratory polysomnography (Type I facility-based study) on 2025-11-03 with a sleep center technologist (R24). A signed-off report documents the study, its duration and its results (R76). The record supports that this is a facility-based Type I study with an interpreted report.",
       "evidence_ids": [
         "df7220c4-94c4-4356-9709-c50b5e74f501",
         "a34ac905-6a52-467c-b131-72813a395d74"
@@ -89,7 +91,7 @@
         "R42",
         "R76"
       ],
-      "explanation": "The polysomnography result of AHI 32 events per hour with 227 events (R76, R42) meets the AHI criterion of at least 15 events per hour with at least 30 events in effect for this claim (see I.B).",
+      "explanation": "The polysomnography results show an AHI of 32 events/hour with 227 events over 7.1 hours (R76, R42). This meets the AHI of 15 or greater with at least 30 events required in I.B.1 for the date of service.",
       "evidence_ids": [
         "372289ec-ce85-4beb-996d-e4132d2c71ef",
         "a34ac905-6a52-467c-b131-72813a395d74"
@@ -100,16 +102,18 @@
       "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
       "verdict": "insufficient information",
       "evidence": [
-        "R24"
+        "R24",
+        "R76"
       ],
-      "explanation": "The polysomnography encounter (R24) lists a sleep center technologist and the reason for the study, but does not document which practitioner ordered it. The record therefore does not show that the treating practitioner ordered the sleep test.",
+      "explanation": "The polysomnography encounter (R24) names a sleep center technologist and the reason for the test, and the report (R76) does not name who ordered the test. No document shows that the beneficiary's treating practitioner ordered the sleep test, so this cannot be confirmed.",
       "evidence_ids": [
-        "df7220c4-94c4-4356-9709-c50b5e74f501"
+        "df7220c4-94c4-4356-9709-c50b5e74f501",
+        "a34ac905-6a52-467c-b131-72813a395d74"
       ]
     }
   ],
   "decision": "insufficient information",
-  "decision_explanation": "Criterion I.B is met: the Type I polysomnography showed an AHI of 32 with 227 events (R42, R76). Criteria I.A (no documented in-person OSA evaluation before the sleep test), I.C (no documented supplier instruction in equipment use) and Sleep Tests.4 (no documented treating-practitioner order for the sleep test) are not documented either way, so the claim cannot be decided as covered or denied on this record. The record also shows CPAP was started 2025-11-30 with poor adherence and an HGNS evaluation under way (R81, R43, R50). Continued-coverage and re-qualification provisions for later stages of therapy were left out as outside this initial-coverage order, as instructed.",
-  "patient_file_sha256": "f2c21dab22744221f88dc52203212870fd49bd0c5f60ce71e2f91bf60c8da769",
+  "decision_explanation": "No applicable criterion is contradicted by the record, but three are unconfirmed. I.A lacks documentation of an in-person practitioner evaluation for obstructive sleep apnea before the 2025-11-03 sleep test. I.C lacks documentation that the supplier gave instruction in proper use and care of the device. Sleep Tests.4 lacks documentation that the treating practitioner ordered the sleep test. The sleep test itself meets the AHI threshold and the validity requirement (I.B, Sleep Tests.1, Sleep Tests.3). Medicare coverage cannot be confirmed until the missing documentation is provided. Criteria about FDA status, supplier qualification, and continued coverage after three months were left out as administrative or not applicable to this initial order.",
+  "summary_sha256": "83fa2d41cd98190feb9de68455f798ad0cbb6722d301d7c2d152896c4e48e591",
   "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
 }

@@ -1,0 +1,121 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0601 CPAP device, and L33718 (Positive Airway Pressure Devices for the Treatment of Obstructive Sleep Apnea) is the LCD that sets coverage criteria for E0601. The patient has a diagnosis of obstructive sleep apnea (AHI 22 on the 2026-10-21 in-lab polysomnography). Whether criterion A (an in-person clinical evaluation before the sleep test) is met is a separate question. The 2026-10-04 evaluation was a video visit, so that criterion may need review, but L33718 still governs the order.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "not met",
+      "evidence": [
+        "R77",
+        "R159",
+        "R102"
+      ],
+      "explanation": "The only documented evaluation for suspected obstructive sleep apnea before the sleep test was a telemedicine video visit on 2026-10-04 by Dr. Chang901, and its exam was limited to what was visible on video. That visit is not in-person. Other in-person encounters before the sleep test (R75, R76, R72) are for other reasons and do not document an OSA assessment. The in-person requirement is therefore contradicted by the record.",
+      "evidence_ids": [
+        "fa820ce7-ba9b-43a1-8442-5c50f79edbcb",
+        "883577dd-2be2-4e09-be15-2f0871bad5ef",
+        "6c63e485-21d2-4bfc-9913-3d986b073abe"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria: 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of symptoms or comorbidities.",
+      "verdict": "met",
+      "evidence": [
+        "R104",
+        "R146",
+        "R147",
+        "R150"
+      ],
+      "explanation": "Alternative 1 applies. The AHI is 22 events/hour, which is at least 15, and there are 143 total apnea and hypopnea events, which is at least 30. Total sleep time is 6.5 hours, so no 2-hour scaling is needed.",
+      "evidence_ids": [
+        "851ff8c5-cde5-45f6-866b-81274ff5561a",
+        "17885f8e-bd9f-4ab0-aa6b-f356a64426ae",
+        "90514f04-b34d-4d21-b646-ec477de27a84",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R103"
+      ],
+      "explanation": "A record entry dated 2026-11-07 documents instruction on use and care of the CPAP device given by the DME supplier.",
+      "evidence_ids": [
+        "5c818adc-e3b3-408e-b38d-d8ccdefcf40f"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R78",
+        "R150"
+      ],
+      "explanation": "The sleep test was an attended in-laboratory polysomnography, which is a Type I facility-based study, and the report documents AHI, sleep time and SpO2 nadir.",
+      "evidence_ids": [
+        "6d9702e3-7f95-4aa2-af91-da7b94ecebe5",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R104",
+        "R146",
+        "R147",
+        "R150"
+      ],
+      "explanation": "The AHI of 22 events/hour with 143 events over 6.5 hours meets the criterion of AHI of at least 15 with at least 30 events, as applied in I.B.",
+      "evidence_ids": [
+        "851ff8c5-cde5-45f6-866b-81274ff5561a",
+        "17885f8e-bd9f-4ab0-aa6b-f356a64426ae",
+        "90514f04-b34d-4d21-b646-ec477de27a84",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R67",
+        "R159"
+      ],
+      "explanation": "The attended in-laboratory polysomnography was ordered by Dr. Chang901 Kutch271, who is the treating practitioner documented in the 2026-10-04 note.",
+      "evidence_ids": [
+        "4384d9cb-bbfa-46a8-b952-abdf728b3c40",
+        "883577dd-2be2-4e09-be15-2f0871bad5ef"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.A is not met. The only documented evaluation for suspected obstructive sleep apnea before the sleep test was a telemedicine video visit, not an in-person evaluation. Because a required criterion for E0601 coverage is not met, the claim is denied. The other applicable criteria (I.B, I.C, Sleep Tests.1, .3 and .4) are met. Criteria about FDA status and provider qualification were excluded as administrative, and the Sleep Tests section's requirements for the PAP device itself were judged on the record.",
+  "summary_sha256": "e1ae8fe7b448d899d059224ee6fc1d932f8ef56e9cf39df6fcd34a72496b7e83",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

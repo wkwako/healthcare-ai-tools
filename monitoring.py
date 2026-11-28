@@ -1,6 +1,6 @@
-"""Monitoring for the prior authorization checker: one SQLite row per request to /prior-auth-checker.
+"""Monitoring for the prior authorization checker, in two SQLite tables.
 
-Each row records what was asked and what happened, without PHI:
+requests: one row per request to /prior-auth-checker, recording what was asked and what happened, without PHI:
 - a de-identified patient profile: gender, 5-year age band, state and resource count. Never names, ids, exact dates
   or the uploaded filename, since Synthea filenames contain the patient's name.
 - whether the record passed validation (validate_bundle), and the problems found
@@ -9,6 +9,10 @@ Each row records what was asked and what happened, without PHI:
   the analysis took. Not the model's explanations: in real use they quote dates and values from the record.
 - for uploads that are one of the evaluation's test cases, how the result scored against its answer key
 - the user's feedback on the decision ("Was this decision right?"), if feedback is enabled
+
+llm_calls: one row per model call, from the website, evaluation runs or building the demo: its token counts and how
+long it took, for tracking latency and cost. Only real calls are logged, not saved results that are reused. The calls
+of one prior auth check share a request_id, which is also on the website's requests row, so the tables can be joined.
 
 The database is data/monitoring.db, or the path in the MONITORING_DB environment variable.
 Set FEEDBACK_ENABLED=0 to turn the feedback buttons off. analyze_monitoring.py reads the database for analysis.
@@ -19,13 +23,14 @@ import logging
 import os
 import re
 import sqlite3
+import uuid
 from contextlib import closing
 from datetime import date, datetime, timezone
 from functools import cache
 from pathlib import Path
 
 from evaluate import cases_path, file_fingerprint, load_answer_keys, score_against_answer_key
-from prior_auth_checker import resource_date
+from prior_auth_checker import PIPELINE_VERSION, resource_date
 
 logger = logging.getLogger(__name__)
 
@@ -39,6 +44,7 @@ CREATE_TABLE = """CREATE TABLE IF NOT EXISTS requests (
     created_at TEXT NOT NULL,       --UTC, ISO 8601
     status TEXT NOT NULL,           --ok, invalid choice, invalid order, invalid record or failed
     source TEXT,                    --demo (a demo patient, with a precomputed result) or upload
+    request_id TEXT,                --joins to llm_calls.request_id, for uploads that called the model
     demo_patient TEXT,              --the demo patient's case id
     order_code TEXT,
     gender TEXT,
@@ -66,41 +72,82 @@ CREATE_TABLE = """CREATE TABLE IF NOT EXISTS requests (
     scored_criteria TEXT            --JSON list of {"criterion", "expected", "got"}, one per answer-key criterion
 )"""
 
+CREATE_LLM_CALLS = """CREATE TABLE IF NOT EXISTS llm_calls (
+    id INTEGER PRIMARY KEY,
+    created_at TEXT NOT NULL,       --UTC, ISO 8601
+    source TEXT NOT NULL,           --website, evaluation or demo (building the demo's saved results)
+    run_id INTEGER,                 --the evaluation run (1, 2, ...); empty otherwise
+    request_id TEXT NOT NULL,       --shared by the calls of one prior auth check
+    case_id TEXT,                   --the test case or demo patient; empty for the website
+    pipeline_version TEXT,          --PIPELINE_VERSION in prior_auth_checker.py when the call was made
+    purpose TEXT NOT NULL,          --policy selection or judge criteria
+    model_name TEXT NOT NULL,
+    stop_reason TEXT,               --end_turn normally; refused and cut-off calls (refusal, max_tokens) are billed too
+    input_tokens INTEGER,
+    output_tokens INTEGER,          --includes thinking, which is billed as output
+    cache_creation_input_tokens INTEGER,
+    cache_read_input_tokens INTEGER,
+    latency_seconds REAL            --includes any retries the SDK made
+)"""
+
+TABLES = {"requests": CREATE_TABLE, "llm_calls": CREATE_LLM_CALLS}
+
 def connect():
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(db_path)
-    conn.execute(CREATE_TABLE)
-    #CREATE TABLE IF NOT EXISTS leaves an existing table as it was, so add any columns added to it since
-    existing = {row[1] for row in conn.execute("PRAGMA table_info(requests)")}
-    for column, kind in re.findall(r"^\s+(\w+) (TEXT|INTEGER|REAL)", CREATE_TABLE, re.M):
-        if column not in existing:
-            conn.execute(f"ALTER TABLE requests ADD COLUMN {column} {kind}")
+    for table, create in TABLES.items():
+        conn.execute(create)
+        #CREATE TABLE IF NOT EXISTS leaves an existing table as it was, so add any columns added to it since
+        existing = {row[1] for row in conn.execute(f"PRAGMA table_info({table})")}
+        for column, kind in re.findall(r"^\s+(\w+) (TEXT|INTEGER|REAL)", create, re.M):
+            if column not in existing:
+                conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {kind}")
     return conn
 
-def log_request(row):
-    """Saves one request's row (a dict of column: value) and returns its id. Logging must never break the page,
-    so a database error is logged and None is returned instead."""
+def insert(table, row):
+    """Saves one row (a dict of column: value) and returns its id. Logging must never break the page or an
+    evaluation run, so a database error is logged and None is returned instead."""
     row = {"created_at": datetime.now(timezone.utc).isoformat(timespec="seconds")} | {
         column: json.dumps(value) if isinstance(value, list) else value for column, value in row.items()}
-    #the column names come from this code, never from the user, so it's safe to put them in the SQL
-    sql = f"INSERT INTO requests ({', '.join(row)}) VALUES ({', '.join('?' * len(row))})"
+    #the table and column names come from this code, never from the user, so it's safe to put them in the SQL
+    sql = f"INSERT INTO {table} ({', '.join(row)}) VALUES ({', '.join('?' * len(row))})"
     try:
         with closing(connect()) as conn, conn:
             return conn.execute(sql, list(row.values())).lastrowid
     except sqlite3.Error:
-        logger.exception("Couldn't save the monitoring row")
+        logger.exception(f"Couldn't save the {table} row")
         return None
 
-def record_feedback(request_id, feedback):
-    """Saves the user's feedback on a request's decision. Each request takes feedback once, so a resubmitted form
-    doesn't overwrite it. Returns whether it was saved."""
+def log_request(row):
+    return insert("requests", row)
+
+def new_request_id():
+    """An id for one prior auth check, made before its model calls so they can all be logged under it"""
+    return uuid.uuid4().hex
+
+def call_logger(source, request_id, run_id=None, case_id=None):
+    """Returns a function for judge_criteria to call after each model call, which saves the call to llm_calls.
+    Make one per prior auth check, so all its calls share request_id."""
+    def log_call(purpose, response, latency_seconds):
+        usage = response.usage
+        insert("llm_calls", {"source": source, "run_id": run_id, "request_id": request_id, "case_id": case_id,
+                             "pipeline_version": PIPELINE_VERSION, "purpose": purpose, "model_name": response.model, "stop_reason": response.stop_reason,
+                             "input_tokens": usage.input_tokens, "output_tokens": usage.output_tokens,
+                             "cache_creation_input_tokens": usage.cache_creation_input_tokens,
+                             "cache_read_input_tokens": usage.cache_read_input_tokens,
+                             "latency_seconds": round(latency_seconds, 2)})
+    return log_call
+
+def record_feedback(row_id, feedback):
+    """Saves the user's feedback on a request's decision (its requests row id). Each request takes feedback once,
+    so a resubmitted form doesn't overwrite it. Returns whether it was saved."""
     if feedback not in FEEDBACK_CHOICES:
         return False
     try:
         with closing(connect()) as conn, conn:
             cursor = conn.execute(
                 "UPDATE requests SET feedback = ?, feedback_at = ? WHERE id = ? AND status = 'ok' AND feedback IS NULL",
-                (feedback, datetime.now(timezone.utc).isoformat(timespec="seconds"), request_id))
+                (feedback, datetime.now(timezone.utc).isoformat(timespec="seconds"), row_id))
             return cursor.rowcount == 1
     except sqlite3.Error:
         logger.exception("Couldn't save the feedback")

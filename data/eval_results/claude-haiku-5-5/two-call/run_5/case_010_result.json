@@ -1,0 +1,125 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 (Positive Airway Pressure Devices for the Treatment of Obstructive Sleep Apnea) governs E0601 CPAP coverage. Its criterion I covers E0601 for OSA when the beneficiary has an in-person clinical evaluation before the sleep test and a qualifying sleep test. The patient has OSA confirmed by a Type I PSG on 2026-10-08 with AHI 22, and the 2026-10-19 in-person visit followed the sleep test, so the evaluation-before-test element needs checking against the record, but this is the policy that addresses the E0601 order directly. L36902 and L33405 cover sleep testing and sleep-test interpretation rather than E0601 coverage.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "not met",
+      "evidence": [
+        "R60",
+        "R190",
+        "R57",
+        "R59"
+      ],
+      "explanation": "The attended in-laboratory polysomnography was performed on 2026-10-08 (R60). The only in-person visit that evaluates the sleep complaints is the 2026-10-19 follow-up (R190), which occurs after the sleep test and states it is the first visit to evaluate the sleep complaints. The 2026-06-05 and 2026-09-07 visits (R57, R59) were for colon screening and gingivitis and do not document an obstructive sleep apnea assessment before the sleep test. The record therefore contradicts the requirement for a pre-test in-person evaluation.",
+      "evidence_ids": [
+        "6efac8b0-f12a-424a-a966-b5ec30565163",
+        "aac384d2-5cfd-446e-9de1-824c3e7e6934",
+        "3428c73d-cb8d-c081-5b30-43d51d87aeac",
+        "3428c73d-cb8d-c081-e9b1-b13376fd8641"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R100",
+        "R171",
+        "R174",
+        "R183"
+      ],
+      "explanation": "The sleep test satisfies alternative 1. The AHI is 22 events per hour and there were 143 total apnea and hypopnea events over 6.5 hours of sleep, which exceeds both the 15 events per hour threshold and the 30 event minimum. Alternative 2 does not need to be considered.",
+      "evidence_ids": [
+        "d6a1b043-41b7-41db-8b34-8d71de7dd8ba",
+        "43b7867f-a9d1-4715-9c31-b8a8fb254a6f",
+        "23ff5965-8f75-4d98-9c62-a55b92e7a09f",
+        "762e3810-c9af-4bf4-b074-89c537cf262a"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R96"
+      ],
+      "explanation": "The record documents instruction on use and care of the CPAP device given by the DME supplier on 2026-10-25.",
+      "evidence_ids": [
+        "3a9abb6a-f4f8-426e-8e07-629d8b38fec8"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R60",
+        "R183"
+      ],
+      "explanation": "The record names the test as an attended in-laboratory polysomnography (Type I sleep study), performed 2026-10-08 and reported 2026-10-10. The Type I type is clinical and is documented. Regulatory validity requirements are not assessed here.",
+      "evidence_ids": [
+        "8fc88491-79ba-470c-a658-d1eab4b2ce90",
+        "6efac8b0-f12a-424a-a966-b5ec30565163",
+        "762e3810-c9af-4bf4-b074-89c537cf262a"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R100",
+        "R171",
+        "R174",
+        "R183"
+      ],
+      "explanation": "The sleep test results show an AHI of 22 events per hour with 143 events over 6.5 hours of sleep, which meets the AHI of 15 or more with at least 30 events criterion in I.B.1.",
+      "evidence_ids": [
+        "d6a1b043-41b7-41db-8b34-8d71de7dd8ba",
+        "43b7867f-a9d1-4715-9c31-b8a8fb254a6f",
+        "23ff5965-8f75-4d98-9c62-a55b92e7a09f",
+        "762e3810-c9af-4bf4-b074-89c537cf262a"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R190"
+      ],
+      "explanation": "The attended polysomnography was ordered on 2026-09-26 by Dr. Maria Cristina Uribe, who is the treating practitioner documented in the follow-up visit (R190) and the CPAP order (R53).",
+      "evidence_ids": [
+        "8fc88491-79ba-470c-a658-d1eab4b2ce90",
+        "aac384d2-5cfd-446e-9de1-824c3e7e6934"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.A is not met because the record shows no in-person clinical evaluation by the treating practitioner for sleep apnea before the 2026-10-08 sleep test; the first such visit was 2026-10-19, after the test. Under the policy, a claim for E0601 that does not meet all of criteria A through C is denied as not reasonable and necessary. The remaining applicable criteria (I.B, I.C, and the sleep test requirements) are met. The FDA approval and provider qualification requirements in the sleep test section were excluded as regulatory and administrative. Continued coverage, replacement, entering-Medicare, concurrent oxygen, and E0470 or E0471 provisions do not apply to this initial E0601 order.",
+  "summary_sha256": "0823bd917516a270e908e670da2d65d2ea5e2a35bfd9bafd1b42de2578c021ba",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

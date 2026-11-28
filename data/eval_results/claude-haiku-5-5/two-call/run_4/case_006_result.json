@@ -1,0 +1,105 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 governs E0601 CPAP for OSA. The patient had an in-person evaluation on 2026-10-15, before the in-lab polysomnography on 2026-10-29, which satisfies criterion A. The sleep test showed AHI 5 (mild), and the record lists essential hypertension, which likely satisfies the milder-AHI pathway in criterion B, although the passage for B2 was truncated and was not verified in full. L36902 and L33405 address sleep testing and APAP/BPAP rather than the E0601 coverage criteria.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R65",
+        "R145",
+        "R66"
+      ],
+      "explanation": "Dr. Cletus494 Paucek755 saw the patient in person on 2026-10-15 for evaluation of possible obstructive sleep apnea (R145, R65). The attended in-laboratory polysomnography followed on 2026-10-29 (R66), so the evaluation preceded the sleep test.",
+      "evidence_ids": [
+        "9f2157b3-dd79-4384-a5f4-895a08bf4fe3",
+        "ba8dc2f0-e800-4892-922e-e0cff364091c",
+        "b7f30be0-99cf-4ec6-9289-2cc19ebc7cb6"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either of the following criteria (1 or 2): 1. AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events; or 2. AHI or RDI greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of a. excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or b. hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R82",
+        "R134",
+        "R137",
+        "R35",
+        "R140"
+      ],
+      "explanation": "Alternative 1 is not met because the AHI is 5 events/hour, below 15. Alternative 2 applies: AHI 5/h (R82, R140) falls within 5-14 with 32 total apnea and hypopnea events (R134), exceeding the minimum of 10. The record documents essential hypertension, active since 2024-04-06 (R35), which satisfies sub-criterion b. Excessive daytime sleepiness is not documented (Epworth score 4, R99, and the note denies sleepiness, R145), so sub-criterion a is not needed.",
+      "evidence_ids": [
+        "9c4647b0-4a29-489d-9358-c0e8564b72b1",
+        "dff81e24-ba51-4b8f-b08c-bc40971975f6",
+        "30a92ce3-a08b-4452-a4e5-1a9daee8b5e1",
+        "3f0c90c7-2489-1306-4fa4-28d7047f2d91",
+        "3cd37c59-7c3c-44b6-b2ea-1144e06f78c9"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R81"
+      ],
+      "explanation": "On 2026-11-06 the record documents instruction on use and care of the CPAP device given by the DME supplier (R81).",
+      "evidence_ids": [
+        "c7295404-2dc6-48ff-a285-1d761de0ab92"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R66",
+        "R140",
+        "R59"
+      ],
+      "explanation": "The sleep test performed was an attended in-laboratory polysomnography, a Type I facility-based study, which is the study type this section requires (R66, R140, R59). The record does not document any further validity elements, so this is judged on the test type that was performed.",
+      "evidence_ids": [
+        "b7f30be0-99cf-4ec6-9289-2cc19ebc7cb6",
+        "3cd37c59-7c3c-44b6-b2ea-1144e06f78c9",
+        "4954c956-064a-4134-98a6-182b50260560"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R59"
+      ],
+      "explanation": "The attended in-laboratory polysomnography order dated 2026-10-15 was placed by Dr. Cletus494 Paucek755, who is the treating practitioner documented in the in-person evaluation notes (R59, R145).",
+      "evidence_ids": [
+        "4954c956-064a-4134-98a6-182b50260560"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "All applicable criteria for an initial E0601 are met. The patient had an in-person evaluation before a Type I attended polysomnogram that the treating practitioner ordered. The AHI of 5/h with 32 events and documented hypertension satisfy the alternative 2 pathway in I.B. The supplier provided use and care instruction. Criteria on continued coverage, E0470 substitution, oxygen, replacement, Medicare entry, and accessories do not apply to this initial order. Items such as FDA status, provider qualification, SWO, proof of delivery and billing were excluded as administrative and not documented in the clinical record.",
+  "summary_sha256": "434c40daab5d6ec42077244f54b2042dbc6015c123f1743ec4a6e361c19c050a",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

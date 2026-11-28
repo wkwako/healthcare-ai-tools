@@ -1,0 +1,329 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "The order is for hypoglossal nerve stimulator implantation for obstructive sleep apnea, which is the subject of this LCD. L38398, L38307 and L38528 are the same policy from different contractors, and the patient's region is unknown, so any version applies. L38398 is chosen. The record supports the indication: attended PSG shows severe OSA (AHI 32, SpO2 nadir 86%, central/mixed apneas 8%), CPAP was tried with mask and pressure changes and is not tolerated (7 of 30 nights, 1.8 h average), BMI is 29.5, and the otolaryngology screen and drug-induced sleep endoscopy were completed. The retrieved passages cover only background, not the detailed coverage criteria, so this selection rests on the LCD's stated subject matter rather than a verified criterion-by-criterion match.",
+  "criteria": [
+    {
+      "criterion": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "verdict": "met",
+      "evidence": [
+        "R178",
+        "R179"
+      ],
+      "explanation": "The sleep medicine note (R178) and the otolaryngology note (R179) both record a 66 year-old male, which satisfies the age threshold of 22 or older.",
+      "evidence_ids": [
+        "119ee119-96db-4a66-b7b7-a0dae0ee7f9a",
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "verdict": "met",
+      "evidence": [
+        "R127",
+        "R179"
+      ],
+      "explanation": "The most recent BMI is 29.5 kg/m2 on 2027-03-17 (R127), which is confirmed in the otolaryngology exam (R179). This is below 35. The earlier 27.76 values (R125, R126) are consistent with this.",
+      "evidence_ids": [
+        "bcd380ef-f6b8-4435-8a26-5ae91aa3b9e7",
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "verdict": "met",
+      "evidence": [
+        "R77",
+        "R169",
+        "R78"
+      ],
+      "explanation": "An attended in-laboratory Type I polysomnography was performed on 2026-09-18 (R77, report R169). The first HGNS evaluation consultation was with the sleep medicine physician on 2027-02-12 (R78). The PSG was about 5 months before that consultation, within 24 months.",
+      "evidence_ids": [
+        "272871f9-2f86-4a70-bf20-fdc036001cb1",
+        "865f9250-6c0d-494b-9ac2-f7939f0d19f0",
+        "acf17848-ea54-43e0-b2ac-b2ada3de9697"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (defined as central and mixed apneas less than 25% of the total AHI)",
+      "verdict": "met",
+      "evidence": [
+        "R133",
+        "R169"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI on the 2026-09-19 observation (R133), which is confirmed in the polysomnography report (R169). This is well below 25%.",
+      "evidence_ids": [
+        "a1b04c77-d6a7-4157-a8c5-730412ecf06f",
+        "865f9250-6c0d-494b-9ac2-f7939f0d19f0"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R169"
+      ],
+      "explanation": "The AHI is 32 events per hour on the 2026-09-19 observation (R117) and in the polysomnography report (R169), which falls within 15 to 65.",
+      "evidence_ids": [
+        "6f0b1f7c-7f34-47e2-960c-8f7b456fcd27",
+        "865f9250-6c0d-494b-9ac2-f7939f0d19f0"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.6",
+      "policy_text": "Beneficiary has documentation that demonstrates CPAP failure (defined as AHI greater than 15 despite CPAP usage) or CPAP intolerance (defined as less than 4 hours per night, 5 nights per week or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "verdict": "met",
+      "evidence": [
+        "R118",
+        "R128",
+        "R178",
+        "R68"
+      ],
+      "explanation": "The CPAP intolerance alternative applies, not the failure alternative, because residual AHI on CPAP is 8 (R156), not above 15. Intolerance is shown by device download data: 7 nights used in the last 30 days, about 1.6 nights per week, which is fewer than 5 nights per week (R128), and an average of 1.8 hours on nights used, which is under 4 hours (R118). The sleep medicine physician's documented conversation with the patient about mask refitting, pressure changes and inability to tolerate CPAP (R178) serves as the documented shared decision making with a sleep expert, as Limitations.5 defines it.",
+      "evidence_ids": [
+        "9192caaa-c32a-4739-8607-451f0631f973",
+        "9aeda329-9772-476e-8935-5a6457371493",
+        "119ee119-96db-4a66-b7b7-a0dae0ee7f9a",
+        "49bf6768-03cd-48d6-bcf4-2bfcccec71dd"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "verdict": "met",
+      "evidence": [
+        "R170",
+        "R116",
+        "R80"
+      ],
+      "explanation": "The DISE was performed on 2027-04-04 (R116, R80). The report states partial anteroposterior collapse at the soft palate with no complete concentric collapse (R170).",
+      "evidence_ids": [
+        "41cc9b7a-04da-4a10-91fa-d538eb82e996",
+        "c3b1e5fc-8ffd-46f2-8b58-ebf35fef4080",
+        "8547bee9-d0ab-444a-9046-54a160bb9412"
+      ]
+    },
+    {
+      "criterion": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "verdict": "met",
+      "evidence": [
+        "R179",
+        "R170"
+      ],
+      "explanation": "Tonsil size is 1 on the Brodsky scale (R179), well below the example threshold of 3 or 4. The DISE report (R170) describes only partial collapse at the oropharynx, tongue base and velum, with no epiglottic collapse, and no other anatomical finding is recorded as compromising the device.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600",
+        "41cc9b7a-04da-4a10-91fa-d538eb82e996"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (central and mixed apneas above one-quarter of total AHI)",
+      "policy_text": "Beneficiaries with central and mixed apneas that make up more than one-quarter of the total AHI.",
+      "verdict": "met",
+      "evidence": [
+        "R133",
+        "R169"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI (R133, R169), so this contraindication is absent.",
+      "evidence_ids": [
+        "a1b04c77-d6a7-4157-a8c5-730412ecf06f",
+        "865f9250-6c0d-494b-9ac2-f7939f0d19f0"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (implantable device that could interact with the HGNS system)",
+      "policy_text": "Beneficiaries with an implantable device could experience unintended interaction with the HGNS implant system.",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The otolaryngology screen documents no implanted devices (R179), so this contraindication is absent.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (BMI equal to or greater than 35)",
+      "policy_text": "BMI equal to or greater than 35",
+      "verdict": "met",
+      "evidence": [
+        "R127",
+        "R179"
+      ],
+      "explanation": "BMI is 29.5 kg/m2 (R127, R179), below the contraindication threshold of 35.",
+      "evidence_ids": [
+        "bcd380ef-f6b8-4435-8a26-5ae91aa3b9e7",
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (neuromuscular disease and hypoglossal-nerve palsy)",
+      "policy_text": "Neuromuscular disease; Hypoglossal-nerve palsy",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The otolaryngology contraindication screen documents no neuromuscular disease and no hypoglossal nerve palsy (R179). The problem list contains neither condition.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (severe restrictive or obstructive pulmonary disease)",
+      "policy_text": "Severe restrictive or obstructive pulmonary disease",
+      "verdict": "met",
+      "evidence": [
+        "R3",
+        "R73",
+        "R74",
+        "R179"
+      ],
+      "explanation": "The patient has asthma (R3) with an emergency admission on 2026-02-17 (R73) and follow-up (R74). The otolaryngology screen explicitly documents no severe restrictive or obstructive pulmonary disease (R179). No spirometry or severity grading appears in the record, so this rests on the surgeon's documented assessment.",
+      "evidence_ids": [
+        "3becd134-79d8-dc95-5ceb-004afc122ae2",
+        "3becd134-79d8-dc95-d5a2-3c8b647a4187",
+        "3becd134-79d8-dc95-088d-17067a9325b4",
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (moderate-to-severe pulmonary arterial hypertension, severe valvular heart disease, NYHA class III or IV heart failure)",
+      "policy_text": "Moderate-to-severe pulmonary arterial hypertension; Severe valvular heart disease; New York Heart Association class III or IV heart failure",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The otolaryngology screen documents no pulmonary arterial hypertension, no severe valvular heart disease and no heart failure (R179). The ischemic heart disease on the problem list (R7) is not described as involving these conditions.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (recent myocardial infarction or severe cardiac arrhythmia within the past 6 months)",
+      "policy_text": "Recent myocardial infarction or severe cardiac arrhythmias (within the past 6 months)",
+      "verdict": "met",
+      "evidence": [
+        "R179",
+        "R7"
+      ],
+      "explanation": "The surgeon documents no myocardial infarction or severe arrhythmia in the past 6 months (R179). The ischemic heart disease entry (R7) dates from 2014 and does not describe a recent event.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600",
+        "3becd134-79d8-dc95-a06d-daf65d9dd23d"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (persistent uncontrolled hypertension despite medication)",
+      "policy_text": "Persistent uncontrolled hypertension despite medication use",
+      "verdict": "met",
+      "evidence": [
+        "R179",
+        "R119",
+        "R120",
+        "R57"
+      ],
+      "explanation": "The surgeon documents blood pressure as controlled (R179). Recorded readings are 133/70 and 136/76 (R119, R120), and the patient is on metoprolol (R57). No uncontrolled hypertension is documented.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600",
+        "3becd134-79d8-dc95-3fa0-e34c39f67c0b",
+        "3becd134-79d8-dc95-e5be-11bbcb88162a",
+        "3becd134-79d8-dc95-48c9-c6baaf77ce13"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (active serious mental illness that reduces ADL ability or ability to operate the device)",
+      "policy_text": "An active, serious mental illness that reduces the ability to carry out ADLs and would interfere with the patient's ability to operate the HNS and report problems to the attending provider",
+      "verdict": "met",
+      "evidence": [
+        "R179",
+        "R37",
+        "R39",
+        "R50"
+      ],
+      "explanation": "The surgeon documents no serious mental illness (R179). The active entries (social isolation, stress, unemployment) are psychosocial findings, not a serious mental illness. The severe anxiety entry (R17) resolved in 2019.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600",
+        "3becd134-79d8-dc95-f047-aad036deb18b",
+        "3becd134-79d8-dc95-19c6-85ecde451eed",
+        "3becd134-79d8-dc95-46d8-dfcbabe33e20"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (coexisting nonrespiratory sleep disorders that would confound sleep assessment)",
+      "policy_text": "Coexisting nonrespiratory sleep disorders that would confound functional sleep assessment",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The surgeon documents no other sleep disorder (R179). The only sleep diagnosis in the record is obstructive sleep apnea (R53).",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (MRI requiring model 3024 or 3028 with conditions)",
+      "policy_text": "Beneficiaries who require Magnetic resonance imaging (MRI) with model 3024 ... Beneficiaries, who require Magnetic resonance imaging (MRI) with model 3028",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The surgeon documents no anticipated need for MRI (R179), so neither MRI-related contraindication applies.",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (unable or without assistance to operate the sleep remote)",
+      "policy_text": "Beneficiaries who are unable or do not have the necessary assistance to operate the sleep remote.",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The surgeon documents that the patient is able to operate the sleep remote (R179).",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    },
+    {
+      "criterion": "Limitations.3 (condition or procedure that has compromised neurological control of the upper airway)",
+      "policy_text": "Beneficiaries with any condition or procedure that has compromised neurological control of the upper airway",
+      "verdict": "met",
+      "evidence": [
+        "R179"
+      ],
+      "explanation": "The surgeon documents no condition affecting neurological control of the upper airway (R179).",
+      "evidence_ids": [
+        "7cea4bee-5f09-40d6-a1eb-a633e7698600"
+      ]
+    }
+  ],
+  "decision": "covered",
+  "decision_explanation": "Every applicable criterion is met. The patient is 66 with BMI 29.5 and a PSG within 24 months of the first HGNS consultation. AHI is 32 with 8% central and mixed apneas. CPAP intolerance is documented (7 of 30 nights, 1.8 hours on nights used) with sleep physician discussion. DISE shows no complete concentric collapse, and tonsils are size 1. No Limitations.3 contraindication is documented as present. Provider credentials, DISE operator certification, place-of-service rules and FDA device-status requirements were excluded as administrative and not assessed from the clinical record.",
+  "summary_sha256": "441a0952adb7734431ad68d628a0c30fbe47b331fcf51276c7bc2841d82d7754",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

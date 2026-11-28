@@ -1,2 +1,2 @@
-#the demo results store a hash of each demo patient file's exact bytes, so git must not convert their line endings
+#keep the demo files byte-for-byte as committed, so every checkout (including CI) has identical copies
 data/demo/** -text

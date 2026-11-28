@@ -1,0 +1,121 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the Positive Airway Pressure (PAP) Devices policy governing E0601 CPAP for obstructive sleep apnea. It sets the coverage criteria for an E0601 (criteria A-C: in-person clinical evaluation before the sleep test, a qualifying sleep test, and related requirements). This patient has a clinician evaluation (2026-07-13), a completed sleep study showing AHI 25 events/hour (moderate OSA), and a CPAP order from the treating physician (2026-08-06), so this policy directly applies. The sleep testing policies (L33405, L36902) address testing and APAP/BPAP details rather than the E0601 coverage criteria.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R94",
+        "R37",
+        "R53"
+      ],
+      "explanation": "On 2026-07-13 Dr. Whitney250 Wiza601, the treating practitioner, saw the patient in person for evaluation of possible obstructive sleep apnea (R94). The sleep study was ordered at that visit (R31), so the evaluation came before the sleep test.",
+      "evidence_ids": [
+        "faf4cad4-0113-41b4-9915-4895ce7ef822",
+        "57e02b91-4463-4cd2-94ad-a41221352d84",
+        "2fb86b15-9443-4536-82ec-1e12d4f66923"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either criterion 1 (AHI or RDI greater than or equal to 15 events per hour with a minimum of 30 events) or criterion 2 (AHI or RDI 5 to 14 with a minimum of 10 events plus a qualifying symptom or comorbidity). Criterion 1 is the alternative that applies here.",
+      "verdict": "met",
+      "evidence": [
+        "R55",
+        "R84",
+        "R85",
+        "R89"
+      ],
+      "explanation": "The sleep study reports an AHI of 25 events/hour with 162 total apnea and hypopnea events over 6.5 hours of recording (R55, R84, R85, R89). This meets alternative 1: AHI of at least 15 per hour with at least 30 events. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "a2df4dbe-e39d-4f8e-8923-6ee4acb3a94f",
+        "7deab94f-b685-4392-b44b-e4b1d09e7805",
+        "d0c7dff1-ac94-463a-a421-e5f2aeae189b",
+        "8df585f8-5319-403d-b998-6befc801a585"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R54"
+      ],
+      "explanation": "On 2026-08-09 the beneficiary received instruction on use and care of the CPAP device from the DME supplier (R54).",
+      "evidence_ids": [
+        "ea6f0dc9-8914-4c7b-ad5c-eb337dd8a020"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R31",
+        "R89"
+      ],
+      "explanation": "The record names the test only as a sleep study and does not state whether it was a Type I, II, III, IV or other sleep test, or whether it met the valid sleep test requirements. The type cannot be inferred from the AHI or the recording time.",
+      "evidence_ids": [
+        "9704775a-39ba-49e0-9d0d-b537aeb6916b",
+        "8df585f8-5319-403d-b998-6befc801a585"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R55",
+        "R84",
+        "R89"
+      ],
+      "explanation": "The results (AHI 25 per hour, 162 events) satisfy the AHI of at least 15 with at least 30 events criterion in I.B.1.",
+      "evidence_ids": [
+        "a2df4dbe-e39d-4f8e-8923-6ee4acb3a94f",
+        "7deab94f-b685-4392-b44b-e4b1d09e7805",
+        "8df585f8-5319-403d-b998-6befc801a585"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R31",
+        "R94",
+        "R95"
+      ],
+      "explanation": "The sleep study was ordered by Dr. Whitney250 Wiza601 (R31), who is the treating practitioner documented in the 2026-07-13 and 2026-08-06 visits (R94, R95).",
+      "evidence_ids": [
+        "9704775a-39ba-49e0-9d0d-b537aeb6916b",
+        "faf4cad4-0113-41b4-9915-4895ce7ef822",
+        "9759763e-dd1c-4fb8-a0b0-ce6b5258e6da"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "The in-person evaluation, the AHI-based sleep test result, the practitioner's order of the sleep test and the supplier instruction are all documented. The record does not name the sleep test type (Type I, II, III, IV or other), so the sleep test requirement in Sleep Tests.1 cannot be confirmed. The FDA-approval and Medicare-provider-qualification requirements in the Sleep Tests section were left out as regulatory and provider-status items. The PAP continuation, replacement, oxygen, E0470 and beneficiary-entering-Medicare sections do not apply to this initial E0601 order. Because one applicable criterion is unresolved, the decision is insufficient information.",
+  "summary_sha256": "15317f519fa80985671ebde77fe94cd121871cbbbc14d9b377a90c3234b01d7b",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

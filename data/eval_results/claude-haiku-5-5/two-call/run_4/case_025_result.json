@@ -1,0 +1,121 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0470 bi-level device without backup rate for obstructive sleep apnea. L33718 governs E0470 for OSA and requires that an E0601 CPAP was tried and proven ineffective despite optimal therapy (proper mask fitting and appropriate pressures). The record documents severe OSA (RDI 31), CPAP started 2026-11-03, a mask refit and pressure retitration without improvement, and residual AHI 26. L33800 covers RADs for hypoventilation, CSA, and restrictive disorders, and it defers OSA E0470 coverage to L33718. L33405 addresses sleep testing and does not cover the device.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "met",
+      "evidence": [
+        "R161",
+        "R78",
+        "R79",
+        "R104"
+      ],
+      "explanation": "Dr. Chang901 Kutch271, the treating practitioner, saw the patient in person on 2026-10-09 (R161, encounter R78) to evaluate suspected obstructive sleep apnea. The sleep test was performed afterward, on 2026-10-21 (R79). The note says the evaluation was seen in person.",
+      "evidence_ids": [
+        "c3ddf79c-0221-47af-834a-6bf1158b34b5",
+        "6c66030a-a451-44fa-be31-5fd29e2b43b2",
+        "0f2fcabf-dfc5-40aa-8c09-2e685b0550f5",
+        "64bb1d16-f3f8-4ff8-add7-c0c8d1b47ae7"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The AHI or RDI is greater than or equal to 15 events per hour with a minimum of 30 events; or 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia, or hypertension, ischemic heart disease, or history of stroke.",
+      "verdict": "met",
+      "evidence": [
+        "R142",
+        "R149",
+        "R150",
+        "R153"
+      ],
+      "explanation": "Alternative 1 applies. The Type III home sleep test reports an RDI of 31 events/hour, which is at least 15. It recorded 202 total apnea and hypopnea events, which is at least the minimum of 30. The recording time was 6.5 hours, which is more than 2 hours, so the event-count adjustment for short recordings does not apply. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "892a374f-b094-4829-ba6b-d577eca90137",
+        "03177a2d-013a-4544-aec8-ab4c77b9ff7b",
+        "a94ef070-8dc3-494c-a4ca-698c8890aefe",
+        "6ecd1169-2131-4814-98a2-d0ef8c6cf959"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record shows CPAP use and a device download (R105, R67), but it does not document that the supplier gave the beneficiary or a caregiver instruction in proper use and care of the equipment. This requirement cannot be confirmed from the record.",
+      "evidence_ids": []
+    },
+    {
+      "criterion": "II.D",
+      "policy_text": "An E0601 has been tried and proven ineffective based on a therapeutic trial conducted in either a facility or in a home setting. Ineffective means documented failure to meet therapeutic goals using an E0601 during home use despite optimal therapy (proper mask selection and fitting and appropriate pressure settings).",
+      "verdict": "met",
+      "evidence": [
+        "R163",
+        "R105",
+        "R141",
+        "R69",
+        "R67"
+      ],
+      "explanation": "The E0601 CPAP was started on 2026-11-03 and used at home (R163, R67). The 2026-12-27 note documents failure to meet therapeutic goals: residual AHI remained 26 events/hour despite average use of 5.5 hours per night (R141, R105). The mask was refitted to a full-face mask and pressure was retitrated without improvement, and the note states that CPAP failed despite optimal therapy. This matches the policy definition of ineffective.",
+      "evidence_ids": [
+        "f847347c-d3a0-47e5-879a-1059a42c1ccd",
+        "d930e523-9c2e-4629-80d1-7b333fae9ec9",
+        "6194a8ab-3d70-434f-8b4e-a6d94e42e171",
+        "c3a0b183-bd0c-4884-aead-8f39e45e541d",
+        "bada01e3-6b13-4045-8598-43036823e499"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R79",
+        "R153"
+      ],
+      "explanation": "The diagnosis rests on a Type III, 4-channel home sleep apnea test performed on 2026-10-21 (R79), which is a sleep test type the policy accepts. A written report with interpretation and results is on file (R153). Ordering is covered under Sleep Tests.4. Facility and provider qualification and FDA status are administrative requirements and were not assessed here.",
+      "evidence_ids": [
+        "0f2fcabf-dfc5-40aa-8c09-2e685b0550f5",
+        "6ecd1169-2131-4814-98a2-d0ef8c6cf959"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R68",
+        "R161"
+      ],
+      "explanation": "The home sleep apnea test order (R68) was placed by Dr. Chang901 Kutch271. The same physician conducted the in-person evaluation on 2026-10-09 and documented 'Ordered a sleep study' (R161), so this physician is the treating practitioner.",
+      "evidence_ids": [
+        "5dc8b968-18fc-4be0-947d-3276f809645b",
+        "c3ddf79c-0221-47af-834a-6bf1158b34b5"
+      ]
+    }
+  ],
+  "decision": "insufficient information",
+  "decision_explanation": "Criteria I.A, I.B, II.D, Sleep Tests.1 and Sleep Tests.4 are met. Criterion I.C, supplier instruction in proper use and care of the equipment, has no documentation in the record, so it is insufficient information and the E0470 request cannot be confirmed as covered. The E0470 is for a beneficiary with OSA whose E0601 trial failed (R163). Continued-coverage, replacement, beneficiary-entering-Medicare, accessories, refill and oxygen sections are not applicable to this initial order. Sleep Tests items 2 (FDA status) and 5 (provider and state compliance) and the written order requirement were excluded as administrative. Once documentation of supplier instruction is provided, the criteria would all be met.",
+  "summary_sha256": "0fbb9432bfc9722db6698aec9228a24f18052a969d01a9c400cd6b8836199e01",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}

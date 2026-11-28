@@ -91,7 +91,7 @@ def test_uploads_are_off_by_default(monkeypatch):
 def test_feedback_on_a_demo_result_is_saved():
     case_id = TESTED[0]
     page = check_demo(case_id, demo.answer_key(case_id)["order"]["code"])
-    request_id = re.search(r'name="request_id" value="(\d+)"', page.text).group(1)
-    page = client.post("/prior-auth-checker/feedback", data={"request_id": request_id, "feedback": "unsure"})
+    row_id = re.search(r'name="row_id" value="(\d+)"', page.text).group(1)
+    page = client.post("/prior-auth-checker/feedback", data={"row_id": row_id, "feedback": "unsure"})
     assert "your feedback was saved" in page.text
     assert logged_rows()[0]["feedback"] == "unsure"

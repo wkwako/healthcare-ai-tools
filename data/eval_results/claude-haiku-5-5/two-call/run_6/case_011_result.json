@@ -1,0 +1,123 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 is the only candidate that sets coverage criteria for E0601 (single-level CPAP) for obstructive sleep apnea. The patient has moderate OSA on polysomnography (AHI 22, which meets the AHI of 15 or more threshold), so the sleep test criteria appear met. Criterion A, an in-person clinical evaluation before the sleep test, is doubtful because the pre-test evaluation on 2026-10-04 was a video telemedicine visit, so that should be verified. L33405 and L36902 address sleep testing and APAP/BPAP details, not E0601 coverage.",
+  "criteria": [
+    {
+      "criterion": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "verdict": "not met",
+      "evidence": [
+        "R77",
+        "R159",
+        "R102"
+      ],
+      "explanation": "The only pre-test evaluation for suspected OSA was by Dr. Chang901 on 2026-10-04, documented as a telemedicine video visit with exam limited to what was visible on video (R77, R159). That contradicts the in-person requirement. The later 2026-11-03 visit (R79, R160) followed the sleep test and cannot satisfy a pre-test requirement. The 2025 and 2026 general examinations were not for OSA assessment.",
+      "evidence_ids": [
+        "fa820ce7-ba9b-43a1-8442-5c50f79edbcb",
+        "883577dd-2be2-4e09-be15-2f0871bad5ef",
+        "6c63e485-21d2-4bfc-9913-3d986b073abe"
+      ]
+    },
+    {
+      "criterion": "I.B",
+      "policy_text": "The beneficiary has a sleep test that meets either (1) AHI or RDI >= 15 events per hour with a minimum of 30 events, or (2) AHI or RDI 5-14 events per hour with a minimum of 10 events and documentation of specified symptoms or comorbidities.",
+      "verdict": "met",
+      "evidence": [
+        "R104",
+        "R146",
+        "R147",
+        "R150"
+      ],
+      "explanation": "Alternative 1 applies. The 2026-10-22 sleep study shows AHI 22 events/hour over 6.5 hours of sleep with 143 total apnea and hypopnea events, which is >=15 per hour and well above the 30-event minimum. Alternative 2 is not needed.",
+      "evidence_ids": [
+        "851ff8c5-cde5-45f6-866b-81274ff5561a",
+        "17885f8e-bd9f-4ab0-aa6b-f356a64426ae",
+        "90514f04-b34d-4d21-b646-ec477de27a84",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "verdict": "met",
+      "evidence": [
+        "R103"
+      ],
+      "explanation": "The record documents instruction on use and care of the CPAP device given by the DME supplier, dated 2026-11-07.",
+      "evidence_ids": [
+        "5c818adc-e3b3-408e-b38d-d8ccdefcf40f"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.1",
+      "policy_text": "A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "verdict": "met",
+      "evidence": [
+        "R67",
+        "R78",
+        "R150"
+      ],
+      "explanation": "The sleep test was an attended in-laboratory polysomnography (Type I facility-based study) on 2026-10-21, which is a sleep test type the policy accepts. Validity requirements beyond the test type are administrative and were not assessed.",
+      "evidence_ids": [
+        "4384d9cb-bbfa-46a8-b952-abdf728b3c40",
+        "6d9702e3-7f95-4aa2-af91-da7b94ecebe5",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.3",
+      "policy_text": "The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "verdict": "met",
+      "evidence": [
+        "R104",
+        "R146",
+        "R147",
+        "R150"
+      ],
+      "explanation": "The AHI of 22 events/hour with 143 events over 6.5 hours meets the AHI threshold of 15 or more with at least 30 events under criterion I.B.1.",
+      "evidence_ids": [
+        "851ff8c5-cde5-45f6-866b-81274ff5561a",
+        "17885f8e-bd9f-4ab0-aa6b-f356a64426ae",
+        "90514f04-b34d-4d21-b646-ec477de27a84",
+        "8c31aaf7-8c58-4d52-941c-514552ea25bc"
+      ]
+    },
+    {
+      "criterion": "Sleep Tests.4",
+      "policy_text": "The sleep test is ordered by the beneficiary's treating practitioner.",
+      "verdict": "met",
+      "evidence": [
+        "R67",
+        "R159"
+      ],
+      "explanation": "The sleep test order was placed by Dr. Chang901 Kutch271, who conducted the telemedicine evaluation and documented 'Ordered a sleep study' on 2026-10-04.",
+      "evidence_ids": [
+        "4384d9cb-bbfa-46a8-b952-abdf728b3c40",
+        "883577dd-2be2-4e09-be15-2f0871bad5ef"
+      ]
+    }
+  ],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.A is not met. The policy requires an in-person clinical evaluation by the treating practitioner before the sleep test to assess for OSA, but the only such evaluation (2026-10-04) was a video visit. Criteria I.B, I.C and the applicable Sleep Tests criteria are met, but the policy states that E0601 is denied if all of criteria A through C are not met.",
+  "summary_sha256": "e1ae8fe7b448d899d059224ee6fc1d932f8ef56e9cf39df6fcd34a72496b7e83",
+  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+}
