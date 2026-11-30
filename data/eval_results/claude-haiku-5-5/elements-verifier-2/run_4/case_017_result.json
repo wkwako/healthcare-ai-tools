@@ -1,0 +1,337 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for E0470 (bi-level without backup rate) for moderate obstructive sleep apnea (AHI 22, SpO2 nadir 81%). L33718 governs E0470 used for OSA and requires an E0601 (CPAP) trial proven ineffective; the record shows CPAP started 2026-04-27 with residual AHI 2 and good adherence, and the order is for comfort rather than documented failure, so the criterion is not met and the order would likely be denied, but L33718 is the LCD that governs this item for this condition. L33800 addresses E0470 for hypoventilation/CSA/restrictive disorders, not OSA, and L33405 covers only polysomnography and APAP testing.",
+  "administrative": [
+    {
+      "id": "Sleep Tests.2",
+      "text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: A sleep test that is approved by the Food and Drug Administration (FDA) as a diagnostic device."
+    },
+    {
+      "id": "Sleep Tests.5",
+      "text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test is conducted by an entity that qualifies as a Medicare provider of sleep tests and is in compliance with all applicable state regulatory requirements."
+    },
+    {
+      "id": "GENERAL",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL (WOPD)",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL (coding)",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL (proof of delivery)",
+      "text": "Proof of delivery (POD) is a Supplier Standard and DMEPOS suppliers are required to maintain POD documentation in their files. All services that do not have appropriate proof of delivery from the supplier shall be denied as not reasonable and necessary."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "criterion": "I.A",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "In-person clinical evaluation by the treating practitioner",
+          "record": "R197 (2026-04-02) states the patient was seen in person by Dr. Bea654 Schiller186, the treating practitioner",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Evaluation occurs prior to the sleep test",
+          "record": "Evaluation 2026-04-02 (R79, R197); attended in-laboratory PSG 2026-04-17 (R80)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Evaluation is to assess for obstructive sleep apnea",
+          "record": "R197 reason is evaluation for possible obstructive sleep apnea; R79 reason is snoring and possible sleep apnea",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R79",
+        "R197",
+        "R80",
+        "R70"
+      ],
+      "explanation": "The treating practitioner, Dr. Schiller, saw the patient in person on 2026-04-02 to evaluate possible obstructive sleep apnea, before the 2026-04-17 sleep test.",
+      "evidence_ids": [
+        "7a4f2f4b-a3df-4b3c-b93c-df83e2c845a0",
+        "71097543-c0c4-4e14-a595-5e3b456afcc4",
+        "4c366e8c-86ef-4b88-ba84-6fea618ffa0f",
+        "754c50f4-1c30-4dfa-8b57-b9a2f23bbfeb"
+      ]
+    },
+    {
+      "umbrella": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or, b. Hypertension, ischemic heart disease, or history of stroke.",
+      "criterion": "I.B",
+      "elements": [
+        {
+          "alternative": "1",
+          "requirement": "AHI or RDI greater than or equal to 15 events per hour",
+          "record": "AHI 22 /h (R117); report confirms AHI 22 events/hour (R190)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "1",
+          "requirement": "Minimum of 30 events",
+          "record": "Total apnea and hypopnea events 143 (R182); 143 events over 6.5 hours (R190)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "1",
+          "requirement": "Sleep test is a Type I, II, III, IV or other qualifying study (Type I facility-based PSG per policy definition)",
+          "record": "Attended in-laboratory polysomnography (Type I sleep study) on 2026-04-17 (R80), with report (R190)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "2",
+          "requirement": "AHI or RDI greater than or equal to 5 and less than or equal to 14 events per hour",
+          "record": "AHI 22 /h (R117), which is above the 14 upper limit",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "2",
+          "requirement": "Documentation of excessive daytime sleepiness, impaired cognition, mood disorder, insomnia, hypertension, ischemic heart disease or history of stroke",
+          "record": "Ischemic heart disease (R6); Epworth score 12 (R136)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R182",
+        "R190",
+        "R80"
+      ],
+      "explanation": "Alternative 1 is met: the Type I PSG shows an AHI of 22 per hour with 143 events, above the thresholds of 15 per hour and 30 events. Alternative 2 is not applicable because the AHI exceeds 14.",
+      "evidence_ids": [
+        "51d26817-c3dc-4e46-90de-e0140d2d5317",
+        "d5e95449-d1bc-4966-ae34-c3bef8cb7567",
+        "6e1db218-d6ed-466f-aeca-5753ccb76d63",
+        "4c366e8c-86ef-4b88-ba84-6fea618ffa0f"
+      ]
+    },
+    {
+      "umbrella": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "criterion": "I.C",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary and/or caregiver received instruction from the supplier of the device",
+          "record": "Instruction on use and care of bi-level respiratory assist device without backup rate by DME supplier, dated 2026-06-30 (R113)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Instruction covers proper use and care of the equipment",
+          "record": "R113 names use and care of the bi-level device",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R113",
+        "R72"
+      ],
+      "explanation": "The record documents supplier instruction in use and care of the ordered bi-level device (E0470).",
+      "evidence_ids": [
+        "60aacb2c-da59-4acf-bc37-c87fc18a3185",
+        "92d97e26-f024-4f73-a29c-4116ffad7dc0"
+      ]
+    },
+    {
+      "umbrella": "II.D",
+      "policy_text": "An E0601 has been tried and proven ineffective based on a therapeutic trial conducted in either a facility or in a home setting. Ineffective is defined as documented failure to meet therapeutic goals using an E0601 during the titration portion of a facility-based study or during home use despite optimal therapy (i.e., proper mask selection and fitting and appropriate pressure settings).",
+      "criterion": "II.D",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "E0601 trial conducted in a facility or home setting",
+          "record": "Home CPAP unit (R69) with home device download (R119); CPAP started 2026-04-27 (R199)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Documented failure to meet therapeutic goals with E0601 despite optimal therapy",
+          "record": "Residual AHI 2 /h on CPAP (R176); average use 5.9 h per night (R119); snoring resolved and patient feels better rested (R199)",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Optimal therapy: proper mask selection and fitting and appropriate pressure settings",
+          "record": "Mask fitting and pressure settings are not documented in the record",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R69",
+        "R119",
+        "R176",
+        "R199"
+      ],
+      "explanation": "The record shows the CPAP trial was effective, not ineffective. Residual AHI is 2 per hour, nightly use is 5.9 hours, and symptoms have resolved. The patient's request for a bi-level device is for comfort, not because CPAP failed.",
+      "evidence_ids": [
+        "c3cde005-720d-4959-8920-49452b9fb81a",
+        "51967b37-abd7-4b2b-849e-14023e14dc1b",
+        "b800142e-fda4-4c53-8a2c-bc31c869227d",
+        "e77836d5-3a08-4c4f-818a-3c6d20db3038"
+      ]
+    },
+    {
+      "umbrella": "INITIAL COVERAGE (switch from E0601)",
+      "policy_text": "If an E0601 device has been used for more than 3 months and the beneficiary is switched to an E0470, a new initial in-person clinical evaluation is required, but a new sleep test is not required.",
+      "criterion": "INITIAL COVERAGE (switch from E0601)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "E0601 used for more than 3 months before switching",
+          "record": "CPAP started 2026-04-27 and used over 58 days (R199)",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary switched to E0470",
+          "record": "Bi-level device without backup rate ordered 2026-06-24 (R72; R199)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "New initial in-person clinical evaluation required in this switch scenario",
+          "record": "Follow-up encounter 2026-06-24 (R82) with Dr. Schiller; in-person status not stated",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [
+        "R199",
+        "R119",
+        "R72",
+        "R82"
+      ],
+      "explanation": "This switch provision applies only when E0601 use exceeded 3 months. The E0601 trial lasted about 58 days, so the provision does not apply to this patient.",
+      "evidence_ids": [
+        "e77836d5-3a08-4c4f-818a-3c6d20db3038",
+        "51967b37-abd7-4b2b-849e-14023e14dc1b",
+        "92d97e26-f024-4f73-a29c-4116ffad7dc0",
+        "d0d0d33e-452b-4620-9f56-d6850f81024b"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "criterion": "Sleep Tests.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Diagnosis of OSA based on a sleep test of Type I, II, III, IV or other type",
+          "record": "Attended in-laboratory polysomnography (Type I sleep study) on 2026-04-17 (R80), report 2026-04-19 (R190)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Sleep test meets Medicare valid-test requirements of NCD 240.4.1 (facility-based attended study with adequate sleep time and scored AHI)",
+          "record": "Attended facility-based study with sleep center technologist (R80); total sleep time 6.5 h (R185); AHI scored (R117)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R70",
+        "R80",
+        "R190",
+        "R185",
+        "R117"
+      ],
+      "explanation": "The diagnosis rests on a Type I attended facility PSG with adequate sleep time and a scored AHI, which together support a valid sleep test. The record does not separately document physician interpretation, but the study is of a qualifying type with a written report.",
+      "evidence_ids": [
+        "754c50f4-1c30-4dfa-8b57-b9a2f23bbfeb",
+        "4c366e8c-86ef-4b88-ba84-6fea618ffa0f",
+        "6e1db218-d6ed-466f-aeca-5753ccb76d63",
+        "881935f1-7f5d-49cc-8024-5c3d3fbbbd8c",
+        "51d26817-c3dc-4e46-90de-e0140d2d5317"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "criterion": "Sleep Tests.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test results meet the coverage criteria in effect on the date of service of the PAP claim",
+          "record": "AHI 22 per hour with 143 events (R117, R182, R190), meeting the I.B alternative 1 threshold",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R117",
+        "R182",
+        "R190"
+      ],
+      "explanation": "The AHI of 22 with 143 events meets the threshold of 15 per hour with at least 30 events, which applies to the date of service.",
+      "evidence_ids": [
+        "51d26817-c3dc-4e46-90de-e0140d2d5317",
+        "d5e95449-d1bc-4966-ae34-c3bef8cb7567",
+        "6e1db218-d6ed-466f-aeca-5753ccb76d63"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test is ordered by the beneficiary's treating practitioner.",
+      "criterion": "Sleep Tests.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test ordered by the beneficiary's treating practitioner",
+          "record": "Attended in-laboratory PSG ordered by Dr. Bea654 Schiller186 on 2026-04-02 (R70); the note states 'Ordered a sleep study' (R197)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R70",
+        "R197"
+      ],
+      "explanation": "The treating practitioner, Dr. Schiller, ordered the sleep test that was completed.",
+      "evidence_ids": [
+        "754c50f4-1c30-4dfa-8b57-b9a2f23bbfeb",
+        "71097543-c0c4-4e14-a595-5e3b456afcc4"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "Criteria I.A, I.B, I.C and the Sleep Tests criteria are met, but II.D is not met. The E0601 trial was effective, with residual AHI 2 per hour, 5.9 hours of nightly use and resolved symptoms, so the bi-level E0470 does not meet the requirement that E0601 be tried and proven ineffective. The bi-level device was requested for comfort, so the E0470 claim is denied. The INITIAL COVERAGE switch criterion is not applicable because E0601 use was under 3 months.",
+  "first_decision": "denied",
+  "summary_sha256": "cc7cd7e53a21796331003cff6f4d5462a1fbd70662b4bff277f76ad510ea97c2",
+  "pipeline_sha256": "4cb57bd63b337c6fa33ea265161ce55c82d1c359ce79aa612d3ed6fac8245583"
+}

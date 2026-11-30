@@ -1,0 +1,665 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L38398",
+  "selection_reason": "The order is CPT 64582, hypoglossal nerve stimulator implantation for obstructive sleep apnea, which is the subject of all three candidates. L38398 and L38307 are the same policy text from different contractors, and L38528 covers the same service. The patient is an adult with severe OSA (AHI 32, central/mixed apneas 8%, SpO2 nadir 83%), BMI under 35, and documented sleep medicine and otolaryngology evaluation with a drug-induced sleep endoscopy. Contraindications were screened. Because the region is not part of this decision, L38398 is selected as one of the matching versions.",
+  "administrative": [
+    {
+      "id": "Limitations.2",
+      "text": "Non-FDA-approved hypoglossal nerve neurostimulation is considered not medically reasonable and necessary for the treatment of adult obstructive sleep apnea due to insufficient evidence of being safe and effective"
+    },
+    {
+      "id": "Limitations.4",
+      "text": "Inserting provider shall be certified by the FDA approved manufacturer's second opinion service of validation via video clip submissions of at least 80% agreement in at least 15 consecutive studies"
+    },
+    {
+      "id": "Provider Qualifications (otolaryngologist)",
+      "text": "Insertion of hypoglossal nerve stimulation must be performed by a qualified physician (MD or DO) who is a board certified, or a board eligible otolaryngologist having completed a residency and/or fellowship program and maintains ongoing certification in otolaryngology"
+    },
+    {
+      "id": "Provider Qualifications (otolaryngology residency)",
+      "text": "Insertion of an FDA-approved hypoglossal nerve stimulation device must be performed by a qualified physician who completed the appropriate AMA or AOA certified residency program in otolaryngology"
+    },
+    {
+      "id": "Provider Qualifications (manufacturer training)",
+      "text": "Prior to implanting the system, surgeons must receive classroom instruction by an FDA approved device manufacturer or equivalent on device implant techniques as well as cadaver training, with documentation of completion to an exemplary level by the manufacturer"
+    },
+    {
+      "id": "Provider Qualifications (sleep physician evaluation and referral)",
+      "text": "Evaluation, referral and post implant evaluation of the hypoglossal nerve stimulator, but not including expected post-op care by the inserting physician, should be performed by board eligible or certified sleep physician with qualifications as outlined in LCD L33405, Polysomnography and Sleep Testing"
+    },
+    {
+      "id": "Provider Qualifications (sleep technicians)",
+      "text": "Sleep Technicians shall meet the same qualifications as outlined in the LCD L33405"
+    },
+    {
+      "id": "Provider Qualifications (accredited sleep facility)",
+      "text": "Sleep studies shall be performed in an accredited sleep facility as stated in LCD L33405"
+    },
+    {
+      "id": "Place of Services (POS)",
+      "text": "Hypoglossal nerve stimulation for the treatment of OSA must be furnished in accordance with the accepted standards of medical practice in a setting appropriate to the patient's medical needs and condition"
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "Covered Indications.1",
+      "policy_text": "Beneficiary is 22 years of age or older",
+      "criterion": "Covered Indications.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary is 22 years of age or older",
+          "record": "Age 25 as of 2025-03-30 per record header and notes",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R62",
+        "R63"
+      ],
+      "explanation": "The patient is 25 years old, which meets the 22-year minimum.",
+      "evidence_ids": [
+        "bff42e9b-e5b8-4926-9e76-84f5a65b3cb3",
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.2",
+      "policy_text": "Body mass index (BMI) is less than 35 kg/m2",
+      "criterion": "Covered Indications.2",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "BMI less than 35 kg/m2",
+          "record": "BMI 30.86 kg/m2 on 2024-08-15 (R46) and 29.5 kg/m2 on 2025-03-14 (R47), the most recent value",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R46",
+        "R47"
+      ],
+      "explanation": "The most recent BMI of 29.5 kg/m2 is below 35.",
+      "evidence_ids": [
+        "e5863ab8-893d-3e6b-568f-c2d0c5c3e856",
+        "a76d293a-51c6-4a9b-8547-2b8832333c60"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.3",
+      "policy_text": "A polysomnography (PSG) is performed within 24 months of first consultation for HGNS implant",
+      "criterion": "Covered Indications.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "A polysomnography performed within 24 months of first consultation for HGNS implant",
+          "record": "Attended in-laboratory polysomnography on 2024-10-20 (R24, report R58). First HGNS consultation with sleep medicine on 2025-02-28 (R25).",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R24",
+        "R25",
+        "R58"
+      ],
+      "explanation": "The PSG on 2024-10-20 was about four months before the first HGNS consultation on 2025-02-28, well within 24 months.",
+      "evidence_ids": [
+        "ff392d73-b53a-41fd-91be-1b88e34c164b",
+        "3c4956c7-f7f9-4080-a83f-5fcc0f032b49",
+        "8d5a480f-388a-40f3-aa6e-04f21e8261c0"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.4",
+      "policy_text": "Beneficiary has predominantly obstructive events (defined as central and mixed apneas less than 25% of the total AHI)",
+      "criterion": "Covered Indications.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Central and mixed apneas less than 25% of total AHI",
+          "record": "Central and mixed apneas are 8% of total AHI (R48, R58)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R48",
+        "R58"
+      ],
+      "explanation": "Central and mixed apneas are 8% of the total AHI, which is below 25%, so events are predominantly obstructive.",
+      "evidence_ids": [
+        "42ca94fe-b4b0-420a-a3f7-362deb1a1f0d",
+        "8d5a480f-388a-40f3-aa6e-04f21e8261c0"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.5",
+      "policy_text": "AHI is 15 to 65 events per hour",
+      "criterion": "Covered Indications.5",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "AHI between 15 and 65 events per hour",
+          "record": "AHI 32 /h on 2024-10-21 (R42); report states 32 events/hour (R58)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R42",
+        "R58"
+      ],
+      "explanation": "AHI of 32 events per hour falls within the 15 to 65 range.",
+      "evidence_ids": [
+        "dc40ea70-8b7e-4c70-8160-f4aa3f7b4995",
+        "8d5a480f-388a-40f3-aa6e-04f21e8261c0"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.6",
+      "policy_text": "Beneficiary has documentation that demonstrates CPAP failure (defined as AHI greater than 15 despite CPAP usage) or CPAP intolerance (defined as less than 4 hours per night, 5 nights per week or the CPAP has been returned) including shared decision making that the patient was intolerant of CPAP despite consultation with a sleep expert",
+      "criterion": "Covered Indications.6",
+      "elements": [
+        {
+          "alternative": "failure",
+          "requirement": "AHI greater than 15 despite CPAP usage",
+          "record": "AHI 32 is from the diagnostic PSG (R58). No CPAP-treated study or CPAP usage data is documented.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "failure",
+          "requirement": "Documented CPAP usage",
+          "record": "No CPAP usage documented. The sleep medicine note (R62) mentions a CPAP trial but gives no results.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "failure",
+          "requirement": "Shared decision making with sleep expert that patient was intolerant of CPAP",
+          "record": "Sleep medicine SDM discussion on 2025-02-28 (R62) covers the CPAP trial and options, but does not document CPAP failure or intolerance.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "intolerance",
+          "requirement": "CPAP use less than 4 hours per night, 5 nights per week, or device returned",
+          "record": "No CPAP hours, nights, or return documented",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "intolerance",
+          "requirement": "Shared decision making with sleep expert that patient was intolerant of CPAP",
+          "record": "R62 documents SDM about the CPAP trial and the patient's choice of HGNS, but no intolerance is recorded",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R58",
+        "R62"
+      ],
+      "explanation": "Neither CPAP failure nor CPAP intolerance is documented. The sleep medicine SDM note discusses a CPAP trial but records no usage hours, failure, return, or intolerance finding.",
+      "evidence_ids": [
+        "8d5a480f-388a-40f3-aa6e-04f21e8261c0",
+        "bff42e9b-e5b8-4926-9e76-84f5a65b3cb3"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.7",
+      "policy_text": "Absence of complete concentric collapse at the soft palate level as seen on a drug-induced sleep endoscopy (DISE) procedure",
+      "criterion": "Covered Indications.7",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "No complete concentric collapse at the soft palate level on DISE",
+          "record": "DISE on 2025-03-30: velum shows partial anteroposterior collapse at the soft palate; no complete concentric collapse (R59)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R59"
+      ],
+      "explanation": "The DISE report explicitly states no complete concentric collapse at the velum.",
+      "evidence_ids": [
+        "bb371731-0373-4133-953d-ddd98d054b59"
+      ]
+    },
+    {
+      "umbrella": "Covered Indications.8",
+      "policy_text": "No other anatomical findings that would compromise performance of device (e.g., tonsil size 3 or 4 per standardized tonsillar hypertrophy grading scale)",
+      "criterion": "Covered Indications.8",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "No tonsil size 3 or 4 on standardized grading",
+          "record": "Tonsils size 1 (Brodsky scale) on 2025-03-14 (R63)",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "No other anatomical finding documented as compromising device performance",
+          "record": "DISE (R59) shows partial lateral wall collapse at the oropharynx and partial anteroposterior collapse at the tongue base. No documented assessment of whether these affect device performance, and no surgeon assessment after the DISE.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R59",
+        "R63"
+      ],
+      "explanation": "Tonsil size is 1, below the example threshold. However, the record does not document that the partial collapses seen on DISE, or any other anatomical finding, were assessed as not compromising device performance.",
+      "evidence_ids": [
+        "bb371731-0373-4133-953d-ddd98d054b59",
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have central and mixed apneas that make up more than one-quarter of the total AHI",
+      "criterion": "Limitations.3 (central and mixed apneas)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have central and mixed apneas making up more than one-quarter of total AHI",
+          "record": "Central and mixed apneas are 8% of total AHI (R48)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R48"
+      ],
+      "explanation": "At 8%, central and mixed apneas are well below the one-quarter threshold, so the contraindication is absent.",
+      "evidence_ids": [
+        "42ca94fe-b4b0-420a-a3f7-362deb1a1f0d"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have an implantable device that could experience unintended interaction with the HGNS implant system",
+      "criterion": "Limitations.3 (implantable device interaction)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have an implantable device that could interact with the HGNS implant",
+          "record": "Surgeon documents no implanted devices (R63). Listed devices are dental x-ray systems, which are not implants (R18, R20).",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no implanted devices, so no unintended interaction is expected.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have BMI equal to or greater than 35",
+      "criterion": "Limitations.3 (BMI equal to or greater than 35)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have BMI equal to or greater than 35",
+          "record": "BMI 29.5 kg/m2 on 2025-03-14 (R47)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R47"
+      ],
+      "explanation": "BMI is 29.5, below 35, so the contraindication is absent.",
+      "evidence_ids": [
+        "a76d293a-51c6-4a9b-8547-2b8832333c60"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have neuromuscular disease",
+      "criterion": "Limitations.3 (neuromuscular disease)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have neuromuscular disease",
+          "record": "Surgeon's contraindication screen documents no neuromuscular disease (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no neuromuscular disease, and no such condition appears in the conditions list.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have hypoglossal-nerve palsy",
+      "criterion": "Limitations.3 (hypoglossal-nerve palsy)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have hypoglossal-nerve palsy",
+          "record": "Surgeon's contraindication screen documents no hypoglossal nerve palsy (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no hypoglossal-nerve palsy.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have severe restrictive or obstructive pulmonary disease",
+      "criterion": "Limitations.3 (severe pulmonary disease)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have severe restrictive or obstructive pulmonary disease",
+          "record": "Surgeon documents no severe restrictive or obstructive pulmonary disease (R63). Patient has never smoked (R56).",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R56",
+        "R63"
+      ],
+      "explanation": "The surgeon documents no severe pulmonary disease, and the patient has never smoked.",
+      "evidence_ids": [
+        "e5863ab8-893d-3e6b-697e-a839d7fc9322",
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have moderate-to-severe pulmonary arterial hypertension",
+      "criterion": "Limitations.3 (pulmonary arterial hypertension)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have moderate-to-severe pulmonary arterial hypertension",
+          "record": "Surgeon documents no pulmonary arterial hypertension (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no pulmonary arterial hypertension.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have severe valvular heart disease",
+      "criterion": "Limitations.3 (valvular heart disease)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have severe valvular heart disease",
+          "record": "Surgeon documents no severe valvular heart disease (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no severe valvular heart disease.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have New York Heart Association class III or IV heart failure",
+      "criterion": "Limitations.3 (New York Heart Association class III or IV heart failure)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have NYHA class III or IV heart failure",
+          "record": "Surgeon documents no heart failure (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no heart failure, so no NYHA class III or IV heart failure is present.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have recent myocardial infarction or severe cardiac arrhythmias (within the past 6 months)",
+      "criterion": "Limitations.3 (recent myocardial infarction or severe arrhythmia)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "No myocardial infarction or severe cardiac arrhythmia within the past 6 months",
+          "record": "Surgeon documents no MI or severe arrhythmia in the past 6 months (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no recent myocardial infarction or severe arrhythmia.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have persistent uncontrolled hypertension despite medication use",
+      "criterion": "Limitations.3 (uncontrolled hypertension)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have persistent uncontrolled hypertension despite medication use",
+          "record": "Single BP 140/81 on 2024-08-15 (R43). Surgeon documents blood pressure controlled (R63). No antihypertensive medication is listed.",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R43",
+        "R63"
+      ],
+      "explanation": "The surgeon documents controlled blood pressure, and no antihypertensive medication use is recorded. The single elevated reading in 2024 is not documented as persistent or treated, so the contraindication is not shown.",
+      "evidence_ids": [
+        "e5863ab8-893d-3e6b-55b8-b91478ef80e8",
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have an active, serious mental illness that reduces the ability to carry out ADLs and would interfere with the patient's ability to operate the HNS and report problems to the attending provider",
+      "criterion": "Limitations.3 (serious mental illness)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have an active serious mental illness that reduces ADL ability and would interfere with operating the device and reporting problems",
+          "record": "Surgeon documents no serious mental illness (R63). PHQ-2 score 1 (R53) and GAD-7 score 3 (R49). Stress and social isolation are resolved (R6, R5, R12).",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R49",
+        "R53",
+        "R63"
+      ],
+      "explanation": "The surgeon documents no serious mental illness, and screening scores are low.",
+      "evidence_ids": [
+        "e5863ab8-893d-3e6b-c8e0-3bbc9b2819d2",
+        "e5863ab8-893d-3e6b-e25c-aaf5001917be",
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have coexisting nonrespiratory sleep disorders that would confound functional sleep assessment",
+      "criterion": "Limitations.3 (nonrespiratory sleep disorders)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have coexisting nonrespiratory sleep disorders that would confound sleep assessment",
+          "record": "Surgeon documents no other sleep disorder (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no other sleep disorder.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary is not pregnant and does not plan to become pregnant",
+      "criterion": "Limitations.3 (pregnancy)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary is not pregnant and does not plan to become pregnant",
+          "record": "Patient recorded as male in the record header. The pregnancy contraindication applies only to a pregnancy-capable beneficiary.",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The patient is male, so the pregnancy contraindication does not apply to him.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not require magnetic resonance imaging (MRI) with model 3024",
+      "criterion": "Limitations.3 (MRI model 3024)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not require MRI with model 3024",
+          "record": "Surgeon documents no anticipated need for MRI (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "No MRI is anticipated, so the model 3024 contraindication is absent.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not require MRI with model 3028, except that MRI of the head and extremities is allowed when the manufacturer's conditions and precautions are met",
+      "criterion": "Limitations.3 (MRI model 3028)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not require MRI with model 3028, except head and extremity MRI under manufacturer conditions",
+          "record": "Surgeon documents no anticipated need for MRI (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "No MRI is anticipated, so the model 3028 contraindication is absent.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary is able to operate the sleep remote or has the necessary assistance to do so",
+      "criterion": "Limitations.3 (ability to operate sleep remote)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Per LCD: beneficiary is unable to operate the sleep remote and lacks the necessary assistance to do so (the criterion text as worded is inverted and says 'is able to operate')",
+          "record": "Surgeon documents the patient is able to operate the sleep remote (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "Under the LCD's actual contraindication (inability to operate the remote without assistance), the patient does not have the contraindication. The criterion text as listed is inverted, but the record supports the patient's ability to operate the remote.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    },
+    {
+      "umbrella": "Limitations.3",
+      "policy_text": "Hypoglossal nerve neurostimulation is considered not medically reasonable and necessary when any of the following contraindications are present: beneficiary does not have any condition or procedure that has compromised neurological control of the upper airway",
+      "criterion": "Limitations.3 (neurological control of upper airway)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Does not have any condition or procedure that has compromised neurological control of the upper airway",
+          "record": "Surgeon documents no condition affecting neurological control of the upper airway (R63)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63"
+      ],
+      "explanation": "The surgeon documents no condition affecting neurological control of the upper airway.",
+      "evidence_ids": [
+        "57f943f0-2c93-4dff-a3ab-86b52f5960df"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "insufficient information",
+  "decision_explanation": "Most applicable criteria are met, including age, BMI, PSG timing, central apnea percentage, AHI range, and DISE without complete concentric collapse, and no contraindication is present. However, Covered Indication 6 is insufficient because the record documents no CPAP failure or intolerance, only a discussion of a CPAP trial. Covered Indication 8 is also insufficient because the record does not document that the DISE partial collapses do not compromise device performance. Because no criterion is unmet, the request cannot be denied on the current record and needs CPAP usage documentation and a device-performance assessment.",
+  "first_decision": "insufficient information",
+  "summary_sha256": "e6f10068ddc1a2ff5619f421c3d613feb9e4f2ec574f40fc89286b4382f553cb",
+  "pipeline_sha256": "4cb57bd63b337c6fa33ea265161ce55c82d1c359ce79aa612d3ed6fac8245583"
+}

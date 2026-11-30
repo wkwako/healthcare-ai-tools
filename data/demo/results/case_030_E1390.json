@@ -19,72 +19,958 @@
     }
   ],
   "selected_policy": "L33797",
-  "selection_reason": "The order is for E1390, an oxygen concentrator, which falls under the Oxygen and Oxygen Equipment LCD (L33797). The patient's nocturnal desaturation (SpO2 nadir 86% during the 2026-08-26 PSG) is in scope for that policy's sleep-hypoxemia criteria. L33718 governs PAP devices and L33800 governs respiratory assist devices, neither of which covers oxygen concentrators. Whether L33797's criteria are fully met is not established here, since its sleep-oximetry criteria require testing after optimal PAP settings and the patient is CPAP-intolerant.",
-  "criteria": [
+  "selection_reason": "The order is for E1390, an oxygen concentrator, which is governed by the Oxygen and Oxygen Equipment LCD (L33797). The other two candidates cover PAP and respiratory assist devices, not oxygen equipment. The patient's sleep study nadir of 86% falls in the range that L33797 addresses for sleep-only oxygen, but that qualification depends on documentation this record lacks, such as nocturnal oximetry after optimal PAP settings. The record also has no oxygen order, so L33797 governs the item even though coverage may not be met.",
+  "administrative": [
     {
-      "criterion": "Initial coverage for Groups I and II.1",
-      "policy_text": "The treating practitioner has ordered and evaluated the results of a qualifying blood gas study performed at the time of need.",
-      "verdict": "insufficient information",
-      "evidence": [
-        "R22",
-        "R23",
-        "R75"
-      ],
-      "explanation": "An attended in-laboratory polysomnography was performed on 2026-08-26 for suspected OSA (R22), and a sleep medicine physician later cited its saturation and AHI results (R75), so evaluation of results is documented. No order for the polysomnography or for any oximetry by the treating practitioner is documented. The study also does not qualify (see the next criterion).",
-      "evidence_ids": [
-        "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
-        "e3ad4e5f-c32d-45a2-858f-9f3696acff0a",
-        "43ea0168-786d-417e-b876-8924db746af2"
-      ]
+      "id": "General Eligibility",
+      "text": "The item must be eligible for a defined Medicare benefit category."
     },
     {
-      "criterion": "Initial coverage for Groups I and II.2",
-      "policy_text": "The beneficiary's blood gas study meets the criteria stated below.",
-      "verdict": "not met",
+      "id": "Testing Specifications General (Medicare coverage)",
+      "text": "The qualifying blood gas study must comply with the Fiscal Intermediary, Local Carrier, or A/B Medicare Administrative Contractor policy on the standards for conducting the test and is covered under Medicare Part A or Part B."
+    },
+    {
+      "id": "Testing Specifications General (qualified provider)",
+      "text": "The test must be performed by a provider who is qualified to bill Medicare for the test, i.e., a Part A provider, a laboratory, an Independent Diagnostic Testing Facility, or a treating practitioner."
+    },
+    {
+      "id": "Testing Specifications General (supplier-performed studies)",
+      "text": "Blood gas studies performed by a supplier are not acceptable."
+    },
+    {
+      "id": "Testing Specifications General (supplier payment)",
+      "text": "The qualifying blood gas study may not be paid for by any supplier."
+    },
+    {
+      "id": "Exercise Testing (results available on request)",
+      "text": "All 3 test results must be available upon request."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (Medicare-approved IDTF)",
+      "text": "The test is performed under the direction and/or instruction of a Medicare-approved Independent Diagnostic Testing Facility."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (IDTF sends results)",
+      "text": "The IDTF must send the test results to the treating practitioner."
+    },
+    {
+      "id": "Standard Written Order",
+      "text": "A Standard Written Order must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "Written Order Prior to Delivery",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery, the supplier must have received a signed Standard Written Order before the item is delivered to a beneficiary."
+    },
+    {
+      "id": "Correct Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "Proof of Delivery",
+      "text": "Suppliers must maintain proof of delivery documentation in their files and make it available to the Medicare contractor upon request."
+    },
+    {
+      "id": "Bundled Oxygen Payment",
+      "text": "Oxygen reimbursement is a bundled payment. All options, supplies and accessories are considered included in the monthly rental payment for oxygen equipment."
+    },
+    {
+      "id": "Recurring Billing (prospective use)",
+      "text": "For DMEPOS items and supplies provided on a recurring basis, billing must be based on prospective, not retrospective use."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "Initial Coverage Groups I and II",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The treating practitioner has ordered and evaluated the results of a qualifying blood gas study performed at the time of need",
+      "criterion": "Initial Coverage Groups I and II.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Treating practitioner has ordered and evaluated the results of a qualifying blood gas study",
+          "record": "The only oxygen saturation result is the sleep nadir from the diagnostic polysomnography ordered for suspected OSA; no oxygen-qualifying blood gas order or evaluation is documented",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Study performed at the time of need",
+          "record": "No oxygen-related time of need is documented; the study was done for OSA diagnosis and no oxygen order appears in the record",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
       "evidence": [
         "R22",
         "R57",
         "R65",
-        "R75"
+        "R13"
       ],
-      "explanation": "The only blood gas value is an oxygen saturation nadir of 86% during sleep, from a diagnostic attended polysomnography on 2026-08-26 (R22, R57, R65). That study was done before CPAP was started on 2026-09-10 (R75), so OSA was not treated and the study is not a qualifying titration study under the OSA rules. No ABG or oximetry at rest while awake or during exercise is recorded.",
+      "explanation": "The record does not show that a treating practitioner ordered and evaluated a blood gas study for oxygen qualification. The only saturation data come from a diagnostic sleep study for suspected OSA.",
       "evidence_ids": [
         "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
         "f19051ae-af7c-4236-8789-a08799ff48d7",
         "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
-        "43ea0168-786d-417e-b876-8924db746af2"
+        "065a701f-6643-47ad-8006-b1bf0f9b1c7e"
       ]
     },
     {
-      "criterion": "Initial coverage for Groups I and II.3",
-      "policy_text": "The qualifying blood gas study was performed by a treating practitioner or by a qualified provider or supplier of laboratory services.",
-      "verdict": "insufficient information",
+      "umbrella": "Initial Coverage Groups I and II",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The beneficiary's blood gas study meets the criteria stated below",
+      "criterion": "Initial Coverage Groups I and II.2",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary's blood gas study meets Group I or Group II criteria",
+          "record": "Only saturation value is a sleep nadir of 86 percent from a non-titration diagnostic PSG in untreated OSA (CPAP started 2026-09-10); no awake or rest value is documented",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
       "evidence": [
+        "R57",
+        "R65",
+        "R43",
         "R22"
       ],
-      "explanation": "The polysomnography was attended by a sleep center technologist (R22). The record does not state whether a treating practitioner or a qualifying laboratory or facility performed it. This is moot because the study does not meet the other criteria.",
+      "explanation": "The 86 percent nadir was recorded during diagnostic PSG before any PAP therapy and without awake comparison, so it does not meet the Group I or II qualifying criteria under the OSA rules.",
       "evidence_ids": [
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "549faedd-c583-4d9c-8610-ea1b4cef9c13",
         "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb"
       ]
     },
     {
-      "criterion": "Initial coverage for Groups I and II.4",
-      "policy_text": "The provision of oxygen and oxygen equipment in the home setting will improve the beneficiary's condition.",
+      "umbrella": "Initial Coverage Groups I and II",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The qualifying blood gas study was performed by a treating practitioner or by a qualified provider or supplier of laboratory services",
+      "criterion": "Initial Coverage Groups I and II.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Qualifying study performed by a treating practitioner or qualified provider or supplier of laboratory services",
+          "record": "Attended in-laboratory PSG performed with a sleep center technologist; the performing entity's qualification as a treating practitioner, lab, IDTF or hospital is not stated",
+          "satisfied": "unknown"
+        }
+      ],
       "verdict": "insufficient information",
+      "evidence": [
+        "R22",
+        "R65"
+      ],
+      "explanation": "The record names a sleep center technologist but does not establish that the performing entity is a qualified provider or laboratory for this purpose.",
+      "evidence_ids": [
+        "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Initial Coverage Groups I and II",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The provision of oxygen and oxygen equipment in the home setting will improve the beneficiary's condition",
+      "criterion": "Initial Coverage Groups I and II.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Home oxygen provision will improve the beneficiary's condition",
+          "record": "No documentation addresses expected benefit of home oxygen; the treatment plan addresses CPAP intolerance and hypoglossal nerve stimulation",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R75",
+        "R76"
+      ],
+      "explanation": "No note states that home oxygen would improve this patient's condition.",
+      "evidence_ids": [
+        "43ea0168-786d-417e-b876-8924db746af2",
+        "55d30357-4f0d-40f2-8c75-e71e369e02d7"
+      ]
+    },
+    {
+      "umbrella": "Measurement Variation Documentation",
+      "policy_text": "When applicable, the beneficiary's medical record must have documentation that describes any concerns for variations in oxygen measurements that may result from such factors as the patient's age, the patient's skin pigmentation, the altitude level, or a decrease in oxygen carrying capacity.",
+      "criterion": "Measurement Variation Documentation",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Documentation of concerns about measurement variation from age, skin pigmentation, altitude or reduced oxygen carrying capacity, when applicable",
+          "record": "Age 32 and race recorded as white; no altitude or hemoglobin or hematocrit information in the record; no variation concerns documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R68",
+        "R69",
+        "R59"
+      ],
+      "explanation": "The record does not document whether any measurement-variation factor applies or any concern about it.",
+      "evidence_ids": [
+        "88f96416-483a-cd31-9b0b-4365a7a11796",
+        "a025d1e7-05ba-c834-b237-b13665211299",
+        "dacd76f7-1058-504d-8611-0392db9d0aae"
+      ]
+    },
+    {
+      "umbrella": "Group I",
+      "policy_text": "Group I criteria include any of the following: an arterial PO2 at or below 55 mm Hg or an arterial oxygen saturation at or below 88 percent taken at rest (awake) while breathing room air; or an arterial PO2 at or below 55 mm Hg, or an arterial oxygen saturation at or below 88 percent, taken during sleep for a beneficiary who demonstrates an arterial PO2 at or above 56 mm Hg or an arterial oxygen saturation at or above 89 percent while awake; or a decrease in arterial PO2 more than 10 mm Hg, or a decrease in arterial oxygen saturation more than 5 percent from baseline saturation, taken during sleep and associated with symptoms of hypoxemia such as impairment of cognitive processes and nocturnal restlessness or insomnia (not all inclusive); or an arterial PO2 at or below 55 mm Hg or an arterial oxygen saturation at or below 88 percent, taken during exercise for a beneficiary who demonstrates an arterial PO2 at or above 56 mm Hg or an arterial oxygen saturation at or above 89 percent during the day while at rest.",
+      "criterion": "Group I",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Arterial PO2 at or below 55 or SpO2 at or below 88 percent at rest awake on room air",
+          "record": "No awake resting oximetry or ABG documented",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Sleep saturation at or below 88 percent with awake saturation at or above 89 percent",
+          "record": "Sleep nadir 86 percent documented, but no awake saturation at or above 89 percent",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Decrease of more than 5 percent from baseline during sleep with hypoxemia symptoms",
+          "record": "Sleep nadir documented but no baseline mean saturation; symptoms documented are mask discomfort and waking with mask off, not hypoxemia symptoms",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Exercise saturation at or below 88 percent with daytime resting saturation at or above 89 percent",
+          "record": "No exercise oximetry documented",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R57",
+        "R65",
+        "R63"
+      ],
+      "explanation": "The only qualifying-level value is a sleep nadir of 86 percent, but the Group I sleep pathways require an awake or baseline comparison that is not documented. Sleep-based qualification is also limited by the OSA rules.",
+      "evidence_ids": [
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "2e6f3037-6d79-4c25-884a-2837f3352db1"
+      ]
+    },
+    {
+      "umbrella": "Group II criteria",
+      "policy_text": "Group II criteria include all of the following: An arterial PO2 of 56-59 mm Hg or an arterial blood oxygen saturation of 89 percent",
+      "criterion": "Group II.A",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Arterial PO2 of 56-59 mm Hg or arterial saturation of 89 percent",
+          "record": "No PO2 or 89 percent saturation documented; only sleep nadir of 86 percent",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R57",
+        "R65"
+      ],
+      "explanation": "No value in the Group II range is documented; the only saturation is an 86 percent sleep nadir.",
+      "evidence_ids": [
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Group II criteria",
+      "policy_text": "Group II criteria include all of the following: Any of the following: Dependent edema suggesting congestive heart failure; or pulmonary hypertension or cor pulmonale, determined by measurement of pulmonary artery pressure, gated blood pool scan, echocardiogram, or P pulmonale on EKG (P wave greater than 3 mm in standard leads II, III, or AVF); or erythrocythemia with a hematocrit greater than 56 percent",
+      "criterion": "Group II.B",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Dependent edema suggesting congestive heart failure",
+          "record": "No edema documented; contraindication screen states no heart failure",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Pulmonary hypertension or cor pulmonale by measurement",
+          "record": "Contraindication screen states no pulmonary arterial hypertension; no pulmonary artery pressure, echo or EKG data",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Erythrocythemia with hematocrit greater than 56 percent",
+          "record": "No hematocrit recorded",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R76"
+      ],
+      "explanation": "The record documents no pulmonary hypertension, cor pulmonale, heart failure or edema, and no hematocrit above 56 percent, so none of the Group II.B alternatives is present.",
+      "evidence_ids": [
+        "55d30357-4f0d-40f2-8c75-e71e369e02d7"
+      ]
+    },
+    {
+      "umbrella": "Group III criteria",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for beneficiaries in Group III, if all of the following conditions are met: Absence of hypoxemia defined in Group I and Group II above",
+      "criterion": "Group III.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Absence of hypoxemia as defined in Group I and Group II",
+          "record": "Sleep oximetry nadir of 86 percent is at or below the 88 percent threshold",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R57",
+        "R65"
+      ],
+      "explanation": "The documented nadir of 86 percent falls within the hypoxemia threshold, so the Group III requirement of absent hypoxemia is contradicted.",
+      "evidence_ids": [
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Group III criteria",
+      "policy_text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for beneficiaries in Group III, if all of the following conditions are met: A medical condition with distinct physiologic, cognitive, and/or functional symptoms documented in high-quality, peer-reviewed literature to be improved by oxygen therapy, such as cluster headaches (not all inclusive)",
+      "criterion": "Group III.2",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Medical condition with symptoms documented in high-quality peer-reviewed literature to be improved by oxygen",
+          "record": "Only condition is OSA; no literature or oxygen-responsive condition documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R11",
+        "R75"
+      ],
+      "explanation": "The record does not show a condition documented to be improved by oxygen therapy in the cited literature.",
+      "evidence_ids": [
+        "73604a5a-95b1-493b-975b-c73f5022d86f",
+        "43ea0168-786d-417e-b876-8924db746af2"
+      ]
+    },
+    {
+      "umbrella": "Group IV criteria",
+      "policy_text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have angina pectoris in the absence of hypoxemia",
+      "criterion": "Group IV.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Patient does not have angina pectoris in the absence of hypoxemia",
+          "record": "No angina in the conditions list; the contraindication screen notes no myocardial infarction",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R76"
+      ],
+      "explanation": "No angina appears in the documented conditions or assessments, so the patient does not have this denial condition.",
+      "evidence_ids": [
+        "dacd76f7-1058-504d-96e0-0dc823d84767",
+        "dacd76f7-1058-504d-5c1b-dd171555fab2",
+        "dacd76f7-1058-504d-a661-ace87ccda809",
+        "dacd76f7-1058-504d-157f-bd15ddbb8c36",
+        "dacd76f7-1058-504d-1716-3a5954313d17",
+        "dacd76f7-1058-504d-5444-efdbccfc75fc",
+        "dacd76f7-1058-504d-be7b-5c36cbd7a60b",
+        "dacd76f7-1058-504d-1f3f-3195622546f0",
+        "dacd76f7-1058-504d-4803-5b4464abc04c",
+        "dacd76f7-1058-504d-b919-0ac0ec76a511",
+        "73604a5a-95b1-493b-975b-c73f5022d86f",
+        "55d30357-4f0d-40f2-8c75-e71e369e02d7"
+      ]
+    },
+    {
+      "umbrella": "Group IV criteria",
+      "policy_text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have dyspnea without cor pulmonale or evidence of hypoxemia",
+      "criterion": "Group IV.2",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Patient does not have dyspnea without cor pulmonale or evidence of hypoxemia",
+          "record": "No dyspnea documented in conditions or notes; no cor pulmonale documented",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R76"
+      ],
+      "explanation": "No dyspnea complaint is documented, so this denial condition is not present.",
+      "evidence_ids": [
+        "dacd76f7-1058-504d-96e0-0dc823d84767",
+        "dacd76f7-1058-504d-5c1b-dd171555fab2",
+        "dacd76f7-1058-504d-a661-ace87ccda809",
+        "dacd76f7-1058-504d-157f-bd15ddbb8c36",
+        "dacd76f7-1058-504d-1716-3a5954313d17",
+        "dacd76f7-1058-504d-5444-efdbccfc75fc",
+        "dacd76f7-1058-504d-be7b-5c36cbd7a60b",
+        "dacd76f7-1058-504d-1f3f-3195622546f0",
+        "dacd76f7-1058-504d-4803-5b4464abc04c",
+        "dacd76f7-1058-504d-b919-0ac0ec76a511",
+        "73604a5a-95b1-493b-975b-c73f5022d86f",
+        "55d30357-4f0d-40f2-8c75-e71e369e02d7"
+      ]
+    },
+    {
+      "umbrella": "Group IV criteria",
+      "policy_text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have severe peripheral vascular disease resulting in clinically evident desaturation in one or more extremities but in the absence of systemic hypoxemia",
+      "criterion": "Group IV.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Patient does not have severe peripheral vascular disease with extremity desaturation",
+          "record": "No peripheral vascular disease in the conditions list or notes",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11"
+      ],
+      "explanation": "No peripheral vascular disease is documented, so this denial condition is not present.",
+      "evidence_ids": [
+        "dacd76f7-1058-504d-96e0-0dc823d84767",
+        "dacd76f7-1058-504d-5c1b-dd171555fab2",
+        "dacd76f7-1058-504d-a661-ace87ccda809",
+        "dacd76f7-1058-504d-157f-bd15ddbb8c36",
+        "dacd76f7-1058-504d-1716-3a5954313d17",
+        "dacd76f7-1058-504d-5444-efdbccfc75fc",
+        "dacd76f7-1058-504d-be7b-5c36cbd7a60b",
+        "dacd76f7-1058-504d-1f3f-3195622546f0",
+        "dacd76f7-1058-504d-4803-5b4464abc04c",
+        "dacd76f7-1058-504d-b919-0ac0ec76a511",
+        "73604a5a-95b1-493b-975b-c73f5022d86f"
+      ]
+    },
+    {
+      "umbrella": "Group IV criteria",
+      "policy_text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have terminal illness that affects the ability to breathe",
+      "criterion": "Group IV.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Patient does not have a terminal illness that affects the ability to breathe",
+          "record": "No terminal illness in the conditions list; the only active respiratory diagnosis is OSA",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R11"
+      ],
+      "explanation": "No terminal illness is documented, so this denial condition is not present.",
+      "evidence_ids": [
+        "73604a5a-95b1-493b-975b-c73f5022d86f"
+      ]
+    },
+    {
+      "umbrella": "Testing Specifications General",
+      "policy_text": "All oxygen qualification testing must be performed in-person by a treating practitioner or other medical professional qualified to conduct oximetry testing. With the exception of overnight oximetry, unsupervised or remotely supervised home testing does not qualify.",
+      "criterion": "Testing Specifications General (in-person)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Qualification testing performed in person by a treating practitioner or other qualified medical professional",
+          "record": "Attended in-laboratory PSG with a sleep center technologist; the technologist's qualification is not stated",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R22",
+        "R65"
+      ],
+      "explanation": "The study was attended in person, but the record does not establish the performer's qualification for oximetry testing.",
+      "evidence_ids": [
+        "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Exercise Testing",
+      "policy_text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing at rest without oxygen",
+      "criterion": "Exercise Testing (rest without oxygen)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Resting oximetry without oxygen documented for exercise-based qualification",
+          "record": "No exercise-based qualification is claimed; no exercise oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
       "evidence": [],
-      "explanation": "No practitioner documents that home oxygen is expected to improve this patient's condition. The sleep medicine and otolaryngology notes address CPAP, hypoglossal nerve stimulation and drug-induced sleep endoscopy, and do not mention oxygen (R75, R76).",
+      "explanation": "Exercise-based qualification is not the basis claimed, so this requirement does not apply.",
       "evidence_ids": []
     },
     {
-      "criterion": "Group I criteria",
-      "policy_text": "Group I criteria include any of the following: 1. arterial PO2 at or below 55 mm Hg or SpO2 at or below 88 percent at rest awake on room air; 2. PO2 at or below 55 or SpO2 at or below 88 percent during sleep for a beneficiary with PO2 at or above 56 or SpO2 at or above 89 percent while awake; 3. decrease in PO2 more than 10 mm Hg or SpO2 more than 5 percent from baseline during sleep with symptoms of hypoxemia; 4. PO2 at or below 55 or SpO2 at or below 88 percent during exercise for a beneficiary with PO2 at or above 56 or SpO2 at or above 89 percent at rest during the day.",
-      "verdict": "insufficient information",
+      "umbrella": "Exercise Testing",
+      "policy_text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing during exercise without oxygen",
+      "criterion": "Exercise Testing (exercise without oxygen)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Exercise oximetry without oxygen documented",
+          "record": "No exercise oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No exercise-based qualification is claimed in this record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Exercise Testing",
+      "policy_text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing during exercise with oxygen applied to demonstrate the improvement of the hypoxemia",
+      "criterion": "Exercise Testing (exercise with oxygen)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Exercise oximetry with oxygen applied documented",
+          "record": "No exercise oximetry with oxygen documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No exercise-based qualification is claimed in this record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Exercise Testing",
+      "policy_text": "All 3 tests must be performed within the same testing session.",
+      "criterion": "Exercise Testing (same session)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "All three exercise tests within one session",
+          "record": "No exercise testing documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No exercise testing session exists in the record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Exercise Testing",
+      "policy_text": "Exercise testing must be performed in-person by a treating practitioner or other medical professional qualified to conduct exercise oximetry testing.",
+      "criterion": "Exercise Testing (in-person)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Exercise testing performed in person by a qualified professional",
+          "record": "No exercise testing documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No exercise testing is documented.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Exercise Testing",
+      "policy_text": "Oximetry obtained after exercise while resting, sometimes referred to as recovery testing, is not part of the 3 required test elements and is not valid for determining eligibility for oxygen therapy and oxygen equipment coverage.",
+      "criterion": "Exercise Testing (recovery testing excluded)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Post-exercise recovery oximetry is excluded from qualification",
+          "record": "No recovery oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No recovery oximetry is part of this record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Overnight Oximetry Studies",
+      "policy_text": "For purposes of meeting criterion 3 described in Group I above there must be a minimum of 2 hours test time recorded for sleep oximetry. The result must reach a qualifying test value.",
+      "criterion": "Overnight Oximetry Studies",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Minimum 2 hours of recorded sleep oximetry",
+          "record": "Total sleep time 6.2 hours on the diagnostic PSG",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Result reaches a qualifying value",
+          "record": "Sleep nadir 86 percent, at or below 88 percent",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R63",
+        "R57",
+        "R65"
+      ],
+      "explanation": "The sleep oximetry met the duration and value thresholds on its face. However, oximetry within PSG is governed by the separate OSA titration rules, which are not met.",
+      "evidence_ids": [
+        "2e6f3037-6d79-4c25-884a-2837f3352db1",
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Home Overnight Oximeter Device",
+      "policy_text": "For home overnight oximetry studies, the oximeter provided to the beneficiary must be tamper-proof and must have the capability to download data that allows documentation of the duration of oxygen desaturation below a specified value.",
+      "criterion": "Home Overnight Oximeter Device",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Home oximeter is tamper-proof and can download desaturation data",
+          "record": "No home oximeter documented; the study was in a laboratory",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No home overnight oximetry device is part of this record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Testing Exclusion",
+      "policy_text": "Overnight oximetry performed as part of home sleep testing or as part of any other home testing is not considered eligible for qualification for reimbursement of home oxygen and oxygen equipment.",
+      "criterion": "Home Testing Exclusion",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Overnight oximetry performed as part of home testing is not eligible",
+          "record": "The only sleep oximetry was performed in a laboratory, not at home",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R22",
+        "R65"
+      ],
+      "explanation": "The patient's sleep oximetry was not home testing, so the home testing exclusion does not disqualify it.",
+      "evidence_ids": [
+        "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The beneficiary's treating practitioner has contacted the IDTF to order an overnight pulse oximetry test before the test is performed.",
+      "criterion": "Home Overnight Oximetry Self-Administered (practitioner contacted IDTF)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Treating practitioner contacted IDTF to order home overnight oximetry before the test",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The IDTF must provide clear written instructions to the beneficiary on proper operation of the test equipment and must include access to the IDTF in order to address other concerns that may arise.",
+      "criterion": "Home Overnight Oximetry Self-Administered (written instructions and IDTF access)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "IDTF provides written instructions and access for concerns",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not create the written instruction for the beneficiary.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier does not create written instructions)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier does not create written instructions",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not provide verbal instructions.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier gives no verbal instructions)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier gives no verbal instructions",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not answer questions from the beneficiary.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier does not answer questions)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier does not answer beneficiary questions",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not apply or demonstrate the application of the testing equipment to the beneficiary.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier does not apply equipment)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier does not apply or demonstrate equipment",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not otherwise participate in the conduct of the test.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier does not otherwise participate)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier does not otherwise participate in the test",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The test unit is sealed and tamper-proof such that test results cannot be accessed by anyone other than the IDTF.",
+      "criterion": "Home Overnight Oximetry Self-Administered (sealed tamper-proof unit)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Test unit sealed and tamper-proof, accessible only to the IDTF",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "policy_text": "The DME supplier does not access or manipulate the test results in any form.",
+      "criterion": "Home Overnight Oximetry Self-Administered (supplier does not access results)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "DME supplier does not access or manipulate results",
+          "record": "No self-administered home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No self-administered home oximetry occurred.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Home Oximetry While Awake",
+      "policy_text": "Oximetry test results obtained through a similar process as described for home overnight oximetry while the beneficiary is awake, either at rest or with exercise, may not be used for purposes of qualifying the beneficiary for home oxygen therapy and oxygen equipment.",
+      "criterion": "Home Oximetry While Awake",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Awake home oximetry via similar process is not used for qualification",
+          "record": "No awake home oximetry documented",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "No awake home oximetry is part of this record.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Obstructive Sleep Apnea (OSA) Polysomnography",
+      "policy_text": "In the case of OSA, the OSA must be appropriately and sufficiently treated before oxygen saturation results obtained during sleep testing are considered qualifying for oxygen therapy and oxygen equipment.",
+      "criterion": "Obstructive Sleep Apnea (OSA) Treatment",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "OSA appropriately and sufficiently treated before sleep saturation results are used",
+          "record": "Saturation nadir obtained 2026-08-26 to 2026-08-27 before CPAP started 2026-09-10; CPAP use is 12 of 30 nights averaging 2.6 hours; residual AHI 5 on device download",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R57",
+        "R65",
+        "R12",
+        "R44",
+        "R50",
+        "R60",
+        "R75"
+      ],
+      "explanation": "The qualifying-level saturation was recorded before any OSA treatment, and the patient is documented as intolerant of CPAP with limited use, so OSA was not sufficiently treated when the saturation was measured.",
+      "evidence_ids": [
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "7d282ca6-765e-4bfc-bc2d-5257336cbbaf",
+        "e8f04b24-f6e6-44fe-a027-72fc607410fa",
+        "89eb3b72-9db9-471e-8656-8b6cdcfd612e",
+        "a481a98b-801f-402e-950b-591d2c6fc769",
+        "43ea0168-786d-417e-b876-8924db746af2"
+      ]
+    },
+    {
+      "umbrella": "OSA Titration PSG",
+      "policy_text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: The titration is conducted over a minimum of two (2) hours",
+      "criterion": "OSA Titration PSG (minimum 2 hours)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Titration PSG conducted over at least 2 hours",
+          "record": "The study is documented as a diagnostic attended PSG, not a titration; duration is 6.2 hours of sleep",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R22",
+        "R65",
+        "R63"
+      ],
+      "explanation": "The qualifying saturation came from a diagnostic PSG rather than a titration study, so the titration PSG requirement is not met even though the duration exceeds 2 hours.",
+      "evidence_ids": [
+        "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "2e6f3037-6d79-4c25-884a-2837f3352db1"
+      ]
+    },
+    {
+      "umbrella": "OSA Titration PSG",
+      "policy_text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: During titration, the AHI/RDI is reduced to less than or equal to an average of ten (10) events per hour; or, if the initial AHI/RDI was less than an average of ten (10) events per hour, the titration demonstrates further reduction in the AHI/RDI",
+      "criterion": "OSA Titration PSG (AHI/RDI reduction)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "AHI/RDI reduced to 10 or less per hour during titration, or further reduced if initially below 10",
+          "record": "Diagnostic PSG AHI 32 per hour; no titration reduction documented; later CPAP residual AHI 5 is from a device download, not titration",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R43",
+        "R65",
+        "R60"
+      ],
+      "explanation": "No titration study shows AHI reduction during the qualifying test. The diagnostic AHI was 32 per hour.",
+      "evidence_ids": [
+        "549faedd-c583-4d9c-8610-ea1b4cef9c13",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
+        "a481a98b-801f-402e-950b-591d2c6fc769"
+      ]
+    },
+    {
+      "umbrella": "OSA Titration PSG",
+      "policy_text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: Nocturnal oximetry conducted for the purpose of oxygen therapy and oxygen equipment reimbursement qualification may only be performed after optimal PAP settings have been determined and the beneficiary is using the PAP device at those settings",
+      "criterion": "OSA Titration PSG (optimal PAP settings)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Nocturnal oximetry performed only after optimal PAP settings are determined and used",
+          "record": "Saturation obtained before CPAP was started; later CPAP pressure adjustment was not part of a titration with oximetry",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
       "evidence": [
         "R57",
         "R65",
         "R75"
       ],
-      "explanation": "Alternative 2 is the closest fit: the sleep nadir of 86% (R57) is at or below 88%, but the record has no awake resting PO2 or SpO2 of 56 or higher, or 89% or higher, which this alternative requires. Alternative 3 needs a documented baseline mean saturation and a drop of more than 5% with hypoxemia symptoms. The baseline is not reported, and the sleep notes describe mask discomfort and waking with the mask off (R75), which are not documented hypoxemia symptoms. Alternatives 1 and 4 have no qualifying rest-awake or exercise testing. The sleep result is also not valid in any case (see Initial coverage for Groups I and II.2).",
+      "explanation": "The saturation test was performed before any PAP therapy, so it did not follow determination of optimal PAP settings.",
       "evidence_ids": [
         "f19051ae-af7c-4236-8789-a08799ff48d7",
         "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
@@ -92,70 +978,148 @@
       ]
     },
     {
-      "criterion": "Group II criteria",
-      "policy_text": "Group II criteria include all of the following: A. arterial PO2 of 56-59 mm Hg or arterial blood oxygen saturation of 89 percent; and B. any of: 1. dependent edema suggesting congestive heart failure; 2. pulmonary hypertension or cor pulmonale; 3. erythrocythemia with hematocrit greater than 56 percent.",
-      "verdict": "insufficient information",
-      "evidence": [
-        "R57"
+      "umbrella": "OSA Titration PSG",
+      "policy_text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: The nocturnal oximetry conducted during the PSG demonstrates an oxygen saturation of 88% or less",
+      "criterion": "OSA Titration PSG (saturation at or below 88%)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Nocturnal oximetry during PSG shows saturation of 88 percent or less",
+          "record": "Sleep nadir 86 percent",
+          "satisfied": "yes"
+        }
       ],
-      "explanation": "Criterion A is not documented: no awake PO2 of 56-59 mm Hg or awake SpO2 of 89% is recorded, only the sleep nadir of 86% (R57). No dependent edema, pulmonary hypertension, cor pulmonale or hematocrit above 56% is documented anywhere in the record, so criterion B is also unsupported.",
+      "verdict": "met",
+      "evidence": [
+        "R57",
+        "R65"
+      ],
+      "explanation": "The recorded nadir of 86 percent is at or below 88 percent, but this element alone does not establish eligibility because the other titration requirements are not met.",
       "evidence_ids": [
-        "f19051ae-af7c-4236-8789-a08799ff48d7"
+        "f19051ae-af7c-4236-8789-a08799ff48d7",
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
       ]
     },
     {
-      "criterion": "Group III criteria",
-      "policy_text": "Initial coverage is reasonable and necessary for Group III if all of the following are met: 1. absence of hypoxemia defined in Groups I and II; and 2. a medical condition with distinct physiologic, cognitive, and/or functional symptoms documented in high-quality, peer-reviewed literature to be improved by oxygen therapy, such as cluster headaches (not all inclusive).",
-      "verdict": "insufficient information",
-      "evidence": [
-        "R11",
-        "R57"
+      "umbrella": "Simultaneous Use with PAP",
+      "policy_text": "To be considered for simultaneous coverage with PAP therapy, all requirements in the Coverage Indications, Limitations and/or Medical Necessity sections of both the Oxygen and Oxygen Equipment LCD and the Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea LCD must be met.",
+      "criterion": "Simultaneous Use with PAP",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Simultaneous oxygen with PAP considered only if requirements of both LCDs are met",
+          "record": "Oxygen is ordered as a stationary concentrator; no simultaneous oxygen and PAP coverage request is documented; CPAP use is 12 of 30 nights averaging 2.6 hours",
+          "satisfied": "unknown"
+        }
       ],
-      "explanation": "Absence of hypoxemia cannot be confirmed because a sleep nadir of 86% is recorded (R57) and Group I status is unresolved. OSA (R11) is not shown to be a condition for which high-quality peer-reviewed literature supports improvement with oxygen, and no such literature is cited in the record.",
+      "verdict": "not applicable",
+      "evidence": [
+        "R12",
+        "R44",
+        "R50",
+        "R13"
+      ],
+      "explanation": "The order does not document simultaneous oxygen with PAP. The record does show limited PAP use, but simultaneous coverage is not being requested.",
       "evidence_ids": [
-        "73604a5a-95b1-493b-975b-c73f5022d86f",
-        "f19051ae-af7c-4236-8789-a08799ff48d7"
+        "7d282ca6-765e-4bfc-bc2d-5257336cbbaf",
+        "e8f04b24-f6e6-44fe-a027-72fc607410fa",
+        "89eb3b72-9db9-471e-8656-8b6cdcfd612e",
+        "065a701f-6643-47ad-8006-b1bf0f9b1c7e"
       ]
     },
     {
-      "criterion": "Group IV criteria",
-      "policy_text": "Oxygen therapy and oxygen equipment will be denied as not reasonable and necessary if any of the following are present: 1. angina pectoris in the absence of hypoxemia; 2. dyspnea without cor pulmonale or evidence of hypoxemia; 3. severe peripheral vascular disease with clinically evident desaturation in extremities without systemic hypoxemia; 4. terminal illnesses that do not affect the ability to breathe.",
-      "verdict": "insufficient information",
+      "umbrella": "Sleep Testing Qualification Limit",
+      "policy_text": "Beneficiaries that qualify for oxygen therapy and oxygen equipment based on testing conducted only during the course of a sleep test are eligible only for reimbursement of stationary equipment.",
+      "criterion": "Sleep Testing Qualification Limit",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep-test-only qualification limits coverage to stationary equipment",
+          "record": "Order is for a stationary oxygen concentrator (E1390)",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
       "evidence": [],
-      "explanation": "None of these conditions is documented. The record does not state that they are absent either, so their absence cannot be confirmed. This does not change the decision, which is already denied on other criteria.",
+      "explanation": "The requested equipment is stationary, which is consistent with the sleep-test-only limitation.",
       "evidence_ids": []
     },
     {
-      "criterion": "Obstructive Sleep Apnea (OSA), Polysomnography and Home Sleep Tests",
-      "policy_text": "For beneficiaries with OSA, OSA must be sufficiently treated before sleep oxygen saturation results are qualifying, and a qualifying oxygen saturation test may only occur during a titration polysomnographic study that lasts at least 2 hours, reduces AHI to 10 or less per hour, and is followed by nocturnal oximetry performed after optimal PAP settings are determined and used, showing SpO2 of 88% or lower.",
-      "verdict": "not met",
+      "umbrella": "Liter Flow Greater Than 4 LPM",
+      "policy_text": "For Group I or II, coverage greater than 4 LPM requires a qualifying blood gas study performed while the beneficiary is on 4 or more LPM.",
+      "criterion": "Liter Flow Greater Than 4 LPM",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Coverage above 4 LPM requires qualifying study on 4 or more LPM",
+          "record": "No flow rate above 4 LPM is documented in the order or record",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not applicable",
       "evidence": [
-        "R11",
+        "R65"
+      ],
+      "explanation": "No flow rate above 4 LPM is prescribed or billed in the record.",
+      "evidence_ids": [
+        "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad"
+      ]
+    },
+    {
+      "umbrella": "Miscellaneous (emergency or stand-by oxygen)",
+      "policy_text": "The system is not an emergency or stand-by oxygen system for a beneficiary who is not regularly using oxygen.",
+      "criterion": "Miscellaneous (emergency or stand-by oxygen)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "System is not emergency or stand-by oxygen for a beneficiary not regularly using oxygen",
+          "record": "No oxygen use is documented; the order does not state its purpose",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R13"
+      ],
+      "explanation": "The record does not establish whether the requested concentrator is for regular therapy or for emergency or stand-by use.",
+      "evidence_ids": [
+        "065a701f-6643-47ad-8006-b1bf0f9b1c7e"
+      ]
+    },
+    {
+      "umbrella": "Documentation Requirements",
+      "policy_text": "It is expected that the beneficiary's medical records will reflect the need for the care provided.",
+      "criterion": "Documentation Requirements",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Medical records reflect the need for the care provided",
+          "record": "Records document OSA, PSG, CPAP intolerance and a hypoglossal stimulator plan; no note documents need for home oxygen",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
         "R22",
-        "R43",
-        "R57",
         "R65",
         "R75",
-        "R44",
-        "R50",
-        "R60"
+        "R76",
+        "R66"
       ],
-      "explanation": "OSA is confirmed by a diagnostic attended polysomnography with AHI 32 (R43, R65). The saturation nadir of 86% (R57) came from that diagnostic study, which was not a titration study and was done before any PAP therapy; CPAP started 2026-09-10 (R75). No titration polysomnography with optimal PAP settings is documented. CPAP use is partial (12 of 30 nights, averaging 2.6 hours on nights used, R50 and R44) with residual AHI 5 (R60), so the sleep saturation was not recorded under documented optimal PAP use. The sleep oxygen result therefore does not qualify.",
+      "explanation": "The records support OSA evaluation and a surgical pathway, but none documents a need for home oxygen.",
       "evidence_ids": [
-        "73604a5a-95b1-493b-975b-c73f5022d86f",
         "7d402c9a-8f19-47b0-b9a1-9388d7b90cdb",
-        "549faedd-c583-4d9c-8610-ea1b4cef9c13",
-        "f19051ae-af7c-4236-8789-a08799ff48d7",
         "fa3c6e8a-0052-4126-a220-e7d8dbf8cfad",
         "43ea0168-786d-417e-b876-8924db746af2",
-        "e8f04b24-f6e6-44fe-a027-72fc607410fa",
-        "89eb3b72-9db9-471e-8656-8b6cdcfd612e",
-        "a481a98b-801f-402e-950b-591d2c6fc769"
+        "55d30357-4f0d-40f2-8c75-e71e369e02d7",
+        "abb9d089-50bd-4cd2-895a-efff3efca09b"
       ]
     }
   ],
+  "unjudged": [],
   "decision": "denied",
-  "decision_explanation": "Denied. The only low saturation value is an 86% sleep nadir from a diagnostic polysomnography done before OSA was treated (R57, R65, R75). The OSA rules exclude this result, so the blood gas study criterion is not met. No awake resting, exercise, Group II or Group III evidence is documented, and the record does not show an ordered qualifying study.",
+  "decision_explanation": "Denied because the oxygen qualification is not met. The only qualifying-level saturation (sleep nadir 86 percent) came from a diagnostic PSG before any OSA treatment, not a titration study, so the OSA rules are not satisfied. The Group II.B and Group III.1 criteria are also not met, and no awake or rest hypoxemia is documented.",
+  "first_decision": "denied",
   "summary_sha256": "adb476c753262a488a16f171aebc01271cc503ac090674fc413f64790be16410",
-  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+  "pipeline_sha256": "0c8bf59bc5eead451d0dc97ae22048fd17aecc1ab3c633c55e60d815ca11024f"
 }

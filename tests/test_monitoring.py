@@ -122,9 +122,20 @@ def test_call_logger_saves_tokens_and_time():
         "input_tokens": 12_000, "output_tokens": 800, "cache_creation_input_tokens": None,
         "cache_read_input_tokens": None, "latency_seconds": 12.35}
 
+def streaming_client(response):
+    """A stand-in for the Anthropic client whose streamed calls (client.messages.stream) all end in response"""
+    class Stream:
+        def __enter__(self):
+            return self
+        def __exit__(self, *exc):
+            return False
+        def get_final_message(self):
+            return response
+    return SimpleNamespace(messages=SimpleNamespace(stream=lambda **_: Stream()))
+
 def test_refused_calls_are_logged(monkeypatch):
     """Tests that a refused call is logged before ask_claude raises, since it's billed too"""
-    fake_client = SimpleNamespace(messages=SimpleNamespace(create=lambda **_: fake_response("refusal")))
+    fake_client = streaming_client(fake_response("refusal"))
     monkeypatch.setattr(prior_auth_checker, "client", fake_client)
     log_call = monitoring.call_logger("website", "check-1")
     with pytest.raises(RuntimeError):
@@ -133,7 +144,7 @@ def test_refused_calls_are_logged(monkeypatch):
 
 def test_calls_of_one_check_share_its_request_id(monkeypatch):
     """Tests that a check's calls are logged under the id that's also on its requests row, so the tables join"""
-    fake_client = SimpleNamespace(messages=SimpleNamespace(create=lambda **_: fake_response()))
+    fake_client = streaming_client(fake_response())
     monkeypatch.setattr(prior_auth_checker, "client", fake_client)
     request_id = monitoring.new_request_id()
     log_call = monitoring.call_logger("website", request_id)

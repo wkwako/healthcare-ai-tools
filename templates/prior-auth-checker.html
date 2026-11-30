@@ -105,6 +105,18 @@
     </div>
     <p class="policy-text">{{ criterion.policy_text }}</p>
     <p>{{ criterion.explanation }}</p>
+    {% if criterion.elements %}
+    <details>
+      <summary>Requirements checked ({{ criterion.elements | length }})</summary>
+      <ul class="elements">
+        {% for element in criterion.elements %}
+        <li><span class="satisfied satisfied-{{ element.satisfied }}">{{ element.satisfied }}</span>
+          {% if element.alternative != "all" %}<span class="muted">(alternative {{ element.alternative }})</span>{% endif %}
+          <strong>{{ element.requirement }}</strong>: {{ element.record }}</li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
     {% if criterion.evidence_text %}
     <details>
       <summary>Evidence ({{ criterion.evidence_text | length }})</summary>
@@ -117,6 +129,20 @@
     {% endif %}
   </div>
   {% endfor %}
+
+  {% if result.administrative %}
+  <details class="not-judged">
+    <summary>Not judged: {{ result.administrative | length }} administrative requirement{{ "s" if result.administrative | length != 1 }}</summary>
+    <p class="muted">These are about provider credentials, facilities, device approval or paperwork. A clinical record
+      may name a provider's specialty but not their certification, and doesn't show the rest, so they weren't
+      checked. A real review would confirm them separately.</p>
+    <ul>
+      {% for item in result.administrative %}
+      <li><strong>{{ item.id }}</strong>: {{ item.text }}</li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
 
   {% if feedback_enabled and row_id %}
   <form class="feedback" action="/prior-auth-checker/feedback" method="post">

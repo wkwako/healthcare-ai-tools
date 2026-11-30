@@ -14,31 +14,37 @@ import argparse
 import csv
 import json
 
-from evaluate import results_path, run_path, load_answer_keys, is_current, score_against_answer_key
+from evaluate import (results_path, run_path, saved_runs, load_answer_keys, is_current, score_against_answer_key,
+                      first_review)
+from prior_auth_checker import PIPELINE_VERSION
 
 DECISION_COLUMNS = ["case_id", "status", "order", "accepted_policies", "selected_policy", "policy_correct",
                     "expected_decision", "predicted_decision", "decision_correct", "criteria_correct", "criteria_total"]
 CRITERIA_COLUMNS = ["case_id", "status", "order", "criterion", "expected", "predicted", "correct",
                     "evidence_expected", "evidence_cited"]
 
-def load_saved_result(key, run=1):
-    """The saved result for a run (see evaluate.run_path) and whether it's current, stale or missing"""
-    saved = run_path(run) / f"{key['case_id']}_result.json"
+def load_saved_result(key, run=1, version=None):
+    """The saved result for a run (see evaluate.run_path) and whether it's current, stale or missing. An earlier
+    pipeline version's results are a fixed record of that version, so they count as current as they are: they'd
+    otherwise all look stale once the prompts change."""
+    saved = run_path(run, version) / f"{key['case_id']}_result.json"
     if not saved.exists():
         return None, "missing"
     result = json.loads(saved.read_text(encoding="utf-8"))
-    return result, "current" if is_current(result, key) else "stale"
+    earlier_version = version not in (None, PIPELINE_VERSION)
+    return result, "current" if earlier_version or is_current(result, key) else "stale"
 
-def collect(keys, run=1):
+def collect(keys, run=1, version=None, first=False):
+    """first: score each result as it stood before the second check (see evaluate.first_review)"""
     decisions, criteria = [], []
     for key in keys:
-        result, status = load_saved_result(key, run)
+        result, status = load_saved_result(key, run, version)
         row = {"case_id": key["case_id"], "status": status, "order": key["order"]["code"],
                "accepted_policies": " ".join(key["accepted_policies"]), "expected_decision": key["expected_decision"]}
         if result is None:
             decisions.append(row)
             continue
-        score = score_against_answer_key(result, key)
+        score = score_against_answer_key(first_review(result) if first else result, key)
         row |= {"selected_policy": score["policy"]["selected"], "policy_correct": score["policy"]["correct"]}
         if "decision" in score:  #policy-only cases have no decision or criteria to compare
             row |= {"predicted_decision": score["decision"]["got"], "decision_correct": score["decision"]["correct"],
@@ -49,6 +55,19 @@ def collect(keys, run=1):
                          for c in score["criteria"]]
         decisions.append(row)
     return decisions, criteria
+
+def collect_runs(keys, version=None, first=False):
+    """The current results of every saved run, for analysis: (runs, skipped), where runs maps run number ->
+    (decisions, criteria), leaving out stale, missing and policy-only cases, and skipped counts what each run left
+    out for being stale or missing. first: as in collect"""
+    runs, skipped = {}, {}
+    for run in saved_runs(version):
+        decisions, criteria = collect(keys, run, version, first)
+        skipped[run] = sum(d["status"] != "current" for d in decisions)
+        decisions = [d for d in decisions if d["status"] == "current" and d.get("predicted_decision")]
+        if decisions:
+            runs[run] = (decisions, [c for c in criteria if c["status"] == "current"])
+    return runs, skipped
 
 def write_csv(path, columns, rows):
     with open(path, "w", newline="", encoding="utf-8") as f:

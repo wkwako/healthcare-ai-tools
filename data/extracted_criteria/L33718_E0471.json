@@ -1,0 +1,34 @@
+{
+  "lcd": "L33718",
+  "order": "E0471",
+  "fingerprint": "9d81128bf45613266277a5c9801704969a7582554094c846f33f8d8b289bc9e5",
+  "criteria": [
+    {
+      "id": "INITIAL COVERAGE",
+      "umbrella": "INITIAL COVERAGE",
+      "text": "The primary diagnosis is not obstructive sleep apnea. A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA."
+    }
+  ],
+  "administrative": [
+    {
+      "id": "GENERAL.SWO",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL.WOPD",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL.Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL.POD",
+      "text": "Proof of delivery (POD) documentation must be maintained in supplier files and made available upon request; all services without appropriate proof of delivery will be denied."
+    },
+    {
+      "id": "REFILL REQUIREMENTS",
+      "text": "For all DMEPOS items that are provided on a recurring basis, suppliers must have contact with the beneficiary or caregiver/designee and document an affirmative response prior to dispensing a new supply; suppliers must not deliver refills without a refill request and an affirmative response from a beneficiary."
+    }
+  ]
+}

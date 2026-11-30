@@ -19,10 +19,11 @@
     }
   ],
   "selected_policy": "none",
-  "selection_reason": "The order is for E1390, an oxygen concentrator. The patient is being evaluated for hypoglossal nerve stimulation (CPT 64568/64582-type implant and drug-induced sleep endoscopy), not oxygen therapy: no hypoxemia is documented (no qualifying blood gas or oximetry ≤88% on record), and no PAP or respiratory assist device is being ordered. L33797 covers oxygen qualification and equipment but the patient does not meet any oxygen group criteria, so it does not establish coverage for an E1390 order. L33800 governs E0470/E0471 respiratory assist devices, which are not the ordered item. L33718 governs PAP devices for OSA, not oxygen concentrators. The order does not fall under any candidate LCD's coverage criteria, so none applies.",
+  "selection_reason": "The order is for E1390, an oxygen concentrator, but the patient has no qualifying blood gas study showing hypoxemia (no PO2 or saturation at the required thresholds documented; the only sleep oximetry data is from the PSG, and the record shows no oxygen saturation at or below 88 percent). The order is actually for a hypoglossal nerve stimulator implant, which none of the candidate LCDs address: L33797 covers home oxygen, L33800 covers respiratory assist devices, and L33718 covers PAP devices for OSA. Since none of the candidates covers the ordered item or this patient's condition for it, none applies.",
   "decision": "insufficient information",
   "criteria": [],
+  "administrative": [],
   "decision_explanation": "None of the retrieved policies covers this order.",
   "summary_sha256": "6b1ff7777efb8fd5f8e1b759092dad93564cc2574519ddae0e6f97d83cc26a83",
-  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+  "pipeline_sha256": "0c8bf59bc5eead451d0dc97ae22048fd17aecc1ab3c633c55e60d815ca11024f"
 }

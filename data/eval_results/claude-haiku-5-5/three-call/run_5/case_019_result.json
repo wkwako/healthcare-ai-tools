@@ -1,0 +1,337 @@
+{
+  "order": "E0471",
+  "order_description": "Respiratory assist device, bi-level pressure capability, with back-up rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 38310,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "Noridian Healthcare Solutions, LLC"
+    }
+  ],
+  "selected_policy": "L33800",
+  "selection_reason": "The order is for E0471, a bi-level device with back-up rate, and L33800 is the Respiratory Assist Devices LCD that sets coverage criteria for E0470/E0471. The patient's diagnosis is moderate obstructive sleep apnea (AHI 22, SpO2 nadir 78%), not a qualifying condition under L33800 (hypoventilation syndrome, CSA/CompSA, restrictive thoracic disorder, or CRF from COPD), and no documentation of those conditions appears in the record, so the order would likely not meet L33800 criteria. L33718 also states that an E0471 billed with an OSA primary diagnosis is not reasonable and necessary, which points the same way. L38310 concerns hypoglossal nerve stimulation and does not apply to this device order.",
+  "administrative": [
+    {
+      "id": "Coverage Principles - Benefit Category",
+      "text": "The item must be eligible for a defined Medicare benefit category."
+    },
+    {
+      "id": "Sleep Tests.2",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is approved by the Food and Drug Administration (FDA) as a diagnostic device."
+    },
+    {
+      "id": "Sleep Tests.5",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is conducted by an entity that qualifies as a Medicare provider of sleep tests and is in compliance with all applicable state regulatory requirements."
+    },
+    {
+      "id": "VENTILATORS - Coding",
+      "text": "Using the HCPCS codes for bi-level PAP devices (E0470, E0471) for a ventilator (E0465, E0466, or E0467) used to provide CPAP or bi-level PAP therapy is incorrect coding; such claims will be denied as incorrect coding."
+    },
+    {
+      "id": "GENERAL - Standard Written Order",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL - Written Order Prior to Delivery",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL - Correct Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL - Proof of Delivery",
+      "text": "Proof of delivery documentation must be maintained by the supplier and made available to the Medicare contractor upon request; services without appropriate proof of delivery shall be denied."
+    },
+    {
+      "id": "GENERAL - Discontinuation of Use",
+      "text": "If there is discontinuation of usage of an E0471 device at any time, the supplier is expected to ascertain this and stop billing for the equipment and related accessories and supplies."
+    },
+    {
+      "id": "REFILL REQUIREMENTS - Recurring Basis Billing",
+      "text": "For DMEPOS items provided on a recurring basis, billing must be based on prospective, not retrospective, use."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES",
+      "policy_text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea.",
+      "criterion": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES",
+      "verdict": "met",
+      "evidence": [
+        "R190",
+        "R129"
+      ],
+      "explanation": "The treating practitioner documented dozing off while reading and watching television and an Epworth Sleepiness Scale score of 12, which is daytime hypersomnolence, a symptom listed as characteristic of sleep-associated hypoventilation. Snoring and witnessed pauses are also recorded.",
+      "evidence_ids": [
+        "4c1b0021-831b-4cbd-b002-dd8c0492843f",
+        "8b337621-27df-4998-bd02-aa6370c29a61"
+      ]
+    },
+    {
+      "umbrella": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES - QUALIFYING CLINICAL DISORDER",
+      "policy_text": "A RAD (E0470, E0471) is covered for those beneficiaries with one of the following clinical disorders: restrictive thoracic disorders (i.e., neuromuscular diseases or severe thoracic cage abnormalities), CSA or CompSA, hypoventilation syndrome, or chronic respiratory failure (CRF) consequent to chronic obstructive pulmonary disease (COPD).",
+      "criterion": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES - QUALIFYING CLINICAL DISORDER",
+      "verdict": "not met",
+      "evidence": [
+        "R38",
+        "R183"
+      ],
+      "explanation": "The only diagnosis is moderate obstructive sleep apnea. Obstructive sleep apnea is not one of the qualifying clinical disorders for E0470 or E0471 under this LCD (restrictive thoracic disorders, CSA or CompSA, hypoventilation syndrome, or CRF consequent to COPD).",
+      "evidence_ids": [
+        "c5dc36c2-d41e-486b-9383-462946978d0a",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A - C are met: there is documentation in the beneficiary's medical record of a neuromuscular disease (for example, amyotrophic lateral sclerosis) or a severe thoracic cage abnormality (for example, post-thoracoplasty for TB).",
+      "criterion": "Restrictive Thoracic Disorders.A",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record does not document a neuromuscular disease or a severe thoracic cage abnormality.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A - C are met: one of the following: 1. an arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, is greater than or equal to 45 mm Hg; or 2. sleep oximetry demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours), done while breathing the beneficiary's prescribed FIO2; or 3. for a neuromuscular disease (only), either maximal inspiratory pressure is less than 60 cm H2O, or forced vital capacity is less than 50% predicted.",
+      "criterion": "Restrictive Thoracic Disorders.B",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R153",
+        "R183"
+      ],
+      "explanation": "No arterial blood gas PaCO2 is recorded. The polysomnogram nadir of 78% is not sleep oximetry with a documented duration of at least 5 minutes at 88% or less, and no maximal inspiratory pressure or forced vital capacity is recorded.",
+      "evidence_ids": [
+        "623aaaf3-fb17-4a39-81b2-34e293e3c824",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A - C are met: chronic obstructive pulmonary disease does not contribute significantly to the beneficiary's pulmonary limitation.",
+      "criterion": "Restrictive Thoracic Disorders.C",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "The record does not document COPD or its contribution to pulmonary limitation. The patient has never smoked, but no pulmonary function assessment is recorded.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "policy_text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: the diagnosis of CSA or CompSA. CSA is defined by all of the following: an apnea-hypopnea index (AHI) greater than or equal to 5; the sum total of central apneas plus central hypopneas is greater than 50% of the total apneas and hypopneas; a central apnea-central hypopnea index (CAHI) greater than or equal to 5 per hour; the presence of at least one of the following: sleepiness, difficulty initiating or maintaining sleep, frequent awakenings, or non-restorative sleep, awakening short of breath, snoring, witnessed apneas; and no evidence of daytime or nocturnal hypoventilation. CompSA is defined by all of the following: with use of a positive airway pressure device without backup rate (E0601 or E0470), the PSG shows persistence or emergence of central apneas or central hypopneas when titrated so that obstructive events are effectively treated (obstructive AHI less than 5 per hour); after resolution of obstructive events, the sum total of central apneas plus central hypopneas is greater than 50% of the total apneas and hypopneas; and after resolution of obstructive events, a CAHI greater than or equal to 5 per hour.",
+      "criterion": "Central Sleep Apnea or Complex Sleep Apnea.A",
+      "verdict": "not met",
+      "evidence": [
+        "R100",
+        "R171",
+        "R183",
+        "R153"
+      ],
+      "explanation": "The attended polysomnogram shows an AHI of 22 and 143 total apneas and hypopneas, but it is reported as moderate obstructive sleep apnea. No central apnea or hypopnea count, central fraction, or CAHI is documented, and no CSA or CompSA diagnosis is made, so the record contradicts the CSA or CompSA diagnosis.",
+      "evidence_ids": [
+        "a20d1bc2-c79a-40c9-9e14-305708ea9133",
+        "eb3f2d51-a6f4-43c8-afc7-2f61f0451e6f",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330",
+        "623aaaf3-fb17-4a39-81b2-34e293e3c824"
+      ]
+    },
+    {
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "policy_text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: significant improvement of the sleep-associated hypoventilation with the use of an E0470 or E0471 device on the settings that will be prescribed for initial use at home, while breathing the beneficiary's prescribed FIO2.",
+      "criterion": "Central Sleep Apnea or Complex Sleep Apnea.B",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R61",
+        "R183"
+      ],
+      "explanation": "An attended facility-based polysomnogram was performed, but no titration showing significant improvement of sleep-associated hypoventilation with an E0470 or E0471 device on the prescribed home settings is documented.",
+      "evidence_ids": [
+        "75b78235-9244-4645-9b0c-c6c49b347a44",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: a covered E0470 device is being used.",
+      "criterion": "Hypoventilation Syndrome.1",
+      "verdict": "not met",
+      "evidence": [
+        "R53"
+      ],
+      "explanation": "No covered E0470 device is documented as in use. The order is for an E0471 device directly, and no prior respiratory assist device appears in the record.",
+      "evidence_ids": [
+        "7c17f9ef-a2db-4250-b99e-97d01dc09a65"
+      ]
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: spirometry shows an FEV1/FVC greater than or equal to 70%.",
+      "criterion": "Hypoventilation Syndrome.2",
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No spirometry result showing FEV1/FVC of 70% or greater is documented.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: either criterion C or D. C: an arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, shows that the beneficiary's PaCO2 worsens greater than or equal to 7 mm Hg compared to the arterial blood gas result performed to qualify the beneficiary for the E0470 device (criterion A under E0470). D: a facility-based PSG or HST demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours) that is not caused by obstructive upper airway events (AHI less than 5) while using an E0470 device.",
+      "criterion": "Hypoventilation Syndrome.3-4",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R153",
+        "R183"
+      ],
+      "explanation": "No arterial blood gas PaCO2 showing a worsening of at least 7 mm Hg is documented. The polysomnogram nadir of 78% was not obtained while using an E0470 device and its duration at 88% or less is not stated.",
+      "evidence_ids": [
+        "623aaaf3-fb17-4a39-81b2-34e293e3c824",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Chronic Respiratory Failure Consequent to COPD",
+      "policy_text": "A respiratory assist device is covered when the beneficiary meets the initial coverage criteria for either an E0470 or E0471 as described in the Medicare National Coverage Determinations (NCD) Manual (CMS Pub. 100-03) Chapter 1, Part 4, Section 240.9 Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD).",
+      "criterion": "Chronic Respiratory Failure Consequent to COPD",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The patient does not have chronic respiratory failure consequent to COPD, so this scenario does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "VENTILATORS",
+      "policy_text": "In the event of a claim review, there must be sufficient detailed information in the medical record to justify the treatment selected (ventilator versus bi-level PAP device).",
+      "criterion": "VENTILATORS",
+      "verdict": "not applicable",
+      "evidence": [
+        "R53"
+      ],
+      "explanation": "The order is for a bi-level respiratory assist device with backup rate (E0471), not a ventilator, so the ventilator-versus-bi-level selection requirement does not apply.",
+      "evidence_ids": [
+        "7c17f9ef-a2db-4250-b99e-97d01dc09a65"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: a sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "criterion": "Sleep Tests.1",
+      "verdict": "met",
+      "evidence": [
+        "R61",
+        "R183"
+      ],
+      "explanation": "An attended in-laboratory polysomnography, documented as a Type I sleep study, was performed and reported.",
+      "evidence_ids": [
+        "75b78235-9244-4645-9b0c-c6c49b347a44",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test results meet the coverage criteria in effect for the date of service of the claim for the RAD device.",
+      "criterion": "Sleep Tests.3",
+      "verdict": "not met",
+      "evidence": [
+        "R100",
+        "R171",
+        "R183"
+      ],
+      "explanation": "The sleep test result shows predominantly obstructive events with moderate obstructive sleep apnea. It does not document central events meeting the CSA coverage criteria in effect for the date of service.",
+      "evidence_ids": [
+        "a20d1bc2-c79a-40c9-9e14-305708ea9133",
+        "eb3f2d51-a6f4-43c8-afc7-2f61f0451e6f",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is ordered by the beneficiary's treating practitioner.",
+      "criterion": "Sleep Tests.4",
+      "verdict": "met",
+      "evidence": [
+        "R52",
+        "R190"
+      ],
+      "explanation": "The attended polysomnography was ordered by Dr. María Cristina Uribe, the treating practitioner, as documented in the order and the encounter note.",
+      "evidence_ids": [
+        "6a03ead9-faa3-4d5c-8c21-5a2523a3a70d",
+        "4c1b0021-831b-4cbd-b002-dd8c0492843f"
+      ]
+    },
+    {
+      "umbrella": "Beneficiaries Entering Medicare.Qualification Testing",
+      "policy_text": "Qualification Testing: use of testing performed prior to Medicare eligibility is allowed. There must be documentation that the beneficiary had the testing required by the applicable scenario (e.g., oximetry, sleep testing, or spirometry) prior to FFS Medicare enrollment, that meets the current coverage criteria in effect at the time that the beneficiary seeks Medicare coverage of a replacement device and/or accessories.",
+      "criterion": "Beneficiaries Entering Medicare.Qualification Testing",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The record does not show a prior device rental before Medicare enrollment; this is a new rental, so the entering-Medicare exception does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "policy_text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary has the qualifying medical condition for the applicable scenario.",
+      "criterion": "Beneficiaries Entering Medicare.Clinical Evaluation (qualifying condition)",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The record does not show a prior device rental before Medicare enrollment, so the entering-Medicare clinical evaluation requirement does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "policy_text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the testing performed, date of the testing used for qualification and results.",
+      "criterion": "Beneficiaries Entering Medicare.Clinical Evaluation (testing, date and results)",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The record does not show a prior device rental before Medicare enrollment, so the entering-Medicare clinical evaluation requirement does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "policy_text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary continues to use the device.",
+      "criterion": "Beneficiaries Entering Medicare.Clinical Evaluation (continues to use device)",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The record does not show a prior device rental before Medicare enrollment, so the entering-Medicare clinical evaluation requirement does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "policy_text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary is benefiting from the treatment.",
+      "criterion": "Beneficiaries Entering Medicare.Clinical Evaluation (benefiting from treatment)",
+      "verdict": "not applicable",
+      "evidence": [],
+      "explanation": "The record does not show a prior device rental before Medicare enrollment, so the entering-Medicare clinical evaluation requirement does not apply.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "DOCUMENTATION REQUIREMENTS",
+      "policy_text": "It is expected that the beneficiary's medical records will reflect the need for the care provided.",
+      "criterion": "DOCUMENTATION REQUIREMENTS",
+      "verdict": "insufficient information",
+      "evidence": [
+        "R190",
+        "R191",
+        "R183"
+      ],
+      "explanation": "The record documents the evaluation and sleep study, but it does not reflect a qualifying condition that would support the need for an E0471 device.",
+      "evidence_ids": [
+        "4c1b0021-831b-4cbd-b002-dd8c0492843f",
+        "dd0555a2-094d-4eee-a2ce-05a238af7ee1",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "The patient has moderate obstructive sleep apnea, which is not a qualifying clinical disorder for E0470 or E0471 under this LCD. The sleep study shows no documented central apnea component or CSA or CompSA diagnosis, and the restrictive thoracic, hypoventilation syndrome, and CSA or CompSA criteria are not met or lack required documentation. Because at least one applicable criterion is not met, the request is denied.",
+  "summary_sha256": "995c89c8e63a7eab194eeb943373ae186ce46a5d40780690c703bd4299293f49",
+  "pipeline_sha256": "e836b83456efd17dca2dcb0993fbad820a9fbfbe8fc49df8833a9628f4acadcb"
+}
