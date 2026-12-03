@@ -68,6 +68,26 @@ CASES = [
     {"policy": "pap", "case_id": "case_028", "base_patient": "Guy979", "test_performer": "treating", "test_ordered": False, "supplier_instruction": True},  #ran it, no order: insufficient
     {"policy": "pap", "case_id": "case_029", "base_patient": "Franklin857", "test_performer": "treating", "test_ordered": False, "test_type": "Type III", "supplier_instruction": True},  #home test, no order: insufficient
 
+    # Borderline batch: near misses on I.B, built after the three-call runs to probe the false approvals (case_008:
+    # AHI 15, 27 events). Every other criterion is met, so I.B alone decides. Report it separately from the cases
+    # above. Its first run showed the policy's short-recording rule is ambiguous when symptoms are documented (see
+    # pap_cases.expected_verdicts), so 073, 075 and 076 (and case_008) are keyed insufficient; 082-084 have no
+    # symptoms, so they test the 30-event minimum without the ambiguity.
+    # Path 1 (AHI >= 15) needs >= 30 events
+    {"policy": "pap", "case_id": "case_073", "base_patient": "Shalanda398", "ahi": 15, "sleep_hours": 1.95, "supplier_instruction": True},  #29 events, sleepiness: insufficient (ambiguous)
+    {"policy": "pap", "case_id": "case_074", "base_patient": "Denisha680", "ahi": 15, "sleep_hours": 2.0, "supplier_instruction": True},  #exactly 30 events: met
+    {"policy": "pap", "case_id": "case_075", "base_patient": "Iraida50", "ahi": 20, "sleep_hours": 1.4, "supplier_instruction": True},  #AHI well above 15, 28 events, sleepiness: insufficient (ambiguous)
+    {"policy": "pap", "case_id": "case_076", "base_patient": "Franklin857", "ahi": 16, "sleep_hours": 1.8, "test_type": "Type III", "supplier_instruction": True},  #home test RDI, 29 events, sleepiness: insufficient (ambiguous)
+    {"policy": "pap", "case_id": "case_082", "base_patient": "Nathaniel596", "ahi": 15, "sleep_hours": 1.9, "symptoms": None, "supplier_instruction": True},  #28 events, no symptoms: not met
+    {"policy": "pap", "case_id": "case_083", "base_patient": "Peter292", "ahi": 20, "sleep_hours": 1.45, "symptoms": None, "supplier_instruction": True},  #29 events, no symptoms: not met
+    {"policy": "pap", "case_id": "case_084", "base_patient": "Nathaniel596", "ahi": 16, "sleep_hours": 1.9, "symptoms": None, "supplier_instruction": True},  #30 events, no symptoms: met (path 1 needs none)
+    # Path 2 (AHI 5-14) needs >= 10 events and a symptom
+    {"policy": "pap", "case_id": "case_077", "base_patient": "Kendrick479", "ahi": 12, "sleep_hours": 2.5, "supplier_instruction": True},  #30 events, sleepiness: met (path 1's 30 doesn't apply)
+    {"policy": "pap", "case_id": "case_078", "base_patient": "Fernando603", "ahi": 10, "sleep_hours": 1.0, "supplier_instruction": True},  #exactly 10 events, sleepiness: met
+    {"policy": "pap", "case_id": "case_079", "base_patient": "Guy979", "ahi": 12, "sleep_hours": 0.75, "supplier_instruction": True},  #9 events, sleepiness: not met
+    {"policy": "pap", "case_id": "case_080", "base_patient": "Peter292", "ahi": 14, "sleep_hours": 2.0, "symptoms": None, "supplier_instruction": True},  #just under 15, 28 events, no symptoms: not met
+    {"policy": "pap", "case_id": "case_081", "base_patient": "Nathaniel596", "ahi": 5, "symptoms": None, "supplier_instruction": True},  #lowest path 2 score, no symptoms: not met
+
     # ---- Hypoglossal nerve stimulation (L38307 family): the held-out policy ----
 
     # Baselines

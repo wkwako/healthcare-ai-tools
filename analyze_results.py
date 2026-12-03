@@ -4,12 +4,17 @@
     python analyze_results.py                     #every checklist
     python analyze_results.py --checklist L38307  #just the held-out policy
     python analyze_results.py case_030 case_031   #just these cases (still split by checklist)
+    python analyze_results.py --version two-call  #an earlier pipeline version's results, as they were saved
+    python analyze_results.py --first-review      #scored as before the second check (the verifier), from the same runs
 
 Prints each confusion matrix and saves one figure per checklist to data/eval_results/<model>/<pipeline version>/figures/.
 Only current results are counted (see collect_results.py); stale and missing cases are reported and skipped.
 
 With repeat runs (evaluate.py --runs N), it also prints each run's scores with their mean and range, and lists the
 cases whose decision changed between runs. The matrices and chart pool every run's results.
+
+Each checklist, and all of them together, ends with 95% confidence intervals for the headline rates (see
+confidence_intervals.py).
 
 Confusion matrix colors: each row is one expected verdict, and each cell's share of that row is colored by whether
 it's good or bad. A correct cell (on the diagonal) runs gray to blue as its share grows; an error cell runs gray to
@@ -25,12 +30,12 @@ matplotlib.use("Agg")  #write files only; no window
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 
-from collect_results import collect
-from evaluate import load_answer_keys, results_path, saved_runs
+from collect_results import collect_runs
+from confidence_intervals import print_intervals
+from evaluate import load_answer_keys, version_path
 from prior_auth_checker import DECISIONS, VERDICTS
 
 criteria_path = Path(__file__).parent / "data" / "criteria"
-figures_path = results_path / "figures"
 
 #diverging red <-> blue around a neutral gray: negative = error share, positive = correct share
 RED, GRAY, BLUE = "#d03b3b", "#f0efec", "#1c5cab"
@@ -142,15 +147,9 @@ def print_unstable(runs):
     for case, (expected, got) in unstable.items():
         print(f"    {case}  expected {SHORT.get(expected, expected):12} got {', '.join(got)}")
 
-def analyze(name, keys):
-    label = split_label(name)
-    runs, skipped = {}, Counter()
-    for run in saved_runs():
-        decisions, criteria = collect(keys, run)
-        skipped[run] = sum(d["status"] != "current" for d in decisions)
-        decisions = [d for d in decisions if d["status"] == "current" and d.get("predicted_decision")]
-        if decisions:
-            runs[run] = (decisions, [c for c in criteria if c["status"] == "current"])
+def analyze(name, keys, version=None, first=False):
+    label = split_label(name) + (" before the second check" if first else "")
+    runs, skipped = collect_runs(keys, version, first)
     skip_text = ", ".join(f"run {run}: {n}" for run, n in skipped.items() if n and run in runs)
     print(f"\n==== {label}: {len(runs)} run(s)" + (f" (cases skipped, not current: {skip_text})" if skip_text else ""))
     if not runs:
@@ -171,6 +170,7 @@ def analyze(name, keys):
     print_matrix(f"Criteria verdicts{pooled}", *criterion_matrix)
     print(f"\n  False approvals (the costly errors){pooled}: {false_approvals(decision_pairs)} decisions 'covered', "
           f"{false_approvals(criterion_pairs)} criteria 'met'")
+    print_intervals(runs)
 
     fig, axes = plt.subplots(1, 3, figsize=(15, 4.8), facecolor=SURFACE,
                              gridspec_kw={"width_ratios": [1, 1.25, 1.1]})
@@ -181,10 +181,11 @@ def analyze(name, keys):
     plot_matrix(axes[1], f"Criteria verdicts ({len(criteria)})", *criterion_matrix)
     plot_criterion_accuracy(axes[2], criteria)
     runs_text = f", {len(runs)} runs pooled" if len(runs) > 1 else ""
-    fig.suptitle(f"{label}, {results_path.parent.name} ({results_path.name}){runs_text}", x=0.01, ha="left", fontsize=13, color=INK)
+    folder = version_path(version)
+    fig.suptitle(f"{label}, {folder.parent.name} ({folder.name}){runs_text}", x=0.01, ha="left", fontsize=13, color=INK)
     fig.tight_layout()
-    figures_path.mkdir(parents=True, exist_ok=True)
-    out = figures_path / f"{name}.png"
+    (folder / "figures").mkdir(parents=True, exist_ok=True)
+    out = folder / "figures" / f"{name}{'_first_review' if first else ''}.png"
     fig.savefig(out, dpi=150, facecolor=SURFACE)
     plt.close(fig)
     print(f"  Saved {out}")
@@ -193,6 +194,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Confusion matrices and charts from saved eval results, per checklist.")
     parser.add_argument("case_ids", nargs="*", help="cases to include, e.g. case_030 (default: all)")
     parser.add_argument("--checklist", help="only cases scored against this checklist, e.g. L38307")
+    parser.add_argument("--version", help="an earlier pipeline version's results, e.g. two-call (default: current)")
+    parser.add_argument("--first-review", action="store_true",
+                        help="score each result as it stood before the second check (the verifier)")
     args = parser.parse_args()
 
     by_checklist = {}
@@ -203,4 +207,10 @@ if __name__ == "__main__":
             raise SystemExit(f"No cases use checklist {args.checklist} (found: {', '.join(by_checklist)})")
         by_checklist = {args.checklist: by_checklist[args.checklist]}
     for name, keys in by_checklist.items():
-        analyze(name, keys)
+        analyze(name, keys, args.version, args.first_review)
+    if len(by_checklist) > 1:
+        print("\n==== All checklists together")
+        runs, _ = collect_runs([key for keys in by_checklist.values() for key in keys], args.version,
+                              args.first_review)
+        if runs:
+            print_intervals(runs)

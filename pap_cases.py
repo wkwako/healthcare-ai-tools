@@ -53,8 +53,18 @@ def expected_verdicts(order, diagnosis, visit, ahi, events, test_type, symptoms,
     elif ahi is None:
         verdicts["I.B"] = ("insufficient information", "A sleep study is recorded, but no AHI or RDI is.")
     elif ahi >= 15:
-        verdicts["I.B"] = ("met", f"Path 1: {index} {ahi} (>= 15) with {events} events (>= 30).") if events >= 30 else \
-                          ("not met", f"{index} {ahi} but only {events} events over a short recording; path 1 needs at least 30.")
+        #the policy's rule for recordings under 2 hours says ">=30 events without symptoms or >=10 events with
+        #symptoms", which can be read as letting a patient with symptoms qualify on 10 events even with an AHI of 15
+        #or more; it's ambiguous, so the key says insufficient rather than picking a reading
+        if events >= 30:
+            verdicts["I.B"] = ("met", f"Path 1: {index} {ahi} (>= 15) with {events} events (>= 30).")
+        elif symptoms and events >= 10:
+            verdicts["I.B"] = ("insufficient information",
+                               f"{index} {ahi} with only {events} events over a short recording, under path 1's 30, but "
+                               f"with documented {symptoms}; the policy's short-recording rule (\">=10 events with "
+                               "symptoms\") is ambiguous for an index of 15 or more.")
+        else:
+            verdicts["I.B"] = ("not met", f"{index} {ahi} but only {events} events over a short recording; path 1 needs at least 30.")
     elif ahi >= 5:
         if events < 10:
             verdicts["I.B"] = ("not met", f"{index} {ahi} but only {events} events; path 2 needs at least 10.")

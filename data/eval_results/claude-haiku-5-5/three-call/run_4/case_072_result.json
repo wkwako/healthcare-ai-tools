@@ -1,0 +1,29 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "none",
+  "selection_reason": "The order (CPT 64582, hypoglossal nerve stimulator) matches the topic of L38398, L38307 and L38528, and the clinical data fit several HGNS criteria: AHI 32, BMI 29.5, CPAP intolerance, central apneas 8%, and no complete concentric palatal collapse on DISE. However, the patient is 19 years old. My understanding is that these LCDs, like the FDA labeling for the device, limit HGNS to patients aged 22 or older. The candidate passages shown do not include the criteria section, so this rests on that understanding rather than on quoted text, and the age criterion should be verified against the full LCD before relying on this result.",
+  "decision": "insufficient information",
+  "criteria": [],
+  "administrative": [],
+  "decision_explanation": "None of the retrieved policies covers this order.",
+  "summary_sha256": "0635abb48e78cf295c4d088e4e1f79d51030435e6c27c4ab93e571d3f019c924",
+  "pipeline_sha256": "e836b83456efd17dca2dcb0993fbad820a9fbfbe8fc49df8833a9628f4acadcb"
+}

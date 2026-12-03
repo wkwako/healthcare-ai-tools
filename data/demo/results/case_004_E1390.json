@@ -19,10 +19,11 @@
     }
   ],
   "selected_policy": "none",
-  "selection_reason": "The order is for E1390, an oxygen concentrator. The patient has no qualifying blood gas result: the sleep study showed nadir SpO2 83% with AHI 14 and the sleep-apnea diagnosis is treated with CPAP (E0601), not oxygen. The oxygen LCD L33797 requires awake or sleep qualifying blood gas values that are not documented here, and the PAP LCD L33718 and RAD LCD L33800 govern the ordered CPAP and do not cover oxygen concentrators. No candidate covers E1390 for this patient.",
+  "selection_reason": "The order is for E1390, an oxygen concentrator, but the patient's record shows obstructive sleep apnea with AHI 14 and sleep nadir SpO2 83%, and the ordered device is a CPAP (E0601). No oxygen order exists; the sleep study oximetry is not documented as meeting oxygen qualifying criteria (no awake room-air blood gas at or below 88%, no PAP-optimized nocturnal oximetry at or below 88% during PSG with optimal PAP settings). The Oxygen and Oxygen Equipment LCD (L33797) is the only candidate that covers E1390, and the patient does not meet its qualifying criteria, so the order cannot be governed as covered; PAP and respiratory assist device LCDs address the ordered CPAP and do not cover oxygen concentrators.",
   "decision": "insufficient information",
   "criteria": [],
+  "administrative": [],
   "decision_explanation": "None of the retrieved policies covers this order.",
   "summary_sha256": "53af6c197fd892e30b0c58c519fa79e26bb0fdcf39446c5946898dac731b83ee",
-  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+  "pipeline_sha256": "0c8bf59bc5eead451d0dc97ae22048fd17aecc1ab3c633c55e60d815ca11024f"
 }

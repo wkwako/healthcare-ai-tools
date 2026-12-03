@@ -1,0 +1,154 @@
+{
+  "lcd": "L33800",
+  "order": "E0471",
+  "fingerprint": "99065634a314eb05b23104ff39f485e55f50bbd32479a3afed3141e1175f03e2",
+  "criteria": [
+    {
+      "id": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES",
+      "umbrella": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES",
+      "text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea."
+    },
+    {
+      "id": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES - QUALIFYING CLINICAL DISORDER",
+      "umbrella": "INITIAL COVERAGE CRITERIA FOR E0470 AND E0471 DEVICES - QUALIFYING CLINICAL DISORDER",
+      "text": "A RAD (E0470, E0471) is covered for those beneficiaries with one of the following clinical disorders: restrictive thoracic disorders (i.e., neuromuscular diseases or severe thoracic cage abnormalities), CSA or CompSA, hypoventilation syndrome, or chronic respiratory failure (CRF) consequent to chronic obstructive pulmonary disease (COPD)."
+    },
+    {
+      "id": "Restrictive Thoracic Disorders.A",
+      "umbrella": "Restrictive Thoracic Disorders",
+      "text": "An E0470 or E0471 device is covered when criteria A - C are met: there is documentation in the beneficiary's medical record of a neuromuscular disease (for example, amyotrophic lateral sclerosis) or a severe thoracic cage abnormality (for example, post-thoracoplasty for TB)."
+    },
+    {
+      "id": "Restrictive Thoracic Disorders.B",
+      "umbrella": "Restrictive Thoracic Disorders",
+      "text": "An E0470 or E0471 device is covered when criteria A - C are met: one of the following: 1. an arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, is greater than or equal to 45 mm Hg; or 2. sleep oximetry demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours), done while breathing the beneficiary's prescribed FIO2; or 3. for a neuromuscular disease (only), either maximal inspiratory pressure is less than 60 cm H2O, or forced vital capacity is less than 50% predicted."
+    },
+    {
+      "id": "Restrictive Thoracic Disorders.C",
+      "umbrella": "Restrictive Thoracic Disorders",
+      "text": "An E0470 or E0471 device is covered when criteria A - C are met: chronic obstructive pulmonary disease does not contribute significantly to the beneficiary's pulmonary limitation."
+    },
+    {
+      "id": "Central Sleep Apnea or Complex Sleep Apnea.A",
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: the diagnosis of CSA or CompSA. CSA is defined by all of the following: an apnea-hypopnea index (AHI) greater than or equal to 5; the sum total of central apneas plus central hypopneas is greater than 50% of the total apneas and hypopneas; a central apnea-central hypopnea index (CAHI) greater than or equal to 5 per hour; the presence of at least one of the following: sleepiness, difficulty initiating or maintaining sleep, frequent awakenings, or non-restorative sleep, awakening short of breath, snoring, witnessed apneas; and no evidence of daytime or nocturnal hypoventilation. CompSA is defined by all of the following: with use of a positive airway pressure device without backup rate (E0601 or E0470), the PSG shows persistence or emergence of central apneas or central hypopneas when titrated so that obstructive events are effectively treated (obstructive AHI less than 5 per hour); after resolution of obstructive events, the sum total of central apneas plus central hypopneas is greater than 50% of the total apneas and hypopneas; and after resolution of obstructive events, a CAHI greater than or equal to 5 per hour."
+    },
+    {
+      "id": "Central Sleep Apnea or Complex Sleep Apnea.B",
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: significant improvement of the sleep-associated hypoventilation with the use of an E0470 or E0471 device on the settings that will be prescribed for initial use at home, while breathing the beneficiary's prescribed FIO2."
+    },
+    {
+      "id": "Hypoventilation Syndrome.1",
+      "umbrella": "Hypoventilation Syndrome",
+      "text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: a covered E0470 device is being used."
+    },
+    {
+      "id": "Hypoventilation Syndrome.2",
+      "umbrella": "Hypoventilation Syndrome",
+      "text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: spirometry shows an FEV1/FVC greater than or equal to 70%."
+    },
+    {
+      "id": "Hypoventilation Syndrome.3-4",
+      "umbrella": "Hypoventilation Syndrome",
+      "text": "An E0471 device is covered for a beneficiary with hypoventilation syndrome if both criteria A, B, and either criterion C or D are met: either criterion C or D. C: an arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, shows that the beneficiary's PaCO2 worsens greater than or equal to 7 mm Hg compared to the arterial blood gas result performed to qualify the beneficiary for the E0470 device (criterion A under E0470). D: a facility-based PSG or HST demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours) that is not caused by obstructive upper airway events (AHI less than 5) while using an E0470 device."
+    },
+    {
+      "id": "Chronic Respiratory Failure Consequent to COPD",
+      "umbrella": "Chronic Respiratory Failure Consequent to COPD",
+      "text": "A respiratory assist device is covered when the beneficiary meets the initial coverage criteria for either an E0470 or E0471 as described in the Medicare National Coverage Determinations (NCD) Manual (CMS Pub. 100-03) Chapter 1, Part 4, Section 240.9 Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD)."
+    },
+    {
+      "id": "VENTILATORS",
+      "umbrella": "VENTILATORS",
+      "text": "In the event of a claim review, there must be sufficient detailed information in the medical record to justify the treatment selected (ventilator versus bi-level PAP device)."
+    },
+    {
+      "id": "Sleep Tests.1",
+      "umbrella": "Sleep Tests",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: a sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article."
+    },
+    {
+      "id": "Sleep Tests.3",
+      "umbrella": "Sleep Tests",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test results meet the coverage criteria in effect for the date of service of the claim for the RAD device."
+    },
+    {
+      "id": "Sleep Tests.4",
+      "umbrella": "Sleep Tests",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is ordered by the beneficiary's treating practitioner."
+    },
+    {
+      "id": "Beneficiaries Entering Medicare.Qualification Testing",
+      "umbrella": "Beneficiaries Entering Medicare.Qualification Testing",
+      "text": "Qualification Testing: use of testing performed prior to Medicare eligibility is allowed. There must be documentation that the beneficiary had the testing required by the applicable scenario (e.g., oximetry, sleep testing, or spirometry) prior to FFS Medicare enrollment, that meets the current coverage criteria in effect at the time that the beneficiary seeks Medicare coverage of a replacement device and/or accessories."
+    },
+    {
+      "id": "Beneficiaries Entering Medicare.Clinical Evaluation (qualifying condition)",
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary has the qualifying medical condition for the applicable scenario."
+    },
+    {
+      "id": "Beneficiaries Entering Medicare.Clinical Evaluation (testing, date and results)",
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the testing performed, date of the testing used for qualification and results."
+    },
+    {
+      "id": "Beneficiaries Entering Medicare.Clinical Evaluation (continues to use device)",
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary continues to use the device."
+    },
+    {
+      "id": "Beneficiaries Entering Medicare.Clinical Evaluation (benefiting from treatment)",
+      "umbrella": "Beneficiaries Entering Medicare.Clinical Evaluation",
+      "text": "Following enrollment in FFS Medicare, the beneficiary must have an in-person evaluation by their treating practitioner who documents all of the following in the beneficiary's medical record: the beneficiary is benefiting from the treatment."
+    },
+    {
+      "id": "DOCUMENTATION REQUIREMENTS",
+      "umbrella": "DOCUMENTATION REQUIREMENTS",
+      "text": "It is expected that the beneficiary's medical records will reflect the need for the care provided."
+    }
+  ],
+  "administrative": [
+    {
+      "id": "Coverage Principles - Benefit Category",
+      "text": "The item must be eligible for a defined Medicare benefit category."
+    },
+    {
+      "id": "Sleep Tests.2",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is approved by the Food and Drug Administration (FDA) as a diagnostic device."
+    },
+    {
+      "id": "Sleep Tests.5",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: the sleep test is conducted by an entity that qualifies as a Medicare provider of sleep tests and is in compliance with all applicable state regulatory requirements."
+    },
+    {
+      "id": "VENTILATORS - Coding",
+      "text": "Using the HCPCS codes for bi-level PAP devices (E0470, E0471) for a ventilator (E0465, E0466, or E0467) used to provide CPAP or bi-level PAP therapy is incorrect coding; such claims will be denied as incorrect coding."
+    },
+    {
+      "id": "GENERAL - Standard Written Order",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL - Written Order Prior to Delivery",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL - Correct Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL - Proof of Delivery",
+      "text": "Proof of delivery documentation must be maintained by the supplier and made available to the Medicare contractor upon request; services without appropriate proof of delivery shall be denied."
+    },
+    {
+      "id": "GENERAL - Discontinuation of Use",
+      "text": "If there is discontinuation of usage of an E0471 device at any time, the supplier is expected to ascertain this and stop billing for the equipment and related accessories and supplies."
+    },
+    {
+      "id": "REFILL REQUIREMENTS - Recurring Basis Billing",
+      "text": "For DMEPOS items provided on a recurring basis, billing must be based on prospective, not retrospective, use."
+    }
+  ]
+}

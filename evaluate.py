@@ -5,13 +5,15 @@
     python evaluate.py --rejudge case_004  #ignore the saved result and call the model again
     python evaluate.py --runs 5            #judge each case 5 times, to measure run-to-run variance
 
-Each case costs two model calls (~15-20k input tokens, ~20-40 seconds). Results are saved to
+Each case costs two model calls, selection and judging (~1-2 minutes); the criteria list for each policy and order
+is extracted once and reused. Results are saved to
 data/eval_results/<model>/<pipeline version>/, so rerunning rescores saved results instead of paying for new calls. A case is judged again
 automatically if the patient summary the model reads changed since its result was saved (the patient file was rebuilt,
 or summarize_fhir_record changed), or if the model, prompts or output schema did.
 
 Repeat runs are independent samples of the same cases, saved in run_1/, run_2/, ... in that folder, each cached the
-same way. analyze_results.py reports across them. The pipeline version is PIPELINE_VERSION in prior_auth_checker.py;
+same way. analyze_results.py reports across them, and a full evaluation ends with
+confidence intervals over every saved run (see confidence_intervals.py). The pipeline version is PIPELINE_VERSION in prior_auth_checker.py;
 renaming it starts a new, empty folder, so the previous version's results stay to compare against.
 
 Each model call's tokens and time are logged to the llm_calls table of the monitoring database (see monitoring.py),
@@ -28,6 +30,7 @@ from collections import Counter
 from functools import cache
 from pathlib import Path
 
+import anthropic
 import prior_auth_checker
 from prior_auth_checker import summarize_fhir_record, judge_criteria
 
@@ -57,9 +60,13 @@ def summary_fingerprint(path):
     return hashlib.sha256(summary.encode("utf-8")).hexdigest()
 
 def pipeline_fingerprint():
-    """Changes whenever the model, prompts or output schema change, since any of those can change a verdict"""
+    """Changes whenever the model, prompts or output schemas change, since any of those can change a verdict. The
+    judge's schema is built per criteria list, so its shape is fingerprinted with a placeholder id."""
     p = prior_auth_checker
-    parts = [p.MODEL, p.SYNTHETIC_DATA_NOTE, p.SELECT_SYSTEM, p.JUDGE_SYSTEM, json.dumps(p.JUDGE_SCHEMA, sort_keys=True)]
+    parts = [p.MODEL, p.SYNTHETIC_DATA_NOTE, p.SELECT_SYSTEM, p.EXTRACT_SYSTEM, json.dumps(p.EXTRACT_SCHEMA, sort_keys=True),
+             p.JUDGE_SYSTEM, json.dumps(p.judge_schema(["criterion id"]), sort_keys=True),
+             p.VERIFY_SYSTEM, json.dumps(p.verify_schema(["criterion id"]), sort_keys=True),
+             f"second check {p.SECOND_CHECK}"]
     return hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()
 
 def is_current(result, key):
@@ -67,13 +74,17 @@ def is_current(result, key):
     return (result.get("summary_sha256") == summary_fingerprint(cases_path / key["patient_file"])
             and result.get("pipeline_sha256") == pipeline_fingerprint())
 
-def run_path(run=1):
-    """Where a run's results are saved: run_1/, run_2/, ... in results_path"""
-    return results_path / f"run_{run}"
+def version_path(version=None):
+    """A pipeline version's results folder: the current version's (results_path), or an earlier one's by name"""
+    return results_path.parent / version if version else results_path
 
-def saved_runs():
+def run_path(run=1, version=None):
+    """Where a run's results are saved: run_1/, run_2/, ... in the version's folder"""
+    return version_path(version) / f"run_{run}"
+
+def saved_runs(version=None):
     """The run numbers that have a results folder"""
-    return sorted(int(p.name.removeprefix("run_")) for p in results_path.glob("run_*") if p.is_dir())
+    return sorted(int(p.name.removeprefix("run_")) for p in version_path(version).glob("run_*") if p.is_dir())
 
 def get_result(key, rejudge=False, run=1):
     """The tool's result for a case in a given run: the saved one, or a new judge_criteria() run (which is then
@@ -108,6 +119,15 @@ def matching_id(label, ids):
     starts = [i for i in ids if label == criterion_label(i) or label.startswith(criterion_label(i) + " ")]
     return max(starts, key=len) if starts else label
 
+def key_criterion(criterion, ids):
+    """The checklist ID a judged criterion is scored as: its own label's, or else its umbrella's, the requirement a
+    split criterion came from (e.g. "Limitations.3" for "Limitations.3 (pregnancy)"). Its own label comes first, since
+    the model may give items the key lists separately (Sleep Tests.1, .3, .4) a shared umbrella ("Sleep Tests")."""
+    label = matching_id(criterion["criterion"], ids)
+    if label in ids or "umbrella" not in criterion:
+        return label
+    return matching_id(criterion["umbrella"], ids)
+
 #when the model splits one criterion into several items (e.g. one per listed contraindication), the combined verdict
 #is the first of these any item has: one "not met" fails the criterion, and it's only "met" if every item is
 MERGE_ORDER = ["not met", "insufficient information", "met", "not applicable"]
@@ -118,10 +138,16 @@ def merge_criteria(items):
     return {"criterion": items[0]["criterion"], "verdict": next(v for v in MERGE_ORDER if v in verdicts),
             "evidence_ids": [e for c in items for e in c.get("evidence_ids", [])]}
 
+def first_review(result):
+    """A result as it stood before the second check (prior_auth_checker.verify_covered), so one run can be scored
+    both with and without it. Results without a second check come back unchanged."""
+    criteria = [c | {"verdict": c.get("first_verdict", c["verdict"])} for c in result.get("criteria", [])]
+    return result | {"criteria": criteria, "decision": result.get("first_decision", result.get("decision"))}
+
 def score_against_answer_key(result, key):
     """Compares judge_criteria()'s result with a test case's answer key.
     Policy: correct if the selected LCD is one of the key's accepted policies (any contractor's version counts).
-    Criteria: each answer-key criterion is matched to the model's by label; a criterion the model left out counts
+    Criteria: each answer-key criterion is matched to the model's by label (see key_criterion); a criterion the model left out counts
     as wrong, except one that only restates another criterion the model did judge (reported, not scored). Items the
     model split one criterion into are merged first (see merge_criteria).
     Evidence: how many of the key's evidence resources the model cited, and whether it cited at least one.
@@ -137,7 +163,7 @@ def score_against_answer_key(result, key):
 
     grouped = {}
     for c in result["criteria"]:
-        grouped.setdefault(matching_id(c["criterion"], key["criteria"]), []).append(c)
+        grouped.setdefault(key_criterion(c, key["criteria"]), []).append(c)
     by_label = {label: items[0] if len(items) == 1 else merge_criteria(items) for label, items in grouped.items()}
     judged = set(by_label)
     criteria, omitted_restatements = [], []
@@ -221,15 +247,33 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     keys = load_answer_keys(args.case_ids)
+    failed = []
     for run in range(1, args.runs + 1):
         if args.runs > 1:
             print(f"\n==== RUN {run} ====")
         scores = []
         for key in keys:
-            score = score_against_answer_key(get_result(key, args.rejudge, run), key)
+            #a refused, cut-off or failed call skips the case rather than ending the evaluation; it has no saved
+            #result, so rerunning the same command judges it again
+            try:
+                result = get_result(key, args.rejudge, run)
+            except (RuntimeError, anthropic.APIError) as error:
+                print(f"{key['case_id']}  FAILED, skipped: {error}")
+                failed.append(f"run {run} {key['case_id']}")
+                continue
+            score = score_against_answer_key(result, key)
             print_case(score)
             scores.append(score)
         print_summary(scores)
+    if failed:
+        print(f"\n{len(failed)} case(s) failed and have no result; run the same command again to retry them: "
+              + ", ".join(failed))
+    if not args.case_ids:
+        #here rather than at the top, since collect_results imports this module
+        from collect_results import collect_runs
+        from confidence_intervals import print_intervals
+        runs, _ = collect_runs(keys)
+        print_intervals(runs)
 
 # python evaluate.py                     # every case
 # python evaluate.py case_001 case_004   # just these

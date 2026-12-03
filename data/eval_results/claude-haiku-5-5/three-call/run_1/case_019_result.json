@@ -1,0 +1,71 @@
+{
+  "order": "E0471",
+  "order_description": "Respiratory assist device, bi-level pressure capability, with back-up rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 38310,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "Noridian Healthcare Solutions, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for an E0471 bi-level device with backup rate, and the patient's only documented diagnosis is moderate obstructive sleep apnea (AHI 22). L33718 governs PAP devices for OSA and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0471 for restrictive thoracic disorders, CSA/CompSA, hypoventilation syndrome, or COPD-related chronic respiratory failure, and the record documents none of these. The nocturnal desaturation to 78% occurred with obstructive events, not a documented hypoventilation syndrome, so L33800 does not support coverage here.",
+  "administrative": [
+    {
+      "id": "GENERAL.SWO",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL.WOPD",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL.Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL.POD",
+      "text": "Proof of delivery (POD) documentation must be maintained in supplier files and made available upon request; all services without appropriate proof of delivery will be denied."
+    },
+    {
+      "id": "REFILL REQUIREMENTS",
+      "text": "For all DMEPOS items that are provided on a recurring basis, suppliers must have contact with the beneficiary or caregiver/designee and document an affirmative response prior to dispensing a new supply; suppliers must not deliver refills without a refill request and an affirmative response from a beneficiary."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "INITIAL COVERAGE",
+      "policy_text": "The primary diagnosis is not obstructive sleep apnea. A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA.",
+      "criterion": "INITIAL COVERAGE",
+      "verdict": "not met",
+      "evidence": [
+        "R38",
+        "R191",
+        "R53",
+        "R183"
+      ],
+      "explanation": "The criterion requires that the primary diagnosis not be obstructive sleep apnea, and that E0471 is not reasonable and necessary if it is. The record lists obstructive sleep apnea as an active condition (R38), and the 2026-11-01 visit assessment is 'Obstructive sleep apnea' with an order for E0471 (R191). The polysomnography report confirms moderate OSA (R183), and the active E0471 order (R53) is tied to it. The primary diagnosis is OSA, so the criterion is not met.",
+      "evidence_ids": [
+        "c5dc36c2-d41e-486b-9383-462946978d0a",
+        "dd0555a2-094d-4eee-a2ce-05a238af7ee1",
+        "7c17f9ef-a2db-4250-b99e-97d01dc09a65",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "The only listed criterion is not met because the primary diagnosis is obstructive sleep apnea, for which E0471 is not reasonable and necessary under this LCD.",
+  "summary_sha256": "995c89c8e63a7eab194eeb943373ae186ce46a5d40780690c703bd4299293f49",
+  "pipeline_sha256": "e836b83456efd17dca2dcb0993fbad820a9fbfbe8fc49df8833a9628f4acadcb"
+}

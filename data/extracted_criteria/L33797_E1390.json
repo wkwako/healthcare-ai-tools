@@ -1,0 +1,285 @@
+{
+  "lcd": "L33797",
+  "order": "E1390",
+  "fingerprint": "8b46b167abed64dab090821218667977aee531a7fc09da42d90e2151073f10b9",
+  "criteria": [
+    {
+      "id": "Initial Coverage Groups I and II.1",
+      "umbrella": "Initial Coverage Groups I and II",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The treating practitioner has ordered and evaluated the results of a qualifying blood gas study performed at the time of need"
+    },
+    {
+      "id": "Initial Coverage Groups I and II.2",
+      "umbrella": "Initial Coverage Groups I and II",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The beneficiary's blood gas study meets the criteria stated below"
+    },
+    {
+      "id": "Initial Coverage Groups I and II.3",
+      "umbrella": "Initial Coverage Groups I and II",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The qualifying blood gas study was performed by a treating practitioner or by a qualified provider or supplier of laboratory services"
+    },
+    {
+      "id": "Initial Coverage Groups I and II.4",
+      "umbrella": "Initial Coverage Groups I and II",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for Groups I and II if all of the following conditions are met: The provision of oxygen and oxygen equipment in the home setting will improve the beneficiary's condition"
+    },
+    {
+      "id": "Measurement Variation Documentation",
+      "umbrella": "Measurement Variation Documentation",
+      "text": "When applicable, the beneficiary's medical record must have documentation that describes any concerns for variations in oxygen measurements that may result from such factors as the patient's age, the patient's skin pigmentation, the altitude level, or a decrease in oxygen carrying capacity."
+    },
+    {
+      "id": "Group I",
+      "umbrella": "Group I",
+      "text": "Group I criteria include any of the following: an arterial PO2 at or below 55 mm Hg or an arterial oxygen saturation at or below 88 percent taken at rest (awake) while breathing room air; or an arterial PO2 at or below 55 mm Hg, or an arterial oxygen saturation at or below 88 percent, taken during sleep for a beneficiary who demonstrates an arterial PO2 at or above 56 mm Hg or an arterial oxygen saturation at or above 89 percent while awake; or a decrease in arterial PO2 more than 10 mm Hg, or a decrease in arterial oxygen saturation more than 5 percent from baseline saturation, taken during sleep and associated with symptoms of hypoxemia such as impairment of cognitive processes and nocturnal restlessness or insomnia (not all inclusive); or an arterial PO2 at or below 55 mm Hg or an arterial oxygen saturation at or below 88 percent, taken during exercise for a beneficiary who demonstrates an arterial PO2 at or above 56 mm Hg or an arterial oxygen saturation at or above 89 percent during the day while at rest."
+    },
+    {
+      "id": "Group II.A",
+      "umbrella": "Group II criteria",
+      "text": "Group II criteria include all of the following: An arterial PO2 of 56-59 mm Hg or an arterial blood oxygen saturation of 89 percent"
+    },
+    {
+      "id": "Group II.B",
+      "umbrella": "Group II criteria",
+      "text": "Group II criteria include all of the following: Any of the following: Dependent edema suggesting congestive heart failure; or pulmonary hypertension or cor pulmonale, determined by measurement of pulmonary artery pressure, gated blood pool scan, echocardiogram, or P pulmonale on EKG (P wave greater than 3 mm in standard leads II, III, or AVF); or erythrocythemia with a hematocrit greater than 56 percent"
+    },
+    {
+      "id": "Group III.1",
+      "umbrella": "Group III criteria",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for beneficiaries in Group III, if all of the following conditions are met: Absence of hypoxemia defined in Group I and Group II above"
+    },
+    {
+      "id": "Group III.2",
+      "umbrella": "Group III criteria",
+      "text": "Initial coverage of home oxygen therapy and oxygen equipment is reasonable and necessary for beneficiaries in Group III, if all of the following conditions are met: A medical condition with distinct physiologic, cognitive, and/or functional symptoms documented in high-quality, peer-reviewed literature to be improved by oxygen therapy, such as cluster headaches (not all inclusive)"
+    },
+    {
+      "id": "Group IV.1",
+      "umbrella": "Group IV criteria",
+      "text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have angina pectoris in the absence of hypoxemia"
+    },
+    {
+      "id": "Group IV.2",
+      "umbrella": "Group IV criteria",
+      "text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have dyspnea without cor pulmonale or evidence of hypoxemia"
+    },
+    {
+      "id": "Group IV.3",
+      "umbrella": "Group IV criteria",
+      "text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have severe peripheral vascular disease resulting in clinically evident desaturation in one or more extremities but in the absence of systemic hypoxemia"
+    },
+    {
+      "id": "Group IV.4",
+      "umbrella": "Group IV criteria",
+      "text": "Oxygen therapy and oxygen equipment will be denied if any of the following conditions are present. The patient does not have terminal illness that affects the ability to breathe"
+    },
+    {
+      "id": "Testing Specifications General (in-person)",
+      "umbrella": "Testing Specifications General",
+      "text": "All oxygen qualification testing must be performed in-person by a treating practitioner or other medical professional qualified to conduct oximetry testing. With the exception of overnight oximetry, unsupervised or remotely supervised home testing does not qualify."
+    },
+    {
+      "id": "Exercise Testing (rest without oxygen)",
+      "umbrella": "Exercise Testing",
+      "text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing at rest without oxygen"
+    },
+    {
+      "id": "Exercise Testing (exercise without oxygen)",
+      "umbrella": "Exercise Testing",
+      "text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing during exercise without oxygen"
+    },
+    {
+      "id": "Exercise Testing (exercise with oxygen)",
+      "umbrella": "Exercise Testing",
+      "text": "When oxygen therapy and oxygen equipment is covered based on an oximetry study obtained during exercise, there must be documentation of three (3) oximetry studies in the beneficiary's medical record: Testing during exercise with oxygen applied to demonstrate the improvement of the hypoxemia"
+    },
+    {
+      "id": "Exercise Testing (same session)",
+      "umbrella": "Exercise Testing",
+      "text": "All 3 tests must be performed within the same testing session."
+    },
+    {
+      "id": "Exercise Testing (in-person)",
+      "umbrella": "Exercise Testing",
+      "text": "Exercise testing must be performed in-person by a treating practitioner or other medical professional qualified to conduct exercise oximetry testing."
+    },
+    {
+      "id": "Exercise Testing (recovery testing excluded)",
+      "umbrella": "Exercise Testing",
+      "text": "Oximetry obtained after exercise while resting, sometimes referred to as recovery testing, is not part of the 3 required test elements and is not valid for determining eligibility for oxygen therapy and oxygen equipment coverage."
+    },
+    {
+      "id": "Overnight Oximetry Studies",
+      "umbrella": "Overnight Oximetry Studies",
+      "text": "For purposes of meeting criterion 3 described in Group I above there must be a minimum of 2 hours test time recorded for sleep oximetry. The result must reach a qualifying test value."
+    },
+    {
+      "id": "Home Overnight Oximeter Device",
+      "umbrella": "Home Overnight Oximeter Device",
+      "text": "For home overnight oximetry studies, the oximeter provided to the beneficiary must be tamper-proof and must have the capability to download data that allows documentation of the duration of oxygen desaturation below a specified value."
+    },
+    {
+      "id": "Home Testing Exclusion",
+      "umbrella": "Home Testing Exclusion",
+      "text": "Overnight oximetry performed as part of home sleep testing or as part of any other home testing is not considered eligible for qualification for reimbursement of home oxygen and oxygen equipment."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (practitioner contacted IDTF)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The beneficiary's treating practitioner has contacted the IDTF to order an overnight pulse oximetry test before the test is performed."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (written instructions and IDTF access)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The IDTF must provide clear written instructions to the beneficiary on proper operation of the test equipment and must include access to the IDTF in order to address other concerns that may arise."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier does not create written instructions)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not create the written instruction for the beneficiary."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier gives no verbal instructions)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not provide verbal instructions."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier does not answer questions)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not answer questions from the beneficiary."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier does not apply equipment)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not apply or demonstrate the application of the testing equipment to the beneficiary."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier does not otherwise participate)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not otherwise participate in the conduct of the test."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (sealed tamper-proof unit)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The test unit is sealed and tamper-proof such that test results cannot be accessed by anyone other than the IDTF."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (supplier does not access results)",
+      "umbrella": "Home Overnight Oximetry Self-Administered",
+      "text": "The DME supplier does not access or manipulate the test results in any form."
+    },
+    {
+      "id": "Home Oximetry While Awake",
+      "umbrella": "Home Oximetry While Awake",
+      "text": "Oximetry test results obtained through a similar process as described for home overnight oximetry while the beneficiary is awake, either at rest or with exercise, may not be used for purposes of qualifying the beneficiary for home oxygen therapy and oxygen equipment."
+    },
+    {
+      "id": "Obstructive Sleep Apnea (OSA) Treatment",
+      "umbrella": "Obstructive Sleep Apnea (OSA) Polysomnography",
+      "text": "In the case of OSA, the OSA must be appropriately and sufficiently treated before oxygen saturation results obtained during sleep testing are considered qualifying for oxygen therapy and oxygen equipment."
+    },
+    {
+      "id": "OSA Titration PSG (minimum 2 hours)",
+      "umbrella": "OSA Titration PSG",
+      "text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: The titration is conducted over a minimum of two (2) hours"
+    },
+    {
+      "id": "OSA Titration PSG (AHI/RDI reduction)",
+      "umbrella": "OSA Titration PSG",
+      "text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: During titration, the AHI/RDI is reduced to less than or equal to an average of ten (10) events per hour; or, if the initial AHI/RDI was less than an average of ten (10) events per hour, the titration demonstrates further reduction in the AHI/RDI"
+    },
+    {
+      "id": "OSA Titration PSG (optimal PAP settings)",
+      "umbrella": "OSA Titration PSG",
+      "text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: Nocturnal oximetry conducted for the purpose of oxygen therapy and oxygen equipment reimbursement qualification may only be performed after optimal PAP settings have been determined and the beneficiary is using the PAP device at those settings"
+    },
+    {
+      "id": "OSA Titration PSG (saturation at or below 88%)",
+      "umbrella": "OSA Titration PSG",
+      "text": "For beneficiaries with OSA, a qualifying oxygen saturation test may only occur during a titration polysomnographic study. The titration PSG is one in which all of the following criteria are met: The nocturnal oximetry conducted during the PSG demonstrates an oxygen saturation of 88% or less"
+    },
+    {
+      "id": "Simultaneous Use with PAP",
+      "umbrella": "Simultaneous Use with PAP",
+      "text": "To be considered for simultaneous coverage with PAP therapy, all requirements in the Coverage Indications, Limitations and/or Medical Necessity sections of both the Oxygen and Oxygen Equipment LCD and the Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea LCD must be met."
+    },
+    {
+      "id": "Sleep Testing Qualification Limit",
+      "umbrella": "Sleep Testing Qualification Limit",
+      "text": "Beneficiaries that qualify for oxygen therapy and oxygen equipment based on testing conducted only during the course of a sleep test are eligible only for reimbursement of stationary equipment."
+    },
+    {
+      "id": "Liter Flow Greater Than 4 LPM",
+      "umbrella": "Liter Flow Greater Than 4 LPM",
+      "text": "For Group I or II, coverage greater than 4 LPM requires a qualifying blood gas study performed while the beneficiary is on 4 or more LPM."
+    },
+    {
+      "id": "Miscellaneous (emergency or stand-by oxygen)",
+      "umbrella": "Miscellaneous (emergency or stand-by oxygen)",
+      "text": "The system is not an emergency or stand-by oxygen system for a beneficiary who is not regularly using oxygen."
+    },
+    {
+      "id": "Documentation Requirements",
+      "umbrella": "Documentation Requirements",
+      "text": "It is expected that the beneficiary's medical records will reflect the need for the care provided."
+    }
+  ],
+  "administrative": [
+    {
+      "id": "General Eligibility",
+      "text": "The item must be eligible for a defined Medicare benefit category."
+    },
+    {
+      "id": "Testing Specifications General (Medicare coverage)",
+      "text": "The qualifying blood gas study must comply with the Fiscal Intermediary, Local Carrier, or A/B Medicare Administrative Contractor policy on the standards for conducting the test and is covered under Medicare Part A or Part B."
+    },
+    {
+      "id": "Testing Specifications General (qualified provider)",
+      "text": "The test must be performed by a provider who is qualified to bill Medicare for the test, i.e., a Part A provider, a laboratory, an Independent Diagnostic Testing Facility, or a treating practitioner."
+    },
+    {
+      "id": "Testing Specifications General (supplier-performed studies)",
+      "text": "Blood gas studies performed by a supplier are not acceptable."
+    },
+    {
+      "id": "Testing Specifications General (supplier payment)",
+      "text": "The qualifying blood gas study may not be paid for by any supplier."
+    },
+    {
+      "id": "Exercise Testing (results available on request)",
+      "text": "All 3 test results must be available upon request."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (Medicare-approved IDTF)",
+      "text": "The test is performed under the direction and/or instruction of a Medicare-approved Independent Diagnostic Testing Facility."
+    },
+    {
+      "id": "Home Overnight Oximetry Self-Administered (IDTF sends results)",
+      "text": "The IDTF must send the test results to the treating practitioner."
+    },
+    {
+      "id": "Standard Written Order",
+      "text": "A Standard Written Order must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "Written Order Prior to Delivery",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery, the supplier must have received a signed Standard Written Order before the item is delivered to a beneficiary."
+    },
+    {
+      "id": "Correct Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "Proof of Delivery",
+      "text": "Suppliers must maintain proof of delivery documentation in their files and make it available to the Medicare contractor upon request."
+    },
+    {
+      "id": "Bundled Oxygen Payment",
+      "text": "Oxygen reimbursement is a bundled payment. All options, supplies and accessories are considered included in the monthly rental payment for oxygen equipment."
+    },
+    {
+      "id": "Recurring Billing (prospective use)",
+      "text": "For DMEPOS items and supplies provided on a recurring basis, billing must be based on prospective, not retrospective use."
+    }
+  ]
+}

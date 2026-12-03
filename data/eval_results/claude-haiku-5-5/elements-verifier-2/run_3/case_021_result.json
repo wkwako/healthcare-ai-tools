@@ -1,0 +1,435 @@
+{
+  "order": "E0470",
+  "order_description": "Respiratory assist device, bi-level pressure capability, without backup rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    }
+  ],
+  "selected_policy": "L33800",
+  "selection_reason": "The order is for an E0470 bi-level device without backup rate, and the 2026-12-07 note attributes nocturnal hypoxemia to COPD with no significant obstructive sleep apnea (AHI 2, SpO2 nadir 88%). L33800 (Respiratory Assist Devices) covers E0470 for chronic respiratory failure consequent to COPD and for nocturnal hypoxemia not caused by obstructive events (AHI under 5), so it governs. L33718 applies to OSA treatment, which this patient does not have, and L33405 covers polysomnography rather than device coverage. The record does not document the 5-minute duration of desaturation at 88% or spirometry/ABG results required by L33800, so those criteria are not confirmed by the record.",
+  "administrative": [
+    {
+      "id": "Sleep Tests.2",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: A sleep test that is approved by the Food and Drug Administration (FDA) as a diagnostic device."
+    },
+    {
+      "id": "Sleep Tests.5",
+      "text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: The sleep test is conducted by an entity that qualifies as a Medicare provider of sleep tests and is in compliance with all applicable state regulatory requirements."
+    },
+    {
+      "id": "Ventilators (not billed as E0470)",
+      "text": "The device billed under E0470 is not a ventilator. Ventilators (E0465, E0466, E0467) used to provide CPAP or bi-level PAP therapy are not billed under the CPAP or bi-level PAP device codes; claims for ventilators billed under E0470 will be denied as incorrect coding."
+    },
+    {
+      "id": "General (standard written order)",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted. If the supplier bills for an item addressed in this policy without first receiving a completed SWO, the claim shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "General (written order prior to delivery)",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary. If a supplier delivers a DMEPOS item without first receiving a WOPD, the claim shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "General (correct coding)",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles. Claims that do not meet coding guidelines shall be denied as not reasonable and necessary/incorrectly coded."
+    },
+    {
+      "id": "General (proof of delivery)",
+      "text": "Proof of delivery (POD) is a Supplier Standard and DMEPOS suppliers are required to maintain POD documentation in their files. Proof of delivery documentation must be made available to the Medicare contractor upon request. All services that do not have appropriate proof of delivery from the supplier shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "Documentation Requirements (medical record reflects need)",
+      "text": "It is expected that the beneficiary's medical records will reflect the need for the care provided. The beneficiary's medical records include the treating practitioner's office records, hospital records, nursing home records, home health agency records, records from other healthcare professionals and test reports. This documentation must be available upon request."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "Initial Coverage Criteria for E0470 and E0471 Devices (symptoms)",
+      "policy_text": "For an E0470 or an E0471 RAD to be covered, the treating practitioner must fully document in the beneficiary's medical record symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, dyspnea.",
+      "criterion": "Initial Coverage Criteria for E0470 and E0471 Devices (symptoms)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Treating practitioner fully documents symptoms characteristic of sleep-associated hypoventilation, such as daytime hypersomnolence, excessive fatigue, morning headache, cognitive dysfunction, or dyspnea",
+          "record": "Dr. Paucek documents dozing off while reading and watching television and an Epworth Sleepiness Scale score of 11 on 2026-11-03, which is daytime hypersomnolence. No morning headache, cognitive dysfunction, or dyspnea is documented.",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R98",
+        "R144"
+      ],
+      "explanation": "The treating practitioner documented daytime hypersomnolence (dozing off during quiet activities and an Epworth score of 11), which is a listed symptom characteristic of sleep-associated hypoventilation.",
+      "evidence_ids": [
+        "d938fcd8-edd8-4dc1-a6d7-aadc7b6e12d9",
+        "b71cd306-a3dd-45cd-97f5-d8eed7f1c2ad"
+      ]
+    },
+    {
+      "umbrella": "Initial Coverage Criteria for E0470 and E0471 Devices (qualifying disorder)",
+      "policy_text": "A RAD (E0470, E0471) is covered for those beneficiaries with one of the following clinical disorders: restrictive thoracic disorders (i.e., neuromuscular diseases or severe thoracic cage abnormalities), CSA or CompSA, hypoventilation syndrome, or chronic respiratory failure (CRF) consequent to chronic obstructive pulmonary disease (COPD).",
+      "criterion": "Initial Coverage Criteria for E0470 and E0471 Devices (qualifying disorder)",
+      "elements": [
+        {
+          "alternative": "restrictive thoracic disorder",
+          "requirement": "Neuromuscular disease or severe thoracic cage abnormality documented",
+          "record": "No neuromuscular disease or thoracic cage abnormality is recorded.",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "CSA or CompSA",
+          "requirement": "Diagnosis of CSA or CompSA documented",
+          "record": "PSG reports AHI 2 events/hour with no significant obstructive sleep apnea; no CSA or CompSA diagnosis is documented.",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "hypoventilation syndrome",
+          "requirement": "Hypoventilation syndrome documented with qualifying tests",
+          "record": "No hypoventilation syndrome diagnosis or qualifying arterial blood gas or spirometry result is documented.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "CRF consequent to COPD",
+          "requirement": "Chronic respiratory failure consequent to COPD documented",
+          "record": "COPD is documented (R48) and the 2026-12-07 note attributes nocturnal hypoxemia to COPD, but chronic respiratory failure is not explicitly diagnosed.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48",
+        "R145"
+      ],
+      "explanation": "None of the listed disorders is clearly established. The patient has COPD and nocturnal hypoxemia attributed to it, but the record does not document a diagnosis of chronic respiratory failure consequent to COPD. The CRF criteria in NCD 240.9 are not reproduced in the policy text provided, so this cannot be confirmed.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a"
+      ]
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A – C are met. A. There is documentation in the beneficiary's medical record of a neuromuscular disease (for example, amyotrophic lateral sclerosis) or a severe thoracic cage abnormality (for example, post-thoracoplasty for TB).",
+      "criterion": "Restrictive Thoracic Disorders.A (neuromuscular disease or severe thoracic cage abnormality)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Documentation of a neuromuscular disease or a severe thoracic cage abnormality",
+          "record": "The problem list and notes contain no neuromuscular disease or thoracic cage abnormality. The documented pulmonary diagnosis is COPD (R48).",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R48"
+      ],
+      "explanation": "The record documents no neuromuscular disease and no severe thoracic cage abnormality, so the restrictive thoracic pathway's first requirement is not satisfied.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4"
+      ]
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A – C are met. B. One of the following: an arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2 is greater than or equal to 45 mm Hg; or sleep oximetry demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours), done while breathing the beneficiary's prescribed recommended FIO2; or for a neuromuscular disease (only), either maximal inspiratory pressure is less than 60 cm H20, or forced vital capacity is less than 50% predicted.",
+      "criterion": "Restrictive Thoracic Disorders.B (qualifying PaCO2, sleep oximetry, or neuromuscular strength test)",
+      "elements": [
+        {
+          "alternative": "1",
+          "requirement": "Awake arterial blood gas PaCO2 of 45 mm Hg or greater on prescribed FIO2",
+          "record": "No arterial blood gas PaCO2 is recorded.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "2",
+          "requirement": "Sleep oximetry shows SpO2 of 88% or less for 5 minutes or more of nocturnal recording time (minimum 2 hours), on prescribed FIO2",
+          "record": "Oxygen saturation nadir during sleep was 88% over 6.5 hours of total sleep time. The duration at 88% or less is not reported, and the prescribed FIO2 is not documented.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "3",
+          "requirement": "Neuromuscular disease required, with maximal inspiratory pressure below 60 cm H2O or FVC below 50% predicted",
+          "record": "No neuromuscular disease is documented, and no maximal inspiratory pressure or FVC result is recorded.",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R116",
+        "R136",
+        "R139"
+      ],
+      "explanation": "No PaCO2 or neuromuscular strength test is recorded. The sleep oximetry nadir of 88% meets the threshold value, but the record does not show that saturation stayed at or below 88% for 5 minutes or more, or the prescribed FIO2.",
+      "evidence_ids": [
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "a0526343-0504-41e6-a6e9-4c49bdc4d80f",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc"
+      ]
+    },
+    {
+      "umbrella": "Restrictive Thoracic Disorders",
+      "policy_text": "An E0470 or E0471 device is covered when criteria A – C are met. C. Chronic obstructive pulmonary disease does not contribute significantly to the beneficiary's pulmonary limitation.",
+      "criterion": "Restrictive Thoracic Disorders.C (COPD not a significant contributor)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "COPD does not contribute significantly to pulmonary limitation",
+          "record": "COPD is an active diagnosis (R48), and the 2026-12-07 note attributes nocturnal hypoxemia to COPD.",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R48",
+        "R145"
+      ],
+      "explanation": "The treating practitioner attributes the patient's nocturnal hypoxemia to chronic obstructive pulmonary disease, so COPD is documented as a significant contributor, which contradicts this criterion.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a"
+      ]
+    },
+    {
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "policy_text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: The diagnosis of CSA or CompSA.",
+      "criterion": "Central Sleep Apnea or Complex Sleep Apnea.A (diagnosis of CSA or CompSA)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Complete facility-based, attended PSG performed before therapy",
+          "record": "Attended in-laboratory PSG (Type I) was completed on 2026-11-22 and reported 2026-11-25.",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "AHI of 5 or greater",
+          "record": "AHI is 2 events/hour.",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Central apnea plus central hypopnea greater than 50% of total apneas and hypopneas, and CAHI of 5 or greater per hour",
+          "record": "Central event counts and CAHI are not reported; total apneas and hypopneas are 13.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R81",
+        "R133",
+        "R139",
+        "R66"
+      ],
+      "explanation": "A facility-based attended PSG was performed, but the AHI of 2 events/hour is below the required threshold of 5 for the CSA definition, so the diagnosis of CSA or CompSA is contradicted by the record.",
+      "evidence_ids": [
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "b8662828-e677-4f78-8539-3967667bc6da",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc",
+        "d29db9b3-8279-4d57-88a5-a94759ad3018"
+      ]
+    },
+    {
+      "umbrella": "Central Sleep Apnea or Complex Sleep Apnea",
+      "policy_text": "An E0470 or E0471 device is covered when, prior to initiating therapy, a complete facility-based, attended PSG is performed documenting the following: Significant improvement of the sleep-associated hypoventilation with the use of an E0470 or E0471 device on the settings that will be prescribed for initial use at home, while breathing the beneficiary's prescribed FIO2.",
+      "criterion": "Central Sleep Apnea or Complex Sleep Apnea.B (significant improvement on prescribed settings)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "PSG shows significant improvement of sleep-associated hypoventilation on E0470 or E0471 at the settings prescribed for home use, on prescribed FIO2",
+          "record": "The PSG was diagnostic. No positive airway pressure titration or device-supported study is documented.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R66"
+      ],
+      "explanation": "The record contains no PSG with positive airway pressure settings showing improvement, so this requirement cannot be confirmed.",
+      "evidence_ids": [
+        "d29db9b3-8279-4d57-88a5-a94759ad3018"
+      ]
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0470 device is covered if both criteria A and B and either criterion C or D are met. A. An initial arterial blood gas PaCO2, done while awake and breathing the beneficiary's prescribed FIO2, is greater than or equal to 45 mm Hg.",
+      "criterion": "Hypoventilation Syndrome.A (initial PaCO2 of 45 mm Hg or greater)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Initial awake arterial blood gas PaCO2 of 45 mm Hg or greater on prescribed FIO2",
+          "record": "No arterial blood gas PaCO2 is recorded. Serum total carbon dioxide values are not PaCO2.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No arterial blood gas PaCO2 result is in the record, so this requirement cannot be confirmed.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0470 device is covered if both criteria A and B and either criterion C or D are met. B. Spirometry shows an FEV1/FVC greater than or equal to 70%. (Refer to Chronic Respiratory Failure Consequent to COPD for information about device coverage for beneficiaries with FEV1/FVC less than 70%.)",
+      "criterion": "Hypoventilation Syndrome.B (FEV1/FVC of 70% or greater)",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Spirometry shows FEV1/FVC of 70% or greater",
+          "record": "No spirometry result is recorded.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [],
+      "explanation": "No spirometry result is in the record, so the FEV1/FVC ratio cannot be determined.",
+      "evidence_ids": []
+    },
+    {
+      "umbrella": "Hypoventilation Syndrome",
+      "policy_text": "An E0470 device is covered if both criteria A and B and either criterion C or D are met. C or D: C. An arterial blood gas PaCO2, done during sleep or immediately upon awakening, and breathing the beneficiary's prescribed FIO2, shows the beneficiary's PaCO2 worsened greater than or equal to 7 mm Hg compared to the original result in criterion A; or D. A facility-based PSG or HST demonstrates oxygen saturation less than or equal to 88% for greater than or equal to 5 minutes of nocturnal recording time (minimum recording time of 2 hours) that is not caused by obstructive upper airway events – i.e., AHI less than 5.",
+      "criterion": "Hypoventilation Syndrome.C or D (PaCO2 worsening or nocturnal desaturation)",
+      "elements": [
+        {
+          "alternative": "C",
+          "requirement": "Sleep or post-awakening arterial blood gas PaCO2 worsened by 7 mm Hg or more compared with the initial result",
+          "record": "No sleep or post-awakening arterial blood gas is recorded.",
+          "satisfied": "unknown"
+        },
+        {
+          "alternative": "D",
+          "requirement": "Facility-based PSG or HST shows SpO2 of 88% or less for 5 minutes or more of nocturnal recording time (minimum 2 hours), not caused by obstructive events (AHI less than 5)",
+          "record": "Facility-based attended PSG shows SpO2 nadir of 88%, AHI of 2, and 6.5 hours of total sleep time. The duration at 88% or less is not reported.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R116",
+        "R136",
+        "R139",
+        "R66"
+      ],
+      "explanation": "Alternative D has most elements met (facility-based PSG, AHI below 5, over 2 hours recorded), but the record does not show 5 minutes or more at 88% or less. Alternative C has no supporting data. The required initial PaCO2 of 45 mm Hg or greater is also not documented.",
+      "evidence_ids": [
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "a0526343-0504-41e6-a6e9-4c49bdc4d80f",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc",
+        "d29db9b3-8279-4d57-88a5-a94759ad3018"
+      ]
+    },
+    {
+      "umbrella": "Chronic Respiratory Failure Consequent to COPD",
+      "policy_text": "A respiratory assist device is covered when the beneficiary meets the initial coverage criteria for either an E0470 or E0471 as described in the Medicare National Coverage Determinations (NCD) Manual (CMS Pub. 100-03) Chapter 1, Part 4, Section 240.9 Noninvasive Positive Pressure Ventilation (NIPPV) in the Home for the Treatment of Chronic Respiratory Failure (CRF) Consequent to Chronic Obstructive Pulmonary Disease (COPD).",
+      "criterion": "Chronic Respiratory Failure Consequent to COPD",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Meets initial coverage criteria for E0470 or E0471 under NCD 240.9 for chronic respiratory failure consequent to COPD",
+          "record": "COPD is documented (R48). Nocturnal hypoxemia is attributed to COPD (R145). No chronic respiratory failure diagnosis, FEV1 value, awake PaO2, or qualifying oximetry duration is recorded.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R48",
+        "R145"
+      ],
+      "explanation": "COPD and nocturnal hypoxemia are documented, but the NCD 240.9 qualifying measures are not in the record, and chronic respiratory failure is not explicitly diagnosed.",
+      "evidence_ids": [
+        "48637cec-1c32-4f8e-8f27-87570b14e1a4",
+        "423e5d6b-eeeb-4bcb-848b-148bb49c830a"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "criterion": "Sleep Tests.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test of Type I, II, III, IV, or Other that meets Medicare requirements for a valid sleep test under NCD 240.4.1",
+          "record": "Attended in-laboratory polysomnography (Type I) was completed on 2026-11-22, with 6.5 hours of total sleep time and reported AHI, apnea-hypopnea events, and oxygen saturation data.",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R66",
+        "R136",
+        "R139"
+      ],
+      "explanation": "A Type I attended facility-based polysomnogram with a documented recording and scored results was performed, which satisfies the sleep test type requirement.",
+      "evidence_ids": [
+        "d29db9b3-8279-4d57-88a5-a94759ad3018",
+        "a0526343-0504-41e6-a6e9-4c49bdc4d80f",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: The sleep test results meet the coverage criteria in effect for the date of service of the claim for the RAD device.",
+      "criterion": "Sleep Tests.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test results meet the coverage criteria in effect on the date of service for the RAD",
+          "record": "AHI is 2 events/hour, which does not meet the CSA threshold of 5. Nocturnal desaturation to 88% is reported, but its duration is not documented, so the hypoventilation criterion D is unconfirmed.",
+          "satisfied": "unknown"
+        }
+      ],
+      "verdict": "insufficient information",
+      "evidence": [
+        "R81",
+        "R116",
+        "R139"
+      ],
+      "explanation": "The sleep test does not support a CSA or CompSA diagnosis. Whether it supports hypoventilation criterion D depends on the duration of desaturation, which is not documented.",
+      "evidence_ids": [
+        "ef58ca71-29b9-4893-b36b-d5540f3d61a0",
+        "9e66c611-6892-48e6-b678-25607e6675bf",
+        "7d1cf0d3-96b6-4b38-9a62-3f676f2105dc"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a RAD device for the treatment of sleep-disordered breathing is limited to claims where the diagnosis is based on all of the following: The sleep test is ordered by the beneficiary's treating practitioner.",
+      "criterion": "Sleep Tests.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test ordered by the beneficiary's treating practitioner",
+          "record": "Dr. Cletus494 Paucek755 ordered the attended in-laboratory PSG on 2026-11-03 and documented 'Ordered a sleep study.'",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R59",
+        "R65",
+        "R144"
+      ],
+      "explanation": "The treating practitioner, Dr. Paucek, ordered the sleep study and documented the order.",
+      "evidence_ids": [
+        "caeb02f4-3420-4b59-b4da-37ddb8f29100",
+        "a6509d0c-57f6-416e-afe4-a238cd203eab",
+        "b71cd306-a3dd-45cd-97f5-d8eed7f1c2ad"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "Denied because at least one criterion is not met. Restrictive Thoracic Disorders A is not met because no neuromuscular disease or severe thoracic cage abnormality is documented. Restrictive Thoracic Disorders C is not met because the treating practitioner attributes the hypoxemia to COPD. Central Sleep Apnea A is not met because the PSG AHI of 2 is below the threshold of 5. Several other criteria, including the qualifying disorder for chronic respiratory failure and the hypoventilation requirements (initial PaCO2, FEV1/FVC, and the 5-minute desaturation duration), remain unconfirmed.",
+  "first_decision": "denied",
+  "summary_sha256": "274687963017c0569763d0facb0308c8bcdece47fe5fd6957351b220446a1fe7",
+  "pipeline_sha256": "4cb57bd63b337c6fa33ea265161ce55c82d1c359ce79aa612d3ed6fac8245583"
+}

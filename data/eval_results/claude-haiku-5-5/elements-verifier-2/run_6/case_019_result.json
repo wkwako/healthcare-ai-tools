@@ -1,0 +1,78 @@
+{
+  "order": "E0471",
+  "order_description": "Respiratory assist device, bi-level pressure capability, with back-up rate feature, used with noninvasive interface, e.g., nasal or facial mask (intermittent assist device with continuous positive airway pressure device)",
+  "candidates": [
+    {
+      "lcd_id": 33800,
+      "title": "Respiratory Assist Devices",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 38310,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "Noridian Healthcare Solutions, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "The order is for E0471 (bi-level with backup rate) and the patient's documented diagnosis is moderate obstructive sleep apnea (AHI 22, SpO2 nadir 78%). L33718 covers PAP devices for OSA and explicitly states that an E0471 billed with a diagnosis of OSA is not reasonable and necessary and will be denied. L33800 governs E0470/E0471 for hypoventilation, CSA, restrictive disorders and CRF; the record does not establish those conditions, and its hypoventilation pathway requires an AHI below 5, which this patient does not meet. L38310 concerns hypoglossal nerve stimulation, not this device.",
+  "administrative": [
+    {
+      "id": "GENERAL.SWO",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL.WOPD",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL.Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL.POD",
+      "text": "Proof of delivery (POD) documentation must be maintained in supplier files and made available upon request; all services without appropriate proof of delivery will be denied."
+    },
+    {
+      "id": "REFILL REQUIREMENTS",
+      "text": "For all DMEPOS items that are provided on a recurring basis, suppliers must have contact with the beneficiary or caregiver/designee and document an affirmative response prior to dispensing a new supply; suppliers must not deliver refills without a refill request and an affirmative response from a beneficiary."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "INITIAL COVERAGE",
+      "policy_text": "The primary diagnosis is not obstructive sleep apnea. A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA.",
+      "criterion": "INITIAL COVERAGE",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "The primary diagnosis is not obstructive sleep apnea (E0471 is not reasonable and necessary if the primary diagnosis is OSA)",
+          "record": "The problem list records Obstructive sleep apnea as active on 2026-11-01 [R38]. The polysomnography report diagnoses moderate obstructive sleep apnea with AHI 22 events/hour [R183]. The 2026-11-01 assessment states 'Obstructive sleep apnea' and orders an E0471 [R191]. OSA is the primary diagnosis for this order.",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R38",
+        "R183",
+        "R191"
+      ],
+      "explanation": "The only diagnosis supporting the E0471 order is obstructive sleep apnea. The treating practitioner's 2026-11-01 assessment lists OSA as the diagnosis and orders the E0471 for it. The criterion requires that the primary diagnosis not be OSA, so it is not met. The policy states that an E0471 billed with an OSA diagnosis is denied as not reasonable and necessary.",
+      "evidence_ids": [
+        "c5dc36c2-d41e-486b-9383-462946978d0a",
+        "78f2d582-abda-4c8b-97fe-469c4db2f330",
+        "dd0555a2-094d-4eee-a2ce-05a238af7ee1"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "The sole listed criterion is not met because the primary diagnosis documented for the E0471 order is obstructive sleep apnea [R38, R183, R191]. Under the policy, an E0471 with an OSA primary diagnosis is not reasonable and necessary, so the claim is denied.",
+  "first_decision": "denied",
+  "summary_sha256": "995c89c8e63a7eab194eeb943373ae186ce46a5d40780690c703bd4299293f49",
+  "pipeline_sha256": "4cb57bd63b337c6fa33ea265161ce55c82d1c359ce79aa612d3ed6fac8245583"
+}

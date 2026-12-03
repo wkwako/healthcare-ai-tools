@@ -306,3 +306,42 @@ fieldset {
     animation: none;
   }
 }
+.not-judged {
+  border: 1px dashed #cbd5e0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 10px 0;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+.not-judged summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* The requirements the judge checked inside one criterion, with the same colors as the verdicts */
+.elements li {
+  margin: 4px 0;
+}
+
+.satisfied {
+  font-size: 0.8rem;
+  padding: 1px 6px;
+  border-radius: 8px;
+}
+
+.satisfied-yes {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.satisfied-no {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.satisfied-unknown {
+  background: #fefcbf;
+  color: #744210;
+}

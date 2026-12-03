@@ -1,0 +1,273 @@
+{
+  "order": "E0601",
+  "order_description": "Continuous positive airway pressure (cpap) device",
+  "candidates": [
+    {
+      "lcd_id": 33718,
+      "title": "Positive Airway Pressure (PAP) Devices for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    },
+    {
+      "lcd_id": 33405,
+      "title": "Polysomnography and Sleep Testing",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 36902,
+      "title": "Polysomnography and Other Sleep Studies",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "L33718",
+  "selection_reason": "L33718 governs E0601 CPAP coverage for OSA. Patient has a documented OSA diagnosis from an attended polysomnography (AHI 15, moderate OSA, 28 events over 1.9 hours), an in-person clinical evaluation by Dr. Whitney on 2026-07-31 before the sleep test, and the CPAP order on 2026-08-25. L33718 criteria A-C for E0601 coverage are addressed by this record. L36902 supports the positive OSA test threshold but does not govern the device coverage.",
+  "administrative": [
+    {
+      "id": "Sleep Tests.2",
+      "text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: A sleep test that is approved by the Food and Drug Administration (FDA) as a diagnostic device."
+    },
+    {
+      "id": "Sleep Tests.5",
+      "text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test is conducted by an entity that qualifies as a Medicare provider of sleep tests and is in compliance with all applicable state regulatory requirements."
+    },
+    {
+      "id": "GENERAL.SWO",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted. If the supplier bills for an item addressed in this policy without first receiving a completed SWO, the claim shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "GENERAL.WOPD",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary. If a supplier delivers a DMEPOS item without first receiving a WOPD, the claim shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "GENERAL.Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles. Claims that do not meet coding guidelines shall be denied as not reasonable and necessary/incorrectly coded."
+    },
+    {
+      "id": "GENERAL.POD",
+      "text": "Proof of delivery (POD) is a Supplier Standard and DMEPOS suppliers are required to maintain POD documentation in their files. Proof of delivery documentation must be made available to the Medicare contractor upon request. All services that do not have appropriate proof of delivery from the supplier shall be denied as not reasonable and necessary."
+    },
+    {
+      "id": "REFILL REQUIREMENTS",
+      "text": "For all DMEPOS items that are provided on a recurring basis, suppliers are required to have contact with the beneficiary or caregiver/designee and document an affirmative response, prior to dispensing a new supply of items. Suppliers must not deliver refills without a refill request and an affirmative response from a beneficiary. Items delivered without a valid, documented refill request will be denied as not reasonable and necessary."
+    }
+  ],
+  "criteria": [
+    {
+      "umbrella": "I.A",
+      "policy_text": "The beneficiary has an in-person clinical evaluation by the treating practitioner prior to the sleep test to assess the beneficiary for obstructive sleep apnea.",
+      "criterion": "I.A",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "In-person clinical evaluation by the treating practitioner",
+          "record": "2026-07-31 visit documented as seen in person by Dr. Whitney250 Wiza601 for possible obstructive sleep apnea",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Evaluation occurs prior to the sleep test",
+          "record": "Evaluation 2026-07-31; attended in-laboratory polysomnography 2026-08-11",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Evaluation is to assess the beneficiary for obstructive sleep apnea",
+          "record": "Visit reason: snoring and possible sleep apnea; sleep apnea assessment performed",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R95",
+        "R37",
+        "R38",
+        "R54"
+      ],
+      "explanation": "The treating practitioner, Dr. Whitney250 Wiza601, saw the patient in person on 2026-07-31 to evaluate possible obstructive sleep apnea. This was before the 2026-08-11 sleep study.",
+      "evidence_ids": [
+        "676b5b6c-9443-4813-9332-86a441bb6e84",
+        "dbb7b646-64a8-4061-a125-cbd0eed5ca00",
+        "180a2f6a-e788-4874-80bd-0bccece815aa",
+        "8bd2f5c3-1f38-4644-a203-da78b3024ef8"
+      ]
+    },
+    {
+      "umbrella": "I.B",
+      "policy_text": "The beneficiary has a sleep test (as defined below) that meets either of the following criteria (1 or 2): 1. The apnea-hypopnea index (AHI) or Respiratory Disturbance Index (RDI) is greater than or equal to 15 events per hour with a minimum of 30 events; or, 2. The AHI or RDI is greater than or equal to 5 and less than or equal to 14 events per hour with a minimum of 10 events and documentation of: a. Excessive daytime sleepiness, impaired cognition, mood disorders, or insomnia; or, b. Hypertension, ischemic heart disease, or history of stroke.",
+      "criterion": "I.B",
+      "elements": [
+        {
+          "alternative": "1",
+          "requirement": "AHI or RDI greater than or equal to 15 events per hour",
+          "record": "AHI 15 /h",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "1",
+          "requirement": "Minimum of 30 events; because the recording was under 2 hours, 30 events are required without symptoms",
+          "record": "28 total apnea and hypopnea events over 1.9 hours of total sleep time",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "2",
+          "requirement": "AHI or RDI greater than or equal to 5 and less than or equal to 14 events per hour",
+          "record": "AHI 15 /h, which exceeds 14",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "2",
+          "requirement": "Minimum of 10 events",
+          "record": "28 events",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "2",
+          "requirement": "Documentation of excessive daytime sleepiness, impaired cognition, mood disorder, or insomnia",
+          "record": "Epworth score 8 (within normal range); denies daytime sleepiness, fatigue, or trouble concentrating; no such diagnosis recorded",
+          "satisfied": "no"
+        },
+        {
+          "alternative": "2",
+          "requirement": "Documentation of hypertension, ischemic heart disease, or history of stroke",
+          "record": "Blood pressure 123/80 and 127/77 with no hypertension, heart disease, or stroke diagnosis recorded",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R56",
+        "R85",
+        "R88",
+        "R90",
+        "R69",
+        "R95",
+        "R57",
+        "R58"
+      ],
+      "explanation": "Alternative 1 fails because the sleep test recorded 28 events over 1.9 hours, below the 30-event minimum required for a recording under 2 hours. Alternative 2 fails because the AHI of 15 is above the 5-14 range, and the record does not document the required sleepiness, cognitive, mood, insomnia, hypertension, ischemic heart disease, or stroke findings.",
+      "evidence_ids": [
+        "9b33d76f-e817-4946-b756-4302a3c3d2e6",
+        "d4ea70ff-dda3-4495-874f-6178c342262b",
+        "884658cc-6599-4d50-bd8a-5c7851173f84",
+        "74af87e0-4072-4ee6-a3cd-05447541b938",
+        "78fa1dbe-ff87-4e62-9777-5fffe9e1d035",
+        "676b5b6c-9443-4813-9332-86a441bb6e84",
+        "93547944-a253-d0bb-c465-9250f03223ca",
+        "93547944-a253-d0bb-2c7a-345af841dffb"
+      ]
+    },
+    {
+      "umbrella": "I.C",
+      "policy_text": "The beneficiary and/or their caregiver has received instruction from the supplier of the device in the proper use and care of the equipment.",
+      "criterion": "I.C",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Beneficiary and/or caregiver received instruction from the device supplier",
+          "record": "Instruction on use and care of CPAP device by DME supplier, 2026-08-30",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Instruction covers proper use and care of the equipment",
+          "record": "Instruction on use and care of continuous positive airway pressure device documented",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R55"
+      ],
+      "explanation": "The DME supplier documented instruction on the use and care of the CPAP device on 2026-08-30.",
+      "evidence_ids": [
+        "eb7680b2-bbb8-4f1a-bfc6-faaff3881c73"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: A sleep test (Type I, II, III, IV, Other) that meets the Medicare requirements for a valid sleep test as outlined in NCD 240.4.1 and the applicable A/B MAC LCD and Billing and Coding article.",
+      "criterion": "Sleep Tests.1",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test is of type I, II, III, IV, or Other",
+          "record": "Attended in-laboratory polysomnography (Type I sleep study) on 2026-08-11",
+          "satisfied": "yes"
+        },
+        {
+          "alternative": "all",
+          "requirement": "Sleep test meets Medicare requirements for a valid sleep test under NCD 240.4.1 and the applicable LCD and billing article",
+          "record": "Facility-based attended PSG performed by sleep center technologist; no defect in the test is documented",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R38",
+        "R31",
+        "R90"
+      ],
+      "explanation": "The diagnosis rests on an attended in-laboratory polysomnography (Type I) performed at a sleep center. This is a listed sleep test type and has no documented validity defect.",
+      "evidence_ids": [
+        "180a2f6a-e788-4874-80bd-0bccece815aa",
+        "ccde9d0e-9931-4276-ac39-dc64f3adfea9",
+        "74af87e0-4072-4ee6-a3cd-05447541b938"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test results meet the coverage criteria in effect for the date of service of the claim for the PAP device.",
+      "criterion": "Sleep Tests.3",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test results meet the coverage criteria in effect for the date of service",
+          "record": "AHI 15 from 28 events over 1.9 hours, which is below the 30-event minimum for recordings under 2 hours (see I.B)",
+          "satisfied": "no"
+        }
+      ],
+      "verdict": "not met",
+      "evidence": [
+        "R56",
+        "R85",
+        "R88",
+        "R90"
+      ],
+      "explanation": "The sleep test results do not meet the coverage criteria in effect because the recording had fewer than the required 30 events for a sub-2-hour study.",
+      "evidence_ids": [
+        "9b33d76f-e817-4946-b756-4302a3c3d2e6",
+        "d4ea70ff-dda3-4495-874f-6178c342262b",
+        "884658cc-6599-4d50-bd8a-5c7851173f84",
+        "74af87e0-4072-4ee6-a3cd-05447541b938"
+      ]
+    },
+    {
+      "umbrella": "Sleep Tests",
+      "policy_text": "Coverage of a PAP device for the treatment of OSA is limited to claims where the diagnosis of OSA is based upon: The sleep test is ordered by the beneficiary's treating practitioner.",
+      "criterion": "Sleep Tests.4",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "Sleep test is ordered by the beneficiary's treating practitioner",
+          "record": "Order dated 2026-07-31 for attended in-laboratory polysomnography by Dr. Whitney250 Wiza601; note states a sleep study was ordered",
+          "satisfied": "yes"
+        }
+      ],
+      "verdict": "met",
+      "evidence": [
+        "R31",
+        "R95"
+      ],
+      "explanation": "The treating practitioner, Dr. Whitney250 Wiza601, ordered the sleep study on 2026-07-31.",
+      "evidence_ids": [
+        "ccde9d0e-9931-4276-ac39-dc64f3adfea9",
+        "676b5b6c-9443-4813-9332-86a441bb6e84"
+      ]
+    }
+  ],
+  "unjudged": [],
+  "decision": "denied",
+  "decision_explanation": "Criterion I.B is not met: the sleep test recorded 28 events over 1.9 hours, below the 30-event minimum for a sub-2-hour recording, and the AHI of 15 falls outside alternative 2's 5-14 range. Sleep Tests.3 is also not met for the same reason, so the E0601 claim is denied as not reasonable and necessary.",
+  "first_decision": "denied",
+  "summary_sha256": "bb017bbd575728c3c1160715d9fa33847e3953415ba02cf3ea27623156696bcc",
+  "pipeline_sha256": "4cb57bd63b337c6fa33ea265161ce55c82d1c359ce79aa612d3ed6fac8245583"
+}

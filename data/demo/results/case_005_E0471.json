@@ -19,29 +19,60 @@
     }
   ],
   "selected_policy": "L33718",
-  "selection_reason": "The order is E0471 (bi-level with back-up rate), but the patient's only documented diagnosis is obstructive sleep apnea (AHI 14, obstructive events, ESS 17), with no documented central apnea, hypoventilation, restrictive thoracic disorder, or COPD-related chronic respiratory failure. L33718 governs OSA PAP devices and states that an E0471 billed with an OSA diagnosis is not reasonable and necessary. L33800 covers E0470/E0471 only for the non-OSA conditions, and its criteria are not met here. The active CPAP (E0601) order is what L33718 would cover: the AHI of 5-14 with excessive daytime sleepiness, an in-person evaluation before the sleep test, and instruction in device use are all documented. The E0471 billing itself would be denied under this policy.",
+  "selection_reason": "The order is for E0471 (bi-level with back-up rate), but the patient's condition is mild obstructive sleep apnea (AHI 14, no central events, no documented hypoventilation, CRF, or restrictive disorder). L33718 explicitly states that an E0471 billed with a primary diagnosis of OSA is not reasonable and necessary, so its criteria govern this item for this condition. L33800 covers E0471 only for hypoventilation, CSA/CompSA, restrictive thoracic disorders, or COPD-related chronic respiratory failure, none of which this patient has.",
+  "administrative": [
+    {
+      "id": "GENERAL.SWO",
+      "text": "A Standard Written Order (SWO) must be communicated to the supplier before a claim is submitted."
+    },
+    {
+      "id": "GENERAL.WOPD",
+      "text": "For DMEPOS base items that require a Written Order Prior to Delivery (WOPD), the supplier must have received a signed SWO before the DMEPOS item is delivered to a beneficiary."
+    },
+    {
+      "id": "GENERAL.Coding",
+      "text": "An item/service is correctly coded when it meets all the coding guidelines listed in CMS HCPCS guidelines, LCDs, LCD-related Policy Articles, or DME MAC articles."
+    },
+    {
+      "id": "GENERAL.POD",
+      "text": "Proof of delivery (POD) documentation must be maintained in supplier files and made available upon request; all services without appropriate proof of delivery will be denied."
+    },
+    {
+      "id": "REFILL REQUIREMENTS",
+      "text": "For all DMEPOS items that are provided on a recurring basis, suppliers must have contact with the beneficiary or caregiver/designee and document an affirmative response prior to dispensing a new supply; suppliers must not deliver refills without a refill request and an affirmative response from a beneficiary."
+    }
+  ],
   "criteria": [
     {
-      "criterion": "INITIAL COVERAGE (E0471 limitation): A bi-level PAP device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA, and an E0471 billed with an OSA diagnosis will be denied.",
-      "policy_text": "A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA. If an E0471 is billed with a diagnosis of OSA, it will be denied as not reasonable and necessary.",
+      "umbrella": "INITIAL COVERAGE",
+      "policy_text": "The primary diagnosis is not obstructive sleep apnea. A bi-level positive airway pressure device with back-up rate (E0471) is not reasonable and necessary if the primary diagnosis is OSA.",
+      "criterion": "INITIAL COVERAGE",
+      "elements": [
+        {
+          "alternative": "all",
+          "requirement": "The primary diagnosis is not obstructive sleep apnea",
+          "record": "The problem list shows Obstructive sleep apnea as active (R32). The 2026-04-05 assessment states 'Obstructive sleep apnea' (R153), and the sleep study report concludes 'Mild obstructive sleep apnea' (R147). No other primary diagnosis is documented for the sleep-related service.",
+          "satisfied": "no"
+        }
+      ],
       "verdict": "not met",
       "evidence": [
         "R32",
         "R147",
-        "R153",
-        "R44"
+        "R153"
       ],
-      "explanation": "The record documents obstructive sleep apnea as an active condition (R32), a Type I polysomnogram report of mild OSA with AHI 14 (R147), and a 2026-04-05 assessment of obstructive sleep apnea (R153). OSA is therefore the primary diagnosis for this order, which the policy says makes E0471 not reasonable and necessary. The order itself is for E0471, but the physician's plan (R153) and the active order (R44) describe a CPAP device (E0601) with heated humidifier, so the order and the documentation do not match. Either way, the record contradicts the requirement that the primary diagnosis not be OSA.",
+      "explanation": "The criterion requires that the primary diagnosis not be obstructive sleep apnea, and E0471 is not reasonable and necessary if it is. The record documents OSA as the active diagnosis and as the assessment at the 2026-04-05 visit, so the primary diagnosis is OSA and the criterion is not met. The treating practitioner's order is for a CPAP device (E0601) with heated humidifier (R44, R153), not E0471, which is a further inconsistency with the claimed item. The record contains no evidence of a non-OSA primary diagnosis.",
       "evidence_ids": [
         "68c2c003-eeaf-4c6e-b148-c1c88f3fb0ac",
         "b57b819a-9882-4f1a-8c35-765e5d30edba",
-        "b9f82d6b-cb71-4434-86f4-be8a1b1991a5",
-        "29487ff3-6870-4be7-89df-e63fc106770a"
+        "b9f82d6b-cb71-4434-86f4-be8a1b1991a5"
       ]
     }
   ],
+  "unjudged": [],
   "decision": "denied",
-  "decision_explanation": "The only applicable criterion is that E0471 is not reasonable and necessary when the primary diagnosis is OSA. The record documents OSA as the diagnosis (R32, R147, R153), so the E0471 order does not meet coverage and would be denied. The criteria for E0601 and E0470 are not applied because they govern different items. The physician's note and active order describe an E0601 CPAP instead, which would require separate review.",
+  "decision_explanation": "The only applicable criterion is not met because the primary diagnosis is obstructive sleep apnea (R32, R153, R147). Under the LCD, E0471 is not reasonable and necessary when the primary diagnosis is OSA, so the request is denied.",
+  "first_decision": "denied",
   "summary_sha256": "eaf83b39d82e37cfb1292fbcca1e4561ad3f0014e732904936e7f77fde7afda9",
-  "pipeline_sha256": "304d98d094ad2bb967c524078d5660841477cc947887b17841d54d89a7dd85ac"
+  "pipeline_sha256": "0c8bf59bc5eead451d0dc97ae22048fd17aecc1ab3c633c55e60d815ca11024f"
 }

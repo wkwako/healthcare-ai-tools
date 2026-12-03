@@ -1,0 +1,29 @@
+{
+  "order": "64582",
+  "order_description": "Implantation of a hypoglossal nerve neurostimulator system (stimulation lead, pulse generator and respiratory sensor) for obstructive sleep apnea",
+  "candidates": [
+    {
+      "lcd_id": 38398,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "First Coast Service Options, Inc."
+    },
+    {
+      "lcd_id": 38528,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "WPS Insurance Corporation"
+    },
+    {
+      "lcd_id": 38307,
+      "title": "Hypoglossal Nerve Stimulation for the Treatment of Obstructive Sleep Apnea",
+      "contractors": "CGS Administrators, LLC"
+    }
+  ],
+  "selected_policy": "none",
+  "selection_reason": "All three candidates are the same HGNS policy for OSA and cover the service, but the record shows a documented contraindication. The otolaryngologist's 2026-12-18 note states that chronic heart failure, NYHA class III, is a contraindication to hypoglossal nerve stimulation. The other clinical findings appear to fit: AHI 32, BMI 29.5, central/mixed apneas 8%, CPAP intolerance, and no complete concentric velum collapse on DISE. The candidate passages do not include the full coverage criteria, so this conclusion rests on the documented contraindication rather than a verified LCD exclusion.",
+  "decision": "insufficient information",
+  "criteria": [],
+  "administrative": [],
+  "decision_explanation": "None of the retrieved policies covers this order.",
+  "summary_sha256": "fb27c76fe122abe44b4b9a8b38c50fcc82c94e32d34045187ef800488541d920",
+  "pipeline_sha256": "01cacf20ec547da67b3731ff3b0a42f19bbf355fb46463f7c6b8336a3bbacc1a"
+}
