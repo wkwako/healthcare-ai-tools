@@ -158,8 +158,8 @@ MODEL = "claude-haiku-5-5"
 #a name for this version of the pipeline. Eval results are saved per version, so rename it before a change you want
 #to compare against the current results (otherwise they're judged again and overwritten). Logged with each call too.
 PIPELINE_VERSION = "elements"
-#whether a "covered" decision gets the second check (verify_covered). Off: with this model it caught no false
-#approvals and blocked correct ones (the elements-verifier and elements-verifier-2 results). Kept to try with a
+#whether a "covered" decision gets the second check (verify_covered). Off: with this model, over 6 runs, it caught 7
+#false approvals but blocked about 48 correct decisions (the elements-verifier-2 results). Kept to try with a
 #stronger model.
 SECOND_CHECK = False
 #how many distinct policies retrieval hands to the LLM to choose from
